@@ -1,0 +1,809 @@
+{
+  "schema_version": 1,
+  "manifest_id": "three-arm-question-bank-v1",
+  "questions": 192,
+  "groups": 96,
+  "model_calls": 0,
+  "independent_reference_mismatches": 0,
+  "calculator_witness_mismatches": 0,
+  "input_sha256": {
+    "config/three_arm_questions.json": "0354429284ece69cc849ed4d0a1cc1e89193d1a990a1a1b598a81347f5719809",
+    "config/full_benchmark.json": "96933a962d4ea778ddbe22b66dd740a4dd1d46c2a82daa14395adc8c8b3ecb62",
+    "config/fresh_structure_questions.json": "cfee39c09cb1f9ef76f08ac55cbd9977a500ef5d6398a7dc6766762ccec625ba",
+    "config/long_horizon_questions.json": "f724b09bd60061242618bcec0250b37222a5ef9ff2726a5776b9b21a27ce16ef",
+    "config/baseline.json": "eaccc0c5259c9734a1335e122fd76ad01022114f064e34a92a0703f8b90b4c92",
+    "config/format_followup_tasks.json": "9f0b7971a55dc3e87510a311752dd36e6720f64591237c6b6e32a1beaa5557de",
+    "config/multi_agent_pilot.json": "4b43e863a98fb574c633807197d541f5968c7130a845cf044f832afc26e9a89e",
+    "analysis/three_arm_design/audit_bank.py": "51cc74e643b6a99f57dc514d40bd0cf5ab0c7d253d016aa6c7ba4c93d3fabba5",
+    "experiments/three_arm_study/bank.py": "fde39a7e0a85acc3b704d76358930bbb670146daa1d39f063fbda394659e66b6",
+    "calculator.py": "15005e5e1863d9d7675b628b4e3db51161b09c8b0486e637343951f817362846"
+  },
+  "calculator_witness_bounds": {
+    "maximum_expression_characters": 251,
+    "maximum_ast_nodes": 179,
+    "unchanged_limits": {
+      "expression_characters": 1000,
+      "ast_nodes": 200,
+      "depth": 40
+    }
+  },
+  "maximum_question_characters": 357,
+  "prior_prompt_duplicates": 0,
+  "reused_prior_group_ids": 0,
+  "novelty_group_counts": {
+    "close_transfer": 65,
+    "distinct_dependency": 31
+  },
+  "novelty_scope": "New questions and declared dependency/query templates relative to inspected repository banks; not proof of mathematical non-isomorphism, independent skills, or absence from pretraining. Related families of templates can remain correlated.",
+  "reviewed_groups": [
+    {
+      "group_id": "three-arm-v1-reasoning-replacement_count_variance",
+      "family": "reasoning",
+      "template_id": "replacement_count_variance",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-depletion_indicator_covariance",
+      "family": "reasoning",
+      "template_id": "depletion_indicator_covariance",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-conditioned_sample_mean",
+      "family": "reasoning",
+      "template_id": "conditioned_sample_mean",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-first_red_mean_rank",
+      "family": "reasoning",
+      "template_id": "first_red_mean_rank",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-uncapped_both_colors_mean",
+      "family": "reasoning",
+      "template_id": "uncapped_both_colors_mean",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-two_red_spacing",
+      "family": "reasoning",
+      "template_id": "two_red_spacing",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-adjacent_red_pairs_mean",
+      "family": "reasoning",
+      "template_id": "adjacent_red_pairs_mean",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-one_length_two_red_run",
+      "family": "reasoning",
+      "template_id": "one_length_two_red_run",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-four_without_adjacent_red",
+      "family": "reasoning",
+      "template_id": "four_without_adjacent_red",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-red_run_count_mean",
+      "family": "reasoning",
+      "template_id": "red_run_count_mean",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-two_disjoint_mixed_pairs",
+      "family": "reasoning",
+      "template_id": "two_disjoint_mixed_pairs",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-marked_blue_conditioned_mean",
+      "family": "reasoning",
+      "template_id": "marked_blue_conditioned_mean",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-simultaneous_swap_joint",
+      "family": "reasoning",
+      "template_id": "simultaneous_swap_joint",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-swap_origin_posterior",
+      "family": "reasoning",
+      "template_id": "swap_origin_posterior",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-common_red_labels_mean",
+      "family": "reasoning",
+      "template_id": "common_red_labels_mean",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-identity_given_color_collision",
+      "family": "reasoning",
+      "template_id": "identity_given_color_collision",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-capped_red_reward",
+      "family": "reasoning",
+      "template_id": "capped_red_reward",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-inserted_color_posterior",
+      "family": "reasoning",
+      "template_id": "inserted_color_posterior",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-weighted_replacement_majority",
+      "family": "reasoning",
+      "template_id": "weighted_replacement_majority",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-size_biased_urn_origin",
+      "family": "reasoning",
+      "template_id": "size_biased_urn_origin",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-reinforced_fraction_variance",
+      "family": "reasoning",
+      "template_id": "reinforced_fraction_variance",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-prefix_given_sample_majority",
+      "family": "reasoning",
+      "template_id": "prefix_given_sample_majority",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-green_before_any_red",
+      "family": "reasoning",
+      "template_id": "green_before_any_red",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-reasoning-replacement_three_color_cover",
+      "family": "reasoning",
+      "template_id": "replacement_three_color_cover",
+      "independent_method": "Enumerate finite color paths, label subsets, or full color orderings; compute normalized conditional masses and moments.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-exactly_two_of_three_posterior",
+      "family": "evidence",
+      "template_id": "exactly_two_of_three_posterior",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-unanimous_hidden_sign",
+      "family": "evidence",
+      "template_id": "unanimous_hidden_sign",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-positive_sensor_correct_given_conflict",
+      "family": "evidence",
+      "template_id": "positive_sensor_correct_given_conflict",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-flipped_majority_channel",
+      "family": "evidence",
+      "template_id": "flipped_majority_channel",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-shared_polarity_fault_posterior",
+      "family": "evidence",
+      "template_id": "shared_polarity_fault_posterior",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-required_likelihood_ratio",
+      "family": "evidence",
+      "template_id": "required_likelihood_ratio",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-recover_false_positive",
+      "family": "evidence",
+      "template_id": "recover_false_positive",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-negative_predictive_after_positive",
+      "family": "evidence",
+      "template_id": "negative_predictive_after_positive",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-two_item_count_given_any_positive",
+      "family": "evidence",
+      "template_id": "two_item_count_given_any_positive",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-two_items_both_true_given_agreement",
+      "family": "evidence",
+      "template_id": "two_items_both_true_given_agreement",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-correlated_hidden_parity",
+      "family": "evidence",
+      "template_id": "correlated_hidden_parity",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-three_state_posterior_odds",
+      "family": "evidence",
+      "template_id": "three_state_posterior_odds",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-two_report_bayes_factor",
+      "family": "evidence",
+      "template_id": "two_report_bayes_factor",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-copied_report_and_direct_test",
+      "family": "evidence",
+      "template_id": "copied_report_and_direct_test",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-shared_type_predictive",
+      "family": "evidence",
+      "template_id": "shared_type_predictive",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-type_given_discordant_pair",
+      "family": "evidence",
+      "template_id": "type_given_discordant_pair",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-risk_stratum_posterior",
+      "family": "evidence",
+      "template_id": "risk_stratum_posterior",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-state_dependent_selection",
+      "family": "evidence",
+      "template_id": "state_dependent_selection",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-conditional_decision_loss",
+      "family": "evidence",
+      "template_id": "conditional_decision_loss",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-finite_lot_sensor_truth",
+      "family": "evidence",
+      "template_id": "finite_lot_sensor_truth",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-pooled_noisy_or_both_true",
+      "family": "evidence",
+      "template_id": "pooled_noisy_or_both_true",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-recover_markov_activation",
+      "family": "evidence",
+      "template_id": "recover_markov_activation",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-posterior_transition_event",
+      "family": "evidence",
+      "template_id": "posterior_transition_event",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-evidence-two_time_state_equality",
+      "family": "evidence",
+      "template_id": "two_time_state_equality",
+      "independent_method": "Enumerate normalized joint hidden states, sensor readings, channels and transition events; solve inverse marginal constraints separately.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-cubic_mixed_invariant",
+      "family": "algebra",
+      "template_id": "cubic_mixed_invariant",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-bounded_congruence_solution",
+      "family": "algebra",
+      "template_id": "bounded_congruence_solution",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-arithmetic_square_sum",
+      "family": "algebra",
+      "template_id": "arithmetic_square_sum",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-quadratic_integral_endpoint",
+      "family": "algebra",
+      "template_id": "quadratic_integral_endpoint",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-cyclic_weighted_three_system",
+      "family": "algebra",
+      "template_id": "cyclic_weighted_three_system",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-quadratic_vertex_value",
+      "family": "algebra",
+      "template_id": "quadratic_vertex_value",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-quadratic_equal_values_constant",
+      "family": "algebra",
+      "template_id": "quadratic_equal_values_constant",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-cubic_forward_extrapolation",
+      "family": "algebra",
+      "template_id": "cubic_forward_extrapolation",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-linear_divisor_remainder",
+      "family": "algebra",
+      "template_id": "linear_divisor_remainder",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-quadratic_divisor_linear_coefficient",
+      "family": "algebra",
+      "template_id": "quadratic_divisor_linear_coefficient",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-partial_fraction_coefficient",
+      "family": "algebra",
+      "template_id": "partial_fraction_coefficient",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-weighted_geometric_four_terms",
+      "family": "algebra",
+      "template_id": "weighted_geometric_four_terms",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-telescoping_reciprocal_sum",
+      "family": "algebra",
+      "template_id": "telescoping_reciprocal_sum",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-piecewise_charge_inverse",
+      "family": "algebra",
+      "template_id": "piecewise_charge_inverse",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-nested_absolute_positive_sum",
+      "family": "algebra",
+      "template_id": "nested_absolute_positive_sum",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-affine_fixed_point",
+      "family": "algebra",
+      "template_id": "affine_fixed_point",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-affine_composition_commutator",
+      "family": "algebra",
+      "template_id": "affine_composition_commutator",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-inverse_matrix_offdiagonal",
+      "family": "algebra",
+      "template_id": "inverse_matrix_offdiagonal",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-canceled_pole_domain",
+      "family": "algebra",
+      "template_id": "canceled_pole_domain",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-exponent_difference_value",
+      "family": "algebra",
+      "template_id": "exponent_difference_value",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-rational_asymptote_offset",
+      "family": "algebra",
+      "template_id": "rational_asymptote_offset",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-mean_after_removal_inverse",
+      "family": "algebra",
+      "template_id": "mean_after_removal_inverse",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-triple_intersection_inverse",
+      "family": "algebra",
+      "template_id": "triple_intersection_inverse",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-algebra-three_by_three_determinant",
+      "family": "algebra",
+      "template_id": "three_by_three_determinant",
+      "independent_method": "Recover exact roots or solve constraints by rational Gaussian elimination, polynomial division, exhaustive integer-root checks or independent evaluation.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-belt_linear_speed",
+      "family": "units",
+      "template_id": "belt_linear_speed",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-hydraulic_output_stroke",
+      "family": "units",
+      "template_id": "hydraulic_output_stroke",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-centrifugal_force_ratio",
+      "family": "units",
+      "template_id": "centrifugal_force_ratio",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-series_spring_extension",
+      "family": "units",
+      "template_id": "series_spring_extension",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-flywheel_energy_removed",
+      "family": "units",
+      "template_id": "flywheel_energy_removed",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-thermal_gap_closure",
+      "family": "units",
+      "template_id": "thermal_gap_closure",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-ice_melt_equilibrium",
+      "family": "units",
+      "template_id": "ice_melt_equilibrium",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-mixed_absolute_humidity",
+      "family": "units",
+      "template_id": "mixed_absolute_humidity",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-pipe_area_velocity",
+      "family": "units",
+      "template_id": "pipe_area_velocity",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-evaporating_reservoir_fill",
+      "family": "units",
+      "template_id": "evaporating_reservoir_fill",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-continuous_dosing_yield",
+      "family": "units",
+      "template_id": "continuous_dosing_yield",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-evaporation_target_concentration",
+      "family": "units",
+      "template_id": "evaporation_target_concentration",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-radiative_power_ratio",
+      "family": "units",
+      "template_id": "radiative_power_ratio",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-thin_lens_object_distance",
+      "family": "units",
+      "template_id": "thin_lens_object_distance",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-optical_two_material_time",
+      "family": "units",
+      "template_id": "optical_two_material_time",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-pulsed_peak_power",
+      "family": "units",
+      "template_id": "pulsed_peak_power",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-compressed_transfer_time",
+      "family": "units",
+      "template_id": "compressed_transfer_time",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-relative_clock_drift",
+      "family": "units",
+      "template_id": "relative_clock_drift",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-currency_round_trip_fees",
+      "family": "units",
+      "template_id": "currency_round_trip_fees",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-payload_dependent_fuel",
+      "family": "units",
+      "template_id": "payload_dependent_fuel",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-orbital_squared_period_ratio",
+      "family": "units",
+      "template_id": "orbital_squared_period_ratio",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-wave_beat_period",
+      "family": "units",
+      "template_id": "wave_beat_period",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-diffusion_length_time",
+      "family": "units",
+      "template_id": "diffusion_length_time",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "distinct_dependency",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    },
+    {
+      "group_id": "three-arm-v1-units-sheet_purchase_with_waste",
+      "family": "units",
+      "template_id": "sheet_purchase_with_waste",
+      "independent_method": "Convert each input to rational SI quantities; enforce dimension compatibility and conservation/scaling before converting the requested output unit.",
+      "novelty_class": "close_transfer",
+      "independent_novelty_review": "A new declared dependency/query shape with both variants in one group; related prior shapes are explicitly labeled. This is not proof of mathematical independence."
+    }
+  ],
+  "semantic_binding": "The frozen input_sha256 binds complete prompts, semantic parameters, flags, aliases and witnesses. Independent derivations use parameters only; bank validation separately binds prompts to deterministic construction. Read-only human review examines wording and conditional information sets."
+}

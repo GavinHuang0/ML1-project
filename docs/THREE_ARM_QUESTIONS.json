@@ -1,0 +1,2962 @@
+{
+  "manifest_id": "three-arm-question-bank-v1-questions-only",
+  "scope": "Questions only; no answers, parameters, or witnesses.",
+  "questions": [
+    {
+      "id": "three-arm-v1-reasoning-01-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-replacement_count_variance",
+      "template_id": "replacement_count_variance",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. Draw uniformly four times with replacement, mixing each time. Let X count red draws. What is Var(X)=E[(X-E[X])*(X-E[X])]?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Variance of a replacement red count",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-replacement_count"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Variance of a replacement red count. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-01-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-replacement_count_variance",
+      "template_id": "replacement_count_variance",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. Draw uniformly four times with replacement, mixing each time. Let X count red draws. What is Var(X)=E[(X-E[X])*(X-E[X])]?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Variance of a replacement red count",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-replacement_count"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Variance of a replacement red count. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-02-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-depletion_indicator_covariance",
+      "template_id": "depletion_indicator_covariance",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. Draw twice uniformly without replacement. Let I and J be 1 when the first and second draw, respectively, is red, otherwise 0. What is Cov(I,J)=E[I*J]-E[I]*E[J]? The answer may be negative.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Signed covariance of two depleted indicators",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-reasoning-two_red"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Signed covariance of two depleted indicators. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-02-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-depletion_indicator_covariance",
+      "template_id": "depletion_indicator_covariance",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. Draw twice uniformly without replacement. Let I and J be 1 when the first and second draw, respectively, is red, otherwise 0. What is Cov(I,J)=E[I*J]-E[I]*E[J]? The answer may be negative.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Signed covariance of two depleted indicators",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-reasoning-two_red"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Signed covariance of two depleted indicators. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-03-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-conditioned_sample_mean",
+      "template_id": "conditioned_sample_mean",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. Draw four uniformly without replacement. Given the first draw is red, what is the expected total number of red balls in all four draws?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Mean color count given an observed prefix",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-reasoning-two_red_given_first"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Mean color count given an observed prefix. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-03-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-conditioned_sample_mean",
+      "template_id": "conditioned_sample_mean",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. Draw four uniformly without replacement. Given the first draw is red, what is the expected total number of red balls in all four draws?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Mean color count given an observed prefix",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-reasoning-two_red_given_first"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Mean color count given an observed prefix. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-04-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-first_red_mean_rank",
+      "template_id": "first_red_mean_rank",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. Arrange all balls in a uniformly random order. Counting positions from 1, what is the expected position of the first red ball?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Mean first-red rank in a full random ordering",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-capped_first_red_expectation"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Mean first-red rank in a full random ordering. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-04-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-first_red_mean_rank",
+      "template_id": "first_red_mean_rank",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. Arrange all balls in a uniformly random order. Counting positions from 1, what is the expected position of the first red ball?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Mean first-red rank in a full random ordering",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-capped_first_red_expectation"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Mean first-red rank in a full random ordering. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-05-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-uncapped_both_colors_mean",
+      "template_id": "uncapped_both_colors_mean",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. Draw uniformly with replacement and mixing until both colors have appeared, with no cap on the draw count. What is the expected total number of draws?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Mean replacement time to collect both colors",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-reasoning-capped_both_colors_expectation"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Mean replacement time to collect both colors. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-05-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-uncapped_both_colors_mean",
+      "template_id": "uncapped_both_colors_mean",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. Draw uniformly with replacement and mixing until both colors have appeared, with no cap on the draw count. What is the expected total number of draws?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Mean replacement time to collect both colors",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-reasoning-capped_both_colors_expectation"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Mean replacement time to collect both colors. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-06-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-two_red_spacing",
+      "template_id": "two_red_spacing",
+      "variant_index": 1,
+      "prompt": "An urn has exactly 2 red and 4 blue balls. Arrange all 6 balls uniformly at random. What is the probability exactly one ball lies between the two red balls?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Exact spacing of two red positions",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Exact spacing of two red positions. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-06-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-two_red_spacing",
+      "template_id": "two_red_spacing",
+      "variant_index": 2,
+      "prompt": "An urn has exactly 2 red and 6 blue balls. Arrange all 8 balls uniformly at random. What is the probability exactly one ball lies between the two red balls?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Exact spacing of two red positions",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Exact spacing of two red positions. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-07-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-adjacent_red_pairs_mean",
+      "template_id": "adjacent_red_pairs_mean",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. Arrange all balls uniformly at random. Count adjacent position pairs in which both balls are red; overlapping pairs count separately. What is the expected count?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Mean number of adjacent red-red position pairs",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-reasoning-expected_matching_pairs"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Mean number of adjacent red-red position pairs. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-07-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-adjacent_red_pairs_mean",
+      "template_id": "adjacent_red_pairs_mean",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. Arrange all balls uniformly at random. Count adjacent position pairs in which both balls are red; overlapping pairs count separately. What is the expected count?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Mean number of adjacent red-red position pairs",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-reasoning-expected_matching_pairs"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Mean number of adjacent red-red position pairs. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-08-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-one_length_two_red_run",
+      "template_id": "one_length_two_red_run",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. Draw three times uniformly with replacement and mixing. What is the probability the color string contains a maximal run of exactly two reds (RRB or BRR, with RRR excluded)?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "A maximal red run of length two in three trials",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-replacement_count"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: A maximal red run of length two in three trials. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-08-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-one_length_two_red_run",
+      "template_id": "one_length_two_red_run",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. Draw three times uniformly with replacement and mixing. What is the probability the color string contains a maximal run of exactly two reds (RRB or BRR, with RRR excluded)?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "A maximal red run of length two in three trials",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-replacement_count"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: A maximal red run of length two in three trials. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-09-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-four_without_adjacent_red",
+      "template_id": "four_without_adjacent_red",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. Draw four times uniformly with replacement and mixing. What is the probability no two red draws occupy consecutive positions?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Avoid adjacent successes in four replacement trials",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Avoid adjacent successes in four replacement trials. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-09-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-four_without_adjacent_red",
+      "template_id": "four_without_adjacent_red",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. Draw four times uniformly with replacement and mixing. What is the probability no two red draws occupy consecutive positions?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Avoid adjacent successes in four replacement trials",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Avoid adjacent successes in four replacement trials. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-10-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-red_run_count_mean",
+      "template_id": "red_run_count_mean",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. Draw four times uniformly with replacement and mixing. A red run starts at a red first draw or at a red draw immediately after a blue draw. What is the expected number of red runs?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Mean number of red runs in a replacement sequence",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Mean number of red runs in a replacement sequence. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-10-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-red_run_count_mean",
+      "template_id": "red_run_count_mean",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. Draw four times uniformly with replacement and mixing. A red run starts at a red first draw or at a red draw immediately after a blue draw. What is the expected number of red runs?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Mean number of red runs in a replacement sequence",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Mean number of red runs in a replacement sequence. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-11-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-two_disjoint_mixed_pairs",
+      "template_id": "two_disjoint_mixed_pairs",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. Draw four uniformly without replacement. Form pairs from positions (1,2) and (3,4). What is the probability both pairs contain one red and one blue?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Two disjoint sample pairs must each be mixed",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-reasoning-ordered_red_blue"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Two disjoint sample pairs must each be mixed. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-11-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-two_disjoint_mixed_pairs",
+      "template_id": "two_disjoint_mixed_pairs",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. Draw four uniformly without replacement. Form pairs from positions (1,2) and (3,4). What is the probability both pairs contain one red and one blue?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Two disjoint sample pairs must each be mixed",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-reasoning-ordered_red_blue"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Two disjoint sample pairs must each be mixed. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-12-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-marked_blue_conditioned_mean",
+      "template_id": "marked_blue_conditioned_mean",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. Exactly one blue ball is marked. Choose a uniformly random three-ball subset. Given that it contains the marked ball, what is the expected number of red balls in the subset?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Mean red count after conditioning on labeled inclusion",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-reasoning-marked_ball_given_any_red"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Mean red count after conditioning on labeled inclusion. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-12-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-marked_blue_conditioned_mean",
+      "template_id": "marked_blue_conditioned_mean",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. Exactly one blue ball is marked. Choose a uniformly random three-ball subset. Given that it contains the marked ball, what is the expected number of red balls in the subset?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Mean red count after conditioning on labeled inclusion",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-reasoning-marked_ball_given_any_red"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Mean red count after conditioning on labeled inclusion. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-13-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-simultaneous_swap_joint",
+      "template_id": "simultaneous_swap_joint",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. A second urn has 4 red and 2 blue. Independently choose one uniformly random ball from each urn, exchange those two balls simultaneously, then mix. Draw one uniformly from each resulting urn, independently conditional on their compositions. What is the probability both final draws are red?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Joint observation after a simultaneous urn exchange",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-reasoning-roundtrip_transfer"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Joint observation after a simultaneous urn exchange. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-13-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-simultaneous_swap_joint",
+      "template_id": "simultaneous_swap_joint",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. A second urn has 5 red and 3 blue. Independently choose one uniformly random ball from each urn, exchange those two balls simultaneously, then mix. Draw one uniformly from each resulting urn, independently conditional on their compositions. What is the probability both final draws are red?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Joint observation after a simultaneous urn exchange",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-reasoning-roundtrip_transfer"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Joint observation after a simultaneous urn exchange. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-14-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-swap_origin_posterior",
+      "template_id": "swap_origin_posterior",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. A second urn has 4 red and 2 blue. Independently select one ball from each urn uniformly, exchange them simultaneously, and mix. A fresh uniform draw from the first urn is red. What is the posterior probability the ball originally selected from the first urn for exchange was red?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Infer a donor color from a post-exchange observation",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-random_transfer"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Infer a donor color from a post-exchange observation. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-14-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-swap_origin_posterior",
+      "template_id": "swap_origin_posterior",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. A second urn has 5 red and 3 blue. Independently select one ball from each urn uniformly, exchange them simultaneously, and mix. A fresh uniform draw from the first urn is red. What is the posterior probability the ball originally selected from the first urn for exchange was red?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Infer a donor color from a post-exchange observation",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-random_transfer"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Infer a donor color from a post-exchange observation. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-15-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-common_red_labels_mean",
+      "template_id": "common_red_labels_mean",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. Choose a uniformly random two-ball subset, restore the full urn, then independently choose another uniformly random two-ball subset. What is the expected number of individual red labels belonging to both subsets?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Expected red-label overlap of independent subsets",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-reasoning-distinct_individuals_replacement"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Expected red-label overlap of independent subsets. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-15-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-common_red_labels_mean",
+      "template_id": "common_red_labels_mean",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. Choose a uniformly random two-ball subset, restore the full urn, then independently choose another uniformly random two-ball subset. What is the expected number of individual red labels belonging to both subsets?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Expected red-label overlap of independent subsets",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-reasoning-distinct_individuals_replacement"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Expected red-label overlap of independent subsets. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-16-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-identity_given_color_collision",
+      "template_id": "identity_given_color_collision",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. Draw twice uniformly with replacement and mixing. Given that the colors match, what is the probability both draws selected the same individual ball?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Label collision conditional on color collision",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-reasoning-same_color"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Label collision conditional on color collision. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-16-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-identity_given_color_collision",
+      "template_id": "identity_given_color_collision",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. Draw twice uniformly with replacement and mixing. Given that the colors match, what is the probability both draws selected the same individual ball?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Label collision conditional on color collision",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-reasoning-same_color"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Label collision conditional on color collision. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-17-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-capped_red_reward",
+      "template_id": "capped_red_reward",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. Draw uniformly with replacement and mixing until the first blue or until three draws have been made. Earn one point per red draw and zero for blue. What is the expected total score?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Expected accumulated red reward before first blue",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-capped_first_red_expectation"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Expected accumulated red reward before first blue. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-17-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-capped_red_reward",
+      "template_id": "capped_red_reward",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. Draw uniformly with replacement and mixing until the first blue or until three draws have been made. Earn one point per red draw and zero for blue. What is the expected total score?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Expected accumulated red reward before first blue",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-capped_first_red_expectation"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Expected accumulated red reward before first blue. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-18-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-inserted_color_posterior",
+      "template_id": "inserted_color_posterior",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. Independently insert one extra ball: red with probability 2/5, otherwise blue. Mix and draw two uniformly without replacement; both are red. What is the posterior probability the inserted ball was red?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Infer a hidden inserted ball from depleted observations",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-hidden_urn_posterior"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Infer a hidden inserted ball from depleted observations. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-18-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-inserted_color_posterior",
+      "template_id": "inserted_color_posterior",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. Independently insert one extra ball: red with probability 3/5, otherwise blue. Mix and draw two uniformly without replacement; both are red. What is the posterior probability the inserted ball was red?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Infer a hidden inserted ball from depleted observations",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-hidden_urn_posterior"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Infer a hidden inserted ball from depleted observations. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-19-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-weighted_replacement_majority",
+      "template_id": "weighted_replacement_majority",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. On each draw every red ball has selection weight 2 and every blue ball weight 1; select proportionally to individual weight. Draw three times with replacement and mixing. What is the probability more draws are red than blue?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Weighted per-ball replacement majority",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-weighted_without_replacement"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Weighted per-ball replacement majority. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-19-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-weighted_replacement_majority",
+      "template_id": "weighted_replacement_majority",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. On each draw every red ball has selection weight 3 and every blue ball weight 1; select proportionally to individual weight. Draw three times with replacement and mixing. What is the probability more draws are red than blue?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Weighted per-ball replacement majority",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-weighted_without_replacement"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Weighted per-ball replacement majority. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-20-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-size_biased_urn_origin",
+      "template_id": "size_biased_urn_origin",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. Urn B has 4 red and 2 blue. Choose urn A with probability 8/14, otherwise B, then draw one uniform ball from the chosen urn. Given it is red, what is the probability urn A was chosen?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Infer origin after a size-biased urn choice",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-hidden_urn_posterior"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Infer origin after a size-biased urn choice. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-20-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-size_biased_urn_origin",
+      "template_id": "size_biased_urn_origin",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. Urn B has 5 red and 3 blue. Choose urn A with probability 11/19, otherwise B, then draw one uniform ball from the chosen urn. Given it is red, what is the probability urn A was chosen?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Infer origin after a size-biased urn choice",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-hidden_urn_posterior"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Infer origin after a size-biased urn choice. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-21-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-reinforced_fraction_variance",
+      "template_id": "reinforced_fraction_variance",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. Draw one uniform ball, return it, and add 2 extra balls of the same color. Let Z be the red fraction of the resulting urn, before any further draw. What is Var(Z)?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Variance of a random reinforced urn composition",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-same_reinforcement"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Variance of a random reinforced urn composition. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-21-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-reinforced_fraction_variance",
+      "template_id": "reinforced_fraction_variance",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. Draw one uniform ball, return it, and add 3 extra balls of the same color. Let Z be the red fraction of the resulting urn, before any further draw. What is Var(Z)?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Variance of a random reinforced urn composition",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-same_reinforcement"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Variance of a random reinforced urn composition. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-22-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-prefix_given_sample_majority",
+      "template_id": "prefix_given_sample_majority",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. Draw three uniformly without replacement. Given that at least two drawn balls are red, what is the probability the first drawn ball is red?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Position posterior given a depleted sample majority",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-reasoning-majority_red"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Position posterior given a depleted sample majority. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-22-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-prefix_given_sample_majority",
+      "template_id": "prefix_given_sample_majority",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. Draw three uniformly without replacement. Given that at least two drawn balls are red, what is the probability the first drawn ball is red?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Position posterior given a depleted sample majority",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-reasoning-majority_red"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Position posterior given a depleted sample majority. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-23-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-green_before_any_red",
+      "template_id": "green_before_any_red",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. Add exactly one green ball, mix, and inspect a uniformly random ordering of the entire urn. What is the probability the green ball appears before every red ball? Blue positions are unrestricted.",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Competing first-arrival ranks with irrelevant blue balls",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Competing first-arrival ranks with irrelevant blue balls. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-23-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-green_before_any_red",
+      "template_id": "green_before_any_red",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. Add exactly one green ball, mix, and inspect a uniformly random ordering of the entire urn. What is the probability the green ball appears before every red ball? Blue positions are unrestricted.",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Competing first-arrival ranks with irrelevant blue balls",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Competing first-arrival ranks with irrelevant blue balls. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-24-01",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-replacement_three_color_cover",
+      "template_id": "replacement_three_color_cover",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue individually distinct balls. Add 2 green balls. Draw four uniformly with replacement and mixing. What is the probability all three colors appear at least once?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Three-category coverage under replacement",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-expected_distinct_colors",
+        "full-v1-reasoning-one_of_each"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Three-category coverage under replacement. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-reasoning-24-02",
+      "family": "reasoning",
+      "group_id": "three-arm-v1-reasoning-replacement_three_color_cover",
+      "template_id": "replacement_three_color_cover",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 7 blue individually distinct balls. Add 3 green balls. Draw four uniformly with replacement and mixing. What is the probability all three colors appear at least once?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Three-category coverage under replacement",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-expected_distinct_colors",
+        "full-v1-reasoning-one_of_each"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Three-category coverage under replacement. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-01-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-exactly_two_of_three_posterior",
+      "template_id": "exactly_two_of_three_posterior",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. A test has P(+|Y=1)=4/5 and P(+|Y=0)=1/10. Three tests are independent given Y. Only the message 'exactly two positive' is received; identities are hidden. What is P(Y=1|message)?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Posterior from an anonymous two-of-three count",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-exactly_one_positive"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Posterior from an anonymous two-of-three count. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-01-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-exactly_two_of_three_posterior",
+      "template_id": "exactly_two_of_three_posterior",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. A test has P(+|Y=1)=9/10 and P(+|Y=0)=1/5. Three tests are independent given Y. Only the message 'exactly two positive' is received; identities are hidden. What is P(Y=1|message)?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Posterior from an anonymous two-of-three count",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-exactly_one_positive"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Posterior from an anonymous two-of-three count. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-02-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-unanimous_hidden_sign",
+      "template_id": "unanimous_hidden_sign",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. A test has P(+|Y=1)=4/5 and P(+|Y=0)=1/10. Three tests are independent given Y. You learn only that all three signs agree, without learning whether positive or negative. What is P(Y=1|agreement)?",
+      "probability": true,
+      "difficulty": "hard",
+      "structural_signature": "Posterior after unanimity with its sign hidden",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Posterior after unanimity with its sign hidden. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-02-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-unanimous_hidden_sign",
+      "template_id": "unanimous_hidden_sign",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. A test has P(+|Y=1)=9/10 and P(+|Y=0)=1/5. Three tests are independent given Y. You learn only that all three signs agree, without learning whether positive or negative. What is P(Y=1|agreement)?",
+      "probability": true,
+      "difficulty": "hard",
+      "structural_signature": "Posterior after unanimity with its sign hidden",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Posterior after unanimity with its sign hidden. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-03-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-positive_sensor_correct_given_conflict",
+      "template_id": "positive_sensor_correct_given_conflict",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. A test has P(+|Y=1)=4/5 and P(+|Y=0)=1/10. Two tests are independent given Y. You learn exactly one was positive, without its identity. What is the probability that the positive report, whichever it was, equals the true state?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Correctness of a sign under anonymous conflict",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-exactly_one_positive"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Correctness of a sign under anonymous conflict. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-03-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-positive_sensor_correct_given_conflict",
+      "template_id": "positive_sensor_correct_given_conflict",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. A test has P(+|Y=1)=9/10 and P(+|Y=0)=1/5. Two tests are independent given Y. You learn exactly one was positive, without its identity. What is the probability that the positive report, whichever it was, equals the true state?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Correctness of a sign under anonymous conflict",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-exactly_one_positive"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Correctness of a sign under anonymous conflict. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-04-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-flipped_majority_channel",
+      "template_id": "flipped_majority_channel",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. A test has P(+|Y=1)=4/5 and P(+|Y=0)=1/10. Three conditionally independent tests vote; majority positive is encoded as 1. Independently flip that one majority bit with probability 1/10. The received bit is 1. What is P(Y=1|received bit)?",
+      "probability": true,
+      "difficulty": "hard",
+      "structural_signature": "Posterior from a corrupted majority aggregate",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-noisy_channel",
+        "long-v1-evidence-majority_decision_accuracy"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Posterior from a corrupted majority aggregate. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-04-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-flipped_majority_channel",
+      "template_id": "flipped_majority_channel",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. A test has P(+|Y=1)=9/10 and P(+|Y=0)=1/5. Three conditionally independent tests vote; majority positive is encoded as 1. Independently flip that one majority bit with probability 1/5. The received bit is 1. What is P(Y=1|received bit)?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Posterior from a corrupted majority aggregate",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-noisy_channel",
+        "long-v1-evidence-majority_decision_accuracy"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Posterior from a corrupted majority aggregate. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-05-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-shared_polarity_fault_posterior",
+      "template_id": "shared_polarity_fault_posterior",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. A test has P(+|Y=1)=4/5 and P(+|Y=0)=1/10. Generate two independent reports given Y, then with independent probability 1/5 a shared fault flips BOTH signs. Reports are observed as first +, second -. What is the posterior probability that shared fault occurred?",
+      "probability": true,
+      "difficulty": "hard",
+      "structural_signature": "Shared sign-flip fault under a discordant observation",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-evidence-shared_fault_mode"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Shared sign-flip fault under a discordant observation. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-05-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-shared_polarity_fault_posterior",
+      "template_id": "shared_polarity_fault_posterior",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. A test has P(+|Y=1)=9/10 and P(+|Y=0)=1/5. Generate two independent reports given Y, then with independent probability 3/10 a shared fault flips BOTH signs. Reports are observed as first +, second -. What is the posterior probability that shared fault occurred?",
+      "probability": true,
+      "difficulty": "hard",
+      "structural_signature": "Shared sign-flip fault under a discordant observation",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-evidence-shared_fault_mode"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Shared sign-flip fault under a discordant observation. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-06-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-required_likelihood_ratio",
+      "template_id": "required_likelihood_ratio",
+      "variant_index": 1,
+      "prompt": "A hidden state has prior P(Y=1)=3/10. An observation E has nonzero likelihood under both states and yields P(Y=1|E)=7/10. What is P(E|Y=1)/P(E|Y=0)?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Likelihood ratio from prior and target posterior odds",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-evidence-recover_sensitivity"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Likelihood ratio from prior and target posterior odds. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-06-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-required_likelihood_ratio",
+      "template_id": "required_likelihood_ratio",
+      "variant_index": 2,
+      "prompt": "A hidden state has prior P(Y=1)=2/5. An observation E has nonzero likelihood under both states and yields P(Y=1|E)=4/5. What is P(E|Y=1)/P(E|Y=0)?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Likelihood ratio from prior and target posterior odds",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-evidence-recover_sensitivity"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Likelihood ratio from prior and target posterior odds. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-07-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-recover_false_positive",
+      "template_id": "recover_false_positive",
+      "variant_index": 1,
+      "prompt": "A hidden binary state has prior P(Y=1)=3/10. A test has P(+|Y=1)=4/5, unknown P(+|Y=0), and overall positive probability 31/100. Find P(+|Y=0).",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Recover the other observation likelihood from prevalence",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-evidence-recover_prior",
+        "long-v1-evidence-recover_sensitivity"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Recover the other observation likelihood from prevalence. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-07-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-recover_false_positive",
+      "template_id": "recover_false_positive",
+      "variant_index": 2,
+      "prompt": "A hidden binary state has prior P(Y=1)=2/5. A test has P(+|Y=1)=9/10, unknown P(+|Y=0), and overall positive probability 12/25. Find P(+|Y=0).",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Recover the other observation likelihood from prevalence",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-evidence-recover_prior",
+        "long-v1-evidence-recover_sensitivity"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Recover the other observation likelihood from prevalence. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-08-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-negative_predictive_after_positive",
+      "template_id": "negative_predictive_after_positive",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. A test has P(+|Y=1)=4/5 and P(+|Y=0)=1/10. Two tests are independent given Y. The first is positive. What is the probability the second is negative?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Predict a future negative after a positive",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-posterior_predictive"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Predict a future negative after a positive. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-08-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-negative_predictive_after_positive",
+      "template_id": "negative_predictive_after_positive",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. A test has P(+|Y=1)=9/10 and P(+|Y=0)=1/5. Two tests are independent given Y. The first is positive. What is the probability the second is negative?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Predict a future negative after a positive",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-posterior_predictive"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Predict a future negative after a positive. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-09-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-two_item_count_given_any_positive",
+      "template_id": "two_item_count_given_any_positive",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. A test has P(+|Y=1)=4/5 and P(+|Y=0)=1/10. Two independent items each have this prior and one such test. Tests are independent given the two states. You learn at least one test was positive but not which. What is the expected number of items whose true state is 1?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Mean true-state count after a pooled report event",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-evidence-two_item_state_difference"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Mean true-state count after a pooled report event. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-09-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-two_item_count_given_any_positive",
+      "template_id": "two_item_count_given_any_positive",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. A test has P(+|Y=1)=9/10 and P(+|Y=0)=1/5. Two independent items each have this prior and one such test. Tests are independent given the two states. You learn at least one test was positive but not which. What is the expected number of items whose true state is 1?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Mean true-state count after a pooled report event",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-evidence-two_item_state_difference"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Mean true-state count after a pooled report event. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-10-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-two_items_both_true_given_agreement",
+      "template_id": "two_items_both_true_given_agreement",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. A test has P(+|Y=1)=4/5 and P(+|Y=0)=1/10. Two independent items each have this prior and one such test. Tests are independent given the two states. You learn the two test signs agree, without their sign. What is the probability both true states are 1?",
+      "probability": true,
+      "difficulty": "hard",
+      "structural_signature": "Joint item posterior under sign agreement",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-evidence-two_item_state_difference"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Joint item posterior under sign agreement. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-10-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-two_items_both_true_given_agreement",
+      "template_id": "two_items_both_true_given_agreement",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. A test has P(+|Y=1)=9/10 and P(+|Y=0)=1/5. Two independent items each have this prior and one such test. Tests are independent given the two states. You learn the two test signs agree, without their sign. What is the probability both true states are 1?",
+      "probability": true,
+      "difficulty": "hard",
+      "structural_signature": "Joint item posterior under sign agreement",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-evidence-two_item_state_difference"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Joint item posterior under sign agreement. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-11-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-correlated_hidden_parity",
+      "template_id": "correlated_hidden_parity",
+      "variant_index": 1,
+      "prompt": "Hidden binary Y,Z have joint probabilities P(0,0)=3/10, P(0,1)=1/5, P(1,0)=1/10, P(1,1)=2/5. A report is positive with probability 4/5 if Y and Z differ and 1/10 if equal. Given a positive report, what is P(Y=1)?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Parity observation with an explicitly correlated hidden pair",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-evidence-two_hidden_xor"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Parity observation with an explicitly correlated hidden pair. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-11-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-correlated_hidden_parity",
+      "template_id": "correlated_hidden_parity",
+      "variant_index": 2,
+      "prompt": "Hidden binary Y,Z have joint probabilities P(0,0)=1/5, P(0,1)=3/10, P(1,0)=1/5, P(1,1)=3/10. A report is positive with probability 9/10 if Y and Z differ and 1/5 if equal. Given a positive report, what is P(Y=1)?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Parity observation with an explicitly correlated hidden pair",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-evidence-two_hidden_xor"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Parity observation with an explicitly correlated hidden pair. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-12-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-three_state_posterior_odds",
+      "template_id": "three_state_posterior_odds",
+      "variant_index": 1,
+      "prompt": "H is 0,1,2 with prior probabilities 1/5, 3/10, 1/2. A positive report has likelihoods 1/10, 2/5, 7/10 in those states. Given positive, what is P(H=2|+)/P(H=0|+)?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Posterior odds between two states of a ternary system",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-three_state"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Posterior odds between two states of a ternary system. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-12-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-three_state_posterior_odds",
+      "template_id": "three_state_posterior_odds",
+      "variant_index": 2,
+      "prompt": "H is 0,1,2 with prior probabilities 3/10, 3/10, 2/5. A positive report has likelihoods 1/5, 2/5, 4/5 in those states. Given positive, what is P(H=2|+)/P(H=0|+)?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Posterior odds between two states of a ternary system",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-three_state"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Posterior odds between two states of a ternary system. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-13-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-two_report_bayes_factor",
+      "template_id": "two_report_bayes_factor",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. A test has P(+|Y=1)=4/5 and P(+|Y=0)=1/10. Two tests are independent given Y; the first is positive and second negative. What is the likelihood ratio P(+,-|Y=1)/P(+,-|Y=0)?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Bayes factor of discordant asymmetric reports",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-asymmetric_positive"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Bayes factor of discordant asymmetric reports. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-13-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-two_report_bayes_factor",
+      "template_id": "two_report_bayes_factor",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. A test has P(+|Y=1)=9/10 and P(+|Y=0)=1/5. Two tests are independent given Y; the first is positive and second negative. What is the likelihood ratio P(+,-|Y=1)/P(+,-|Y=0)?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Bayes factor of discordant asymmetric reports",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-asymmetric_positive"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Bayes factor of discordant asymmetric reports. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-14-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-copied_report_and_direct_test",
+      "template_id": "copied_report_and_direct_test",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. A test has P(+|Y=1)=4/5 and P(+|Y=0)=1/10. Generate A and B independently given Y. A's sign is hidden; an independent channel flips A with probability 1/5 to produce C. Observe C+ and B-. What is P(Y=1|C+,B-)?",
+      "probability": true,
+      "difficulty": "hard",
+      "structural_signature": "Noisy child of one report plus a direct independent report",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-noisy_channel"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Noisy child of one report plus a direct independent report. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-14-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-copied_report_and_direct_test",
+      "template_id": "copied_report_and_direct_test",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. A test has P(+|Y=1)=9/10 and P(+|Y=0)=1/5. Generate A and B independently given Y. A's sign is hidden; an independent channel flips A with probability 3/10 to produce C. Observe C+ and B-. What is P(Y=1|C+,B-)?",
+      "probability": true,
+      "difficulty": "hard",
+      "structural_signature": "Noisy child of one report plus a direct independent report",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-noisy_channel"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Noisy child of one report plus a direct independent report. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-15-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-shared_type_predictive",
+      "template_id": "shared_type_predictive",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. A test has P(+|Y=1)=4/5 and P(+|Y=0)=1/10. Independently select type A with probability 2/5, otherwise type B. A uses the stated likelihoods; B uses P(+|Y=1)=3/5, P(+|Y=0)=3/10. Two tests share that type and are independent given Y and type. The first is positive. What is the probability the second is positive?",
+      "probability": true,
+      "difficulty": "hard",
+      "structural_signature": "Future report prediction with one shared latent sensor type",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-latent_sensor_type",
+        "fresh-v1-evidence-posterior_predictive"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Future report prediction with one shared latent sensor type. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-15-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-shared_type_predictive",
+      "template_id": "shared_type_predictive",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. A test has P(+|Y=1)=9/10 and P(+|Y=0)=1/5. Independently select type A with probability 3/5, otherwise type B. A uses the stated likelihoods; B uses P(+|Y=1)=7/10, P(+|Y=0)=3/10. Two tests share that type and are independent given Y and type. The first is positive. What is the probability the second is positive?",
+      "probability": true,
+      "difficulty": "hard",
+      "structural_signature": "Future report prediction with one shared latent sensor type",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-latent_sensor_type",
+        "fresh-v1-evidence-posterior_predictive"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Future report prediction with one shared latent sensor type. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-16-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-type_given_discordant_pair",
+      "template_id": "type_given_discordant_pair",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. A test has P(+|Y=1)=4/5 and P(+|Y=0)=1/10. Independently select type A with probability 2/5, otherwise B. Type A uses the stated likelihoods; B has likelihoods 3/5 under Y=1 and 3/10 under Y=0. Both tests share this type and are independent given Y,type. Observe first + and second -. What is P(type A|reports)?",
+      "probability": true,
+      "difficulty": "hard",
+      "structural_signature": "Infer a common sensor type from an ordered conflict",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-evidence-joint_state_type"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Infer a common sensor type from an ordered conflict. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-16-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-type_given_discordant_pair",
+      "template_id": "type_given_discordant_pair",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. A test has P(+|Y=1)=9/10 and P(+|Y=0)=1/5. Independently select type A with probability 3/5, otherwise B. Type A uses the stated likelihoods; B has likelihoods 7/10 under Y=1 and 3/10 under Y=0. Both tests share this type and are independent given Y,type. Observe first + and second -. What is P(type A|reports)?",
+      "probability": true,
+      "difficulty": "hard",
+      "structural_signature": "Infer a common sensor type from an ordered conflict",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-evidence-joint_state_type"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Infer a common sensor type from an ordered conflict. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-17-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-risk_stratum_posterior",
+      "template_id": "risk_stratum_posterior",
+      "variant_index": 1,
+      "prompt": "An item belongs to high-risk stratum with probability 2/5, otherwise low. P(Y=1|high)=3/5 and P(Y=1|low)=1/5. A test has positive likelihood 4/5 under Y=1 and 1/10 under Y=0, independent of stratum given Y. Given positive, what is P(high stratum|+)?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Infer latent risk stratum after a positive test",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-stratified_population"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Infer latent risk stratum after a positive test. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-17-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-risk_stratum_posterior",
+      "template_id": "risk_stratum_posterior",
+      "variant_index": 2,
+      "prompt": "An item belongs to high-risk stratum with probability 3/5, otherwise low. P(Y=1|high)=7/10 and P(Y=1|low)=3/10. A test has positive likelihood 9/10 under Y=1 and 1/5 under Y=0, independent of stratum given Y. Given positive, what is P(high stratum|+)?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Infer latent risk stratum after a positive test",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-stratified_population"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Infer latent risk stratum after a positive test. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-18-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-state_dependent_selection",
+      "template_id": "state_dependent_selection",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. A test has P(+|Y=1)=4/5 and P(+|Y=0)=1/10. An item is selected with probability 7/10 if Y=1 and 3/10 if Y=0. Selection and test sign are independent given Y. This item was selected and tested positive. What is P(Y=1|selected,+)?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Posterior after state-dependent selection and testing",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-evidence-informative_missing_report"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Posterior after state-dependent selection and testing. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-18-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-state_dependent_selection",
+      "template_id": "state_dependent_selection",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. A test has P(+|Y=1)=9/10 and P(+|Y=0)=1/5. An item is selected with probability 4/5 if Y=1 and 2/5 if Y=0. Selection and test sign are independent given Y. This item was selected and tested positive. What is P(Y=1|selected,+)?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Posterior after state-dependent selection and testing",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-evidence-informative_missing_report"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Posterior after state-dependent selection and testing. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-19-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-conditional_decision_loss",
+      "template_id": "conditional_decision_loss",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. A test has P(+|Y=1)=4/5 and P(+|Y=0)=1/10. A positive test is observed. Predicting state 1 incurs loss 3 if Y=0 and zero if Y=1; predicting 0 incurs loss 8 if Y=1. What is the conditional expected loss specifically of predicting 1?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Conditional expected loss of an affirmative decision",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Conditional expected loss of an affirmative decision. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-19-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-conditional_decision_loss",
+      "template_id": "conditional_decision_loss",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. A test has P(+|Y=1)=9/10 and P(+|Y=0)=1/5. A positive test is observed. Predicting state 1 incurs loss 4 if Y=0 and zero if Y=1; predicting 0 incurs loss 9 if Y=1. What is the conditional expected loss specifically of predicting 1?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Conditional expected loss of an affirmative decision",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Conditional expected loss of an affirmative decision. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-20-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-finite_lot_sensor_truth",
+      "template_id": "finite_lot_sensor_truth",
+      "variant_index": 1,
+      "prompt": "A lot contains 3 state-1 and 5 state-0 items. Select two uniformly without replacement. Each selected item is independently tested, with positive likelihood 4/5 if state 1 and 1/10 if state 0. Both tests are positive. What is the probability both selected true states are 1?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Finite-lot state inference from two positive tests",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-evidence-two_item_state_difference"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Finite-lot state inference from two positive tests. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-20-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-finite_lot_sensor_truth",
+      "template_id": "finite_lot_sensor_truth",
+      "variant_index": 2,
+      "prompt": "A lot contains 4 state-1 and 6 state-0 items. Select two uniformly without replacement. Each selected item is independently tested, with positive likelihood 9/10 if state 1 and 1/5 if state 0. Both tests are positive. What is the probability both selected true states are 1?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Finite-lot state inference from two positive tests",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-evidence-two_item_state_difference"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Finite-lot state inference from two positive tests. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-21-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-pooled_noisy_or_both_true",
+      "template_id": "pooled_noisy_or_both_true",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. A test has P(+|Y=1)=4/5 and P(+|Y=0)=1/10. Two independent items each have this prior. One pooled sensor is positive with the stated sensitivity if at least one true state is 1, otherwise with the stated false-positive probability. Given pooled positive, what is the probability both states are 1?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Joint hidden-state posterior after a noisy pooled OR",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Joint hidden-state posterior after a noisy pooled OR. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-21-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-pooled_noisy_or_both_true",
+      "template_id": "pooled_noisy_or_both_true",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. A test has P(+|Y=1)=9/10 and P(+|Y=0)=1/5. Two independent items each have this prior. One pooled sensor is positive with the stated sensitivity if at least one true state is 1, otherwise with the stated false-positive probability. Given pooled positive, what is the probability both states are 1?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Joint hidden-state posterior after a noisy pooled OR",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Joint hidden-state posterior after a noisy pooled OR. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-22-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-recover_markov_activation",
+      "template_id": "recover_markov_activation",
+      "variant_index": 1,
+      "prompt": "A binary state starts with P(Y1=1)=3/10. Its transition has P(Y2=0|Y1=1)=3/10 and unknown P(Y2=1|Y1=0). The marginal P(Y2=1) is 7/20. Find the unknown transition probability.",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Infer one hidden transition rate from a marginal state rate",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-markov_state"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Infer one hidden transition rate from a marginal state rate. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-22-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-recover_markov_activation",
+      "template_id": "recover_markov_activation",
+      "variant_index": 2,
+      "prompt": "A binary state starts with P(Y1=1)=2/5. Its transition has P(Y2=0|Y1=1)=2/5 and unknown P(Y2=1|Y1=0). The marginal P(Y2=1) is 21/50. Find the unknown transition probability.",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Infer one hidden transition rate from a marginal state rate",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-markov_state"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Infer one hidden transition rate from a marginal state rate. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-23-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-posterior_transition_event",
+      "template_id": "posterior_transition_event",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. A test has P(+|Y=1)=4/5 and P(+|Y=0)=1/10. The state transitions to Y2 with P(Y2=1|Y=0)=1/5 and P(Y2=0|Y=1)=3/10. The stated sensor tests Y2 and reports positive. What is P(Y2 differs from Y|positive)?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Posterior of a hidden state change given a later test",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-markov_state"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Posterior of a hidden state change given a later test. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-23-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-posterior_transition_event",
+      "template_id": "posterior_transition_event",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. A test has P(+|Y=1)=9/10 and P(+|Y=0)=1/5. The state transitions to Y2 with P(Y2=1|Y=0)=3/10 and P(Y2=0|Y=1)=2/5. The stated sensor tests Y2 and reports positive. What is P(Y2 differs from Y|positive)?",
+      "probability": true,
+      "difficulty": "moderate",
+      "structural_signature": "Posterior of a hidden state change given a later test",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-markov_state"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Posterior of a hidden state change given a later test. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-24-01",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-two_time_state_equality",
+      "template_id": "two_time_state_equality",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. A test has P(+|Y=1)=4/5 and P(+|Y=0)=1/10. Test the initial Y, then transition to Y2 with P(Y2=1|Y=0)=1/5 and P(Y2=0|Y=1)=3/10, and test Y2 with the same likelihoods. Sensor noise is independent across times given states. Both tests are positive. What is P(Y2=Y|both positive)?",
+      "probability": true,
+      "difficulty": "hard",
+      "structural_signature": "Endpoint equality posterior under two temporal readings",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-evidence-smoothing_initial"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Endpoint equality posterior under two temporal readings. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-evidence-24-02",
+      "family": "evidence",
+      "group_id": "three-arm-v1-evidence-two_time_state_equality",
+      "template_id": "two_time_state_equality",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. A test has P(+|Y=1)=9/10 and P(+|Y=0)=1/5. Test the initial Y, then transition to Y2 with P(Y2=1|Y=0)=3/10 and P(Y2=0|Y=1)=2/5, and test Y2 with the same likelihoods. Sensor noise is independent across times given states. Both tests are positive. What is P(Y2=Y|both positive)?",
+      "probability": true,
+      "difficulty": "hard",
+      "structural_signature": "Endpoint equality posterior under two temporal readings",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-evidence-smoothing_initial"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Endpoint equality posterior under two temporal readings. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-01-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-cubic_mixed_invariant",
+      "template_id": "cubic_mixed_invariant",
+      "variant_index": 1,
+      "prompt": "Real x,y satisfy x+y=10 and x*y=21. Find x*x*y+x*y*y.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Mixed cubic invariant from elementary symmetric constraints",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-algebra-sum_cubes_product"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Mixed cubic invariant from elementary symmetric constraints. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-01-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-cubic_mixed_invariant",
+      "template_id": "cubic_mixed_invariant",
+      "variant_index": 2,
+      "prompt": "Real x,y satisfy x+y=13 and x*y=36. Find x*x*y+x*y*y.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Mixed cubic invariant from elementary symmetric constraints",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-algebra-sum_cubes_product"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Mixed cubic invariant from elementary symmetric constraints. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-02-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-bounded_congruence_solution",
+      "template_id": "bounded_congruence_solution",
+      "variant_index": 1,
+      "prompt": "Find the unique integer x with 0<=x<35 such that dividing x by 5 leaves remainder 3, and dividing x by 7 leaves remainder 2.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Recover a bounded integer from two coprime modular constraints",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Recover a bounded integer from two coprime modular constraints. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-02-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-bounded_congruence_solution",
+      "template_id": "bounded_congruence_solution",
+      "variant_index": 2,
+      "prompt": "Find the unique integer x with 0<=x<77 such that dividing x by 7 leaves remainder 4, and dividing x by 11 leaves remainder 9.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Recover a bounded integer from two coprime modular constraints",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Recover a bounded integer from two coprime modular constraints. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-03-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-arithmetic_square_sum",
+      "template_id": "arithmetic_square_sum",
+      "variant_index": 1,
+      "prompt": "Find the sum of (2*j+1)*(2*j+1) over every integer j from 3 through 13, inclusive.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Sum squared terms of a finite arithmetic progression",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Sum squared terms of a finite arithmetic progression. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-03-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-arithmetic_square_sum",
+      "template_id": "arithmetic_square_sum",
+      "variant_index": 2,
+      "prompt": "Find the sum of (3*j+2)*(3*j+2) over every integer j from 4 through 15, inclusive.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Sum squared terms of a finite arithmetic progression",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Sum squared terms of a finite arithmetic progression. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-04-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-quadratic_integral_endpoint",
+      "template_id": "quadratic_integral_endpoint",
+      "variant_index": 1,
+      "prompt": "For real t define p(t)=a*t*t+2, with unknown a. Its definite integral from 0 to 3 is 42. You may use that the integral of a*t*t+b from 0 to L is a*L*L*L/3+b*L. Find p(3).",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Infer a quadratic endpoint from its integral and intercept",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Infer a quadratic endpoint from its integral and intercept. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-04-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-quadratic_integral_endpoint",
+      "template_id": "quadratic_integral_endpoint",
+      "variant_index": 2,
+      "prompt": "For real t define p(t)=a*t*t+3, with unknown a. Its definite integral from 0 to 4 is 356/3. You may use that the integral of a*t*t+b from 0 to L is a*L*L*L/3+b*L. Find p(4).",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Infer a quadratic endpoint from its integral and intercept",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Infer a quadratic endpoint from its integral and intercept. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-05-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-cyclic_weighted_three_system",
+      "template_id": "cyclic_weighted_three_system",
+      "variant_index": 1,
+      "prompt": "Real x,y,z satisfy 2*x+y=8, 3*y+z=17, x+2*z=12. Find z.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Weighted cyclic three-variable system",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-algebra-three_pairwise_sums"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Weighted cyclic three-variable system. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-05-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-cyclic_weighted_three_system",
+      "template_id": "cyclic_weighted_three_system",
+      "variant_index": 2,
+      "prompt": "Real x,y,z satisfy 2*x+y=11, 3*y+z=21, x+2*z=15. Find z.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Weighted cyclic three-variable system",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-algebra-three_pairwise_sums"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Weighted cyclic three-variable system. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-06-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-quadratic_vertex_value",
+      "template_id": "quadratic_vertex_value",
+      "variant_index": 1,
+      "prompt": "For real t define q(t)=2*(t-1)*(t-7). What is the minimum value of q(t)?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Extremal value of a factored quadratic",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Extremal value of a factored quadratic. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-06-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-quadratic_vertex_value",
+      "template_id": "quadratic_vertex_value",
+      "variant_index": 2,
+      "prompt": "For real t define q(t)=3*(t-2)*(t-8). What is the minimum value of q(t)?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Extremal value of a factored quadratic",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Extremal value of a factored quadratic. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-07-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-quadratic_equal_values_constant",
+      "template_id": "quadratic_equal_values_constant",
+      "variant_index": 1,
+      "prompt": "A quadratic q(t)=2*t*t+b*t+c has q(1)=q(5)=9. Find c.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Recover a quadratic constant from equal noncentral values",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-algebra-quadratic_interpolation"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Recover a quadratic constant from equal noncentral values. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-07-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-quadratic_equal_values_constant",
+      "template_id": "quadratic_equal_values_constant",
+      "variant_index": 2,
+      "prompt": "A quadratic q(t)=3*t*t+b*t+c has q(2)=q(6)=10. Find c.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Recover a quadratic constant from equal noncentral values",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-algebra-quadratic_interpolation"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Recover a quadratic constant from equal noncentral values. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-08-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-cubic_forward_extrapolation",
+      "template_id": "cubic_forward_extrapolation",
+      "variant_index": 1,
+      "prompt": "A polynomial p of degree at most three has p(0)=2, p(1)=7, p(2)=18, p(3)=41. Find p(4).",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Four-constraint cubic extrapolation",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-algebra-quadratic_interpolation"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Four-constraint cubic extrapolation. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-08-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-cubic_forward_extrapolation",
+      "template_id": "cubic_forward_extrapolation",
+      "variant_index": 2,
+      "prompt": "A polynomial p of degree at most three has p(0)=3, p(1)=9, p(2)=23, p(3)=51. Find p(4).",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Four-constraint cubic extrapolation",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-algebra-quadratic_interpolation"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Four-constraint cubic extrapolation. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-09-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-linear_divisor_remainder",
+      "template_id": "linear_divisor_remainder",
+      "variant_index": 1,
+      "prompt": "Divide p(t)=2*t*t*t+3*t*t+(-4)*t+7 by t-3. What is the constant remainder?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Polynomial remainder from a linear divisor",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Polynomial remainder from a linear divisor. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-09-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-linear_divisor_remainder",
+      "template_id": "linear_divisor_remainder",
+      "variant_index": 2,
+      "prompt": "Divide p(t)=3*t*t*t+4*t*t+(-5)*t+8 by t-4. What is the constant remainder?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Polynomial remainder from a linear divisor",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Polynomial remainder from a linear divisor. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-10-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-quadratic_divisor_linear_coefficient",
+      "template_id": "quadratic_divisor_linear_coefficient",
+      "variant_index": 1,
+      "prompt": "Divide t*t*t by t*t-2*t-3. The remainder is A*t+B. Find A.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Linear coefficient in a quadratic polynomial remainder",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Linear coefficient in a quadratic polynomial remainder. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-10-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-quadratic_divisor_linear_coefficient",
+      "template_id": "quadratic_divisor_linear_coefficient",
+      "variant_index": 2,
+      "prompt": "Divide t*t*t by t*t-3*t-4. The remainder is A*t+B. Find A.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Linear coefficient in a quadratic polynomial remainder",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Linear coefficient in a quadratic polynomial remainder. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-11-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-partial_fraction_coefficient",
+      "template_id": "partial_fraction_coefficient",
+      "variant_index": 1,
+      "prompt": "For every real t outside the poles, A/(t+2)+B/(t+5)=(7*t+11)/((t+2)*(t+5)). Find A.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Coefficient in a rational identity",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Coefficient in a rational identity. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-11-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-partial_fraction_coefficient",
+      "template_id": "partial_fraction_coefficient",
+      "variant_index": 2,
+      "prompt": "For every real t outside the poles, A/(t+3)+B/(t+6)=(9*t+14)/((t+3)*(t+6)). Find A.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Coefficient in a rational identity",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Coefficient in a rational identity. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-12-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-weighted_geometric_four_terms",
+      "template_id": "weighted_geometric_four_terms",
+      "variant_index": 1,
+      "prompt": "Let r=1/2. Find r+2*r*r+3*r*r*r+4*r*r*r*r.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Index-weighted finite geometric sum",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-algebra-geometric_three_sum"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Index-weighted finite geometric sum. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-12-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-weighted_geometric_four_terms",
+      "template_id": "weighted_geometric_four_terms",
+      "variant_index": 2,
+      "prompt": "Let r=1/3. Find r+2*r*r+3*r*r*r+4*r*r*r*r.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Index-weighted finite geometric sum",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-algebra-geometric_three_sum"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Index-weighted finite geometric sum. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-13-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-telescoping_reciprocal_sum",
+      "template_id": "telescoping_reciprocal_sum",
+      "variant_index": 1,
+      "prompt": "Find the sum of 1/(j*(j+1)) over every integer j from 3 through 12, inclusive.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Telescoping a consecutive reciprocal-product series",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Telescoping a consecutive reciprocal-product series. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-13-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-telescoping_reciprocal_sum",
+      "template_id": "telescoping_reciprocal_sum",
+      "variant_index": 2,
+      "prompt": "Find the sum of 1/(j*(j+1)) over every integer j from 4 through 14, inclusive.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Telescoping a consecutive reciprocal-product series",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Telescoping a consecutive reciprocal-product series. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-14-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-piecewise_charge_inverse",
+      "template_id": "piecewise_charge_inverse",
+      "variant_index": 1,
+      "prompt": "For x>=0 a charge equals 1/5*x if x<=100; otherwise it equals 1/5*100+2/5*(x-100). The charge is 60. Find x.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Invert a continuous two-band piecewise charge",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Invert a continuous two-band piecewise charge. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-14-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-piecewise_charge_inverse",
+      "template_id": "piecewise_charge_inverse",
+      "variant_index": 2,
+      "prompt": "For x>=0 a charge equals 1/5*x if x<=120; otherwise it equals 1/5*120+2/5*(x-120). The charge is 72. Find x.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Invert a continuous two-band piecewise charge",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Invert a continuous two-band piecewise charge. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-15-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-nested_absolute_positive_sum",
+      "template_id": "nested_absolute_positive_sum",
+      "variant_index": 1,
+      "prompt": "Find the sum of all distinct strictly positive real solutions of ||x-4|-3|=2.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Positive-root sum with two nested absolute values",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-algebra-absolute_roots_positive_sum"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Positive-root sum with two nested absolute values. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-15-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-nested_absolute_positive_sum",
+      "template_id": "nested_absolute_positive_sum",
+      "variant_index": 2,
+      "prompt": "Find the sum of all distinct strictly positive real solutions of ||x-5|-4|=2.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Positive-root sum with two nested absolute values",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-algebra-absolute_roots_positive_sum"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Positive-root sum with two nested absolute values. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-16-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-affine_fixed_point",
+      "template_id": "affine_fixed_point",
+      "variant_index": 1,
+      "prompt": "Define f(t)=2/5*t+3. Find the real fixed point x satisfying f(x)=x.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Fixed point of an affine iteration",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-algebra-affine"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Fixed point of an affine iteration. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-16-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-affine_fixed_point",
+      "template_id": "affine_fixed_point",
+      "variant_index": 2,
+      "prompt": "Define f(t)=3/5*t+4. Find the real fixed point x satisfying f(x)=x.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Fixed point of an affine iteration",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-algebra-affine"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Fixed point of an affine iteration. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-17-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-affine_composition_commutator",
+      "template_id": "affine_composition_commutator",
+      "variant_index": 1,
+      "prompt": "Let f(t)=2*t+3 and g(t)=4*t+7. The difference f(g(t))-g(f(t)) is constant. Find that constant.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Input-independent difference of two affine compositions",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-algebra-nested_affine"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Input-independent difference of two affine compositions. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-17-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-affine_composition_commutator",
+      "template_id": "affine_composition_commutator",
+      "variant_index": 2,
+      "prompt": "Let f(t)=3*t+4 and g(t)=5*t+8. The difference f(g(t))-g(f(t)) is constant. Find that constant.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Input-independent difference of two affine compositions",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-algebra-nested_affine"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Input-independent difference of two affine compositions. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-18-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-inverse_matrix_offdiagonal",
+      "template_id": "inverse_matrix_offdiagonal",
+      "variant_index": 1,
+      "prompt": "Let M be the 2 by 2 matrix with rows (3,2) and (1,5). Find the entry in row 1 column 2 of its inverse, defined by M*M_inverse=identity.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Off-diagonal entry of an inverse matrix",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-algebra-general_two_by_two"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Off-diagonal entry of an inverse matrix. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-18-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-inverse_matrix_offdiagonal",
+      "template_id": "inverse_matrix_offdiagonal",
+      "variant_index": 2,
+      "prompt": "Let M be the 2 by 2 matrix with rows (4,2) and (1,6). Find the entry in row 1 column 2 of its inverse, defined by M*M_inverse=identity.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Off-diagonal entry of an inverse matrix",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-algebra-general_two_by_two"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Off-diagonal entry of an inverse matrix. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-19-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-canceled_pole_domain",
+      "template_id": "canceled_pole_domain",
+      "variant_index": 1,
+      "prompt": "Find the real solution x of (x*x-9)/(x-3)=11, with x!=3.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Solve a rational equation while excluding a canceled pole",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-algebra-mobius_inverse"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Solve a rational equation while excluding a canceled pole. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-19-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-canceled_pole_domain",
+      "template_id": "canceled_pole_domain",
+      "variant_index": 2,
+      "prompt": "Find the real solution x of (x*x-16)/(x-4)=14, with x!=4.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Solve a rational equation while excluding a canceled pole",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-algebra-mobius_inverse"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Solve a rational equation while excluding a canceled pole. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-20-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-exponent_difference_value",
+      "template_id": "exponent_difference_value",
+      "variant_index": 1,
+      "prompt": "For one fixed base a>0 with a!=1, real x,y satisfy a raised to x equals 8 and a raised to y equals 32. Find a raised to (y-x).",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Exponential invariant from two same-base values",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Exponential invariant from two same-base values. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-20-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-exponent_difference_value",
+      "template_id": "exponent_difference_value",
+      "variant_index": 2,
+      "prompt": "For one fixed base a>0 with a!=1, real x,y satisfy a raised to x equals 16 and a raised to y equals 64. Find a raised to (y-x).",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Exponential invariant from two same-base values",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Exponential invariant from two same-base values. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-21-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-rational_asymptote_offset",
+      "template_id": "rational_asymptote_offset",
+      "variant_index": 1,
+      "prompt": "For x!=-3, (2*x+7)/(x+3)=2+1/4. Find x.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Invert a linear fractional map at a known asymptote offset",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-algebra-mobius_inverse"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Invert a linear fractional map at a known asymptote offset. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-21-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-rational_asymptote_offset",
+      "template_id": "rational_asymptote_offset",
+      "variant_index": 2,
+      "prompt": "For x!=-4, (3*x+8)/(x+4)=3+1/5. Find x.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Invert a linear fractional map at a known asymptote offset",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-algebra-mobius_inverse"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Invert a linear fractional map at a known asymptote offset. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-22-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-mean_after_removal_inverse",
+      "template_id": "mean_after_removal_inverse",
+      "variant_index": 1,
+      "prompt": "A set of 12 values has mean 7. Remove 3 values; the remaining values have mean 6. What was the mean of the removed values?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Infer removed-group mean from two aggregate means",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Infer removed-group mean from two aggregate means. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-22-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-mean_after_removal_inverse",
+      "template_id": "mean_after_removal_inverse",
+      "variant_index": 2,
+      "prompt": "A set of 14 values has mean 8. Remove 4 values; the remaining values have mean 7. What was the mean of the removed values?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Infer removed-group mean from two aggregate means",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Infer removed-group mean from two aggregate means. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-23-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-triple_intersection_inverse",
+      "template_id": "triple_intersection_inverse",
+      "variant_index": 1,
+      "prompt": "Finite sets A,B,C have sizes 18,17,15; pairwise intersection sizes |A∩B|=7, |A∩C|=6, |B∩C|=5; and union size 35. Find |A∩B∩C|.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Recover a triple overlap by inclusion-exclusion",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Recover a triple overlap by inclusion-exclusion. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-23-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-triple_intersection_inverse",
+      "template_id": "triple_intersection_inverse",
+      "variant_index": 2,
+      "prompt": "Finite sets A,B,C have sizes 19,19,16; pairwise intersection sizes |A∩B|=8, |A∩C|=7, |B∩C|=6; and union size 37. Find |A∩B∩C|.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Recover a triple overlap by inclusion-exclusion",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Recover a triple overlap by inclusion-exclusion. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-24-01",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-three_by_three_determinant",
+      "template_id": "three_by_three_determinant",
+      "variant_index": 1,
+      "prompt": "Find the determinant of the 3 by 3 matrix with rows (2, 3, 1), (1, 4, 2), (3, 1, 5).",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Signed volume invariant of a dense three-by-three matrix",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Signed volume invariant of a dense three-by-three matrix. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-algebra-24-02",
+      "family": "algebra",
+      "group_id": "three-arm-v1-algebra-three_by_three_determinant",
+      "template_id": "three_by_three_determinant",
+      "variant_index": 2,
+      "prompt": "Find the determinant of the 3 by 3 matrix with rows (3, 3, 1), (1, 5, 2), (3, 1, 6).",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Signed volume invariant of a dense three-by-three matrix",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Signed volume invariant of a dense three-by-three matrix. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-01-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-belt_linear_speed",
+      "template_id": "belt_linear_speed",
+      "variant_index": 1,
+      "prompt": "A wheel of diameter 20 cm rotates at 150 revolutions per minute. A belt does not slip. Taking circumference=3.14*diameter exactly, what is belt speed in m/s? Use 100 cm=1 m and 60 seconds=1 minute.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Rotation-to-translation conversion through a belt",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-units-compound_gears"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Rotation-to-translation conversion through a belt. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-01-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-belt_linear_speed",
+      "template_id": "belt_linear_speed",
+      "variant_index": 2,
+      "prompt": "A wheel of diameter 24 cm rotates at 180 revolutions per minute. A belt does not slip. Taking circumference=3.14*diameter exactly, what is belt speed in m/s? Use 100 cm=1 m and 60 seconds=1 minute.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Rotation-to-translation conversion through a belt",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-units-compound_gears"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Rotation-to-translation conversion through a belt. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-02-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-hydraulic_output_stroke",
+      "template_id": "hydraulic_output_stroke",
+      "variant_index": 1,
+      "prompt": "A sealed ideal hydraulic system has piston areas 4 cm² and 10 cm². The first moves 15 cm inward. Incompressibility gives equal displaced volumes area times stroke. How far in cm does the other piston move outward?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Conserved displaced volume between unequal pistons",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Conserved displaced volume between unequal pistons. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-02-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-hydraulic_output_stroke",
+      "template_id": "hydraulic_output_stroke",
+      "variant_index": 2,
+      "prompt": "A sealed ideal hydraulic system has piston areas 5 cm² and 12 cm². The first moves 18 cm inward. Incompressibility gives equal displaced volumes area times stroke. How far in cm does the other piston move outward?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Conserved displaced volume between unequal pistons",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Conserved displaced volume between unequal pistons. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-03-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-centrifugal_force_ratio",
+      "template_id": "centrifugal_force_ratio",
+      "variant_index": 1,
+      "prompt": "At fixed mass a rotating rig has force F proportional to radius times rotational speed squared. Radius changes from 10 to 15 cm and speed from 120 to 180 rpm. What is final force divided by initial force?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Radius and squared-speed composition",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Radius and squared-speed composition. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-03-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-centrifugal_force_ratio",
+      "template_id": "centrifugal_force_ratio",
+      "variant_index": 2,
+      "prompt": "At fixed mass a rotating rig has force F proportional to radius times rotational speed squared. Radius changes from 11 to 17 cm and speed from 150 to 210 rpm. What is final force divided by initial force?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Radius and squared-speed composition",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Radius and squared-speed composition. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-04-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-series_spring_extension",
+      "template_id": "series_spring_extension",
+      "variant_index": 1,
+      "prompt": "Two ideal springs are in series, with stiffnesses 200 and 300 N/m. Each carries force 12 N. Extension of a spring is force divided by stiffness. What is total extension in centimetres?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Add two load-dependent elastic displacements",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-units-parallel_resistance"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Add two load-dependent elastic displacements. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-04-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-series_spring_extension",
+      "template_id": "series_spring_extension",
+      "variant_index": 2,
+      "prompt": "Two ideal springs are in series, with stiffnesses 300 and 400 N/m. Each carries force 16 N. Extension of a spring is force divided by stiffness. What is total extension in centimetres?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Add two load-dependent elastic displacements",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-units-parallel_resistance"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Add two load-dependent elastic displacements. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-05-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-flywheel_energy_removed",
+      "template_id": "flywheel_energy_removed",
+      "variant_index": 1,
+      "prompt": "A flywheel stores 900 J at speed 30 revolutions per second. Its stored energy is proportional to speed squared. How many joules are removed when it slows to 20 revolutions per second?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Energy difference under squared angular-speed scaling",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Energy difference under squared angular-speed scaling. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-05-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-flywheel_energy_removed",
+      "template_id": "flywheel_energy_removed",
+      "variant_index": 2,
+      "prompt": "A flywheel stores 1100 J at speed 40 revolutions per second. Its stored energy is proportional to speed squared. How many joules are removed when it slows to 25 revolutions per second?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Energy difference under squared angular-speed scaling",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Energy difference under squared angular-speed scaling. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-06-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-thermal_gap_closure",
+      "template_id": "thermal_gap_closure",
+      "variant_index": 1,
+      "prompt": "Two rods of lengths 2 and 3 m have linear expansion coefficients 1/1000 and 1/2000 per degree C. Their far ends are fixed; both expand toward the gap between their inner ends. The initial gap is large enough that the rods never contact. Both warm by 40 degrees C. Expansion=length*coefficient*temperature change. By how many millimetres does the gap shrink?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Two expansions consume a shared gap",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Two expansions consume a shared gap. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-06-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-thermal_gap_closure",
+      "template_id": "thermal_gap_closure",
+      "variant_index": 2,
+      "prompt": "Two rods of lengths 3 and 4 m have linear expansion coefficients 1/1000 and 1/2000 per degree C. Their far ends are fixed; both expand toward the gap between their inner ends. The initial gap is large enough that the rods never contact. Both warm by 50 degrees C. Expansion=length*coefficient*temperature change. By how many millimetres does the gap shrink?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Two expansions consume a shared gap",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Two expansions consume a shared gap. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-07-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-ice_melt_equilibrium",
+      "template_id": "ice_melt_equilibrium",
+      "variant_index": 1,
+      "prompt": "Mix 4 kg water at 40 C with 1/2 kg ice at 0 C in an insulated vessel. Water specific heat is 4 kJ/(kg*C), ice latent heat is 320 kJ/kg; all ice melts and no evaporation occurs. What is final temperature in C?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Latent heat followed by shared sensible heating",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-units-heat_equilibrium"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Latent heat followed by shared sensible heating. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-07-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-ice_melt_equilibrium",
+      "template_id": "ice_melt_equilibrium",
+      "variant_index": 2,
+      "prompt": "Mix 5 kg water at 45 C with 1/2 kg ice at 0 C in an insulated vessel. Water specific heat is 4 kJ/(kg*C), ice latent heat is 320 kJ/kg; all ice melts and no evaporation occurs. What is final temperature in C?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Latent heat followed by shared sensible heating",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-units-heat_equilibrium"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Latent heat followed by shared sensible heating. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-08-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-mixed_absolute_humidity",
+      "template_id": "mixed_absolute_humidity",
+      "variant_index": 1,
+      "prompt": "Mix 30 m³ of air containing 8 g water per m³ with 20 m³ containing 14 g/m³. Volumes add, with no condensation or loss. What is the mixture's absolute humidity in g/m³?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Volume-weighted moisture concentration",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-algebra-mixture"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Volume-weighted moisture concentration. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-08-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-mixed_absolute_humidity",
+      "template_id": "mixed_absolute_humidity",
+      "variant_index": 2,
+      "prompt": "Mix 40 m³ of air containing 9 g water per m³ with 25 m³ containing 15 g/m³. Volumes add, with no condensation or loss. What is the mixture's absolute humidity in g/m³?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Volume-weighted moisture concentration",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-algebra-mixture"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Volume-weighted moisture concentration. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-09-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-pipe_area_velocity",
+      "template_id": "pipe_area_velocity",
+      "variant_index": 1,
+      "prompt": "An incompressible fluid flows through round pipes of diameters 6 and 3 cm. Speed in the first is 2 m/s. Equal volume flow implies speed times diameter squared is constant. What is speed in the second pipe in m/s?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Flow continuity through circular cross-sections",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Flow continuity through circular cross-sections. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-09-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-pipe_area_velocity",
+      "template_id": "pipe_area_velocity",
+      "variant_index": 2,
+      "prompt": "An incompressible fluid flows through round pipes of diameters 7 and 4 cm. Speed in the first is 3 m/s. Equal volume flow implies speed times diameter squared is constant. What is speed in the second pipe in m/s?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Flow continuity through circular cross-sections",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Flow continuity through circular cross-sections. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-10-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-evaporating_reservoir_fill",
+      "template_id": "evaporating_reservoir_fill",
+      "variant_index": 1,
+      "prompt": "A reservoir has constant surface area 20 m². Water evaporates at 3 mm/hour while a pump adds 100 litres/hour. Starting empty, how many hours are needed to store 500 litres? Use 1 mm over 1 m²=1 litre; assume both rates stay constant.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Convert a depth-loss rate before net filling",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-units-two_inflows_and_drain"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Convert a depth-loss rate before net filling. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-10-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-evaporating_reservoir_fill",
+      "template_id": "evaporating_reservoir_fill",
+      "variant_index": 2,
+      "prompt": "A reservoir has constant surface area 25 m². Water evaporates at 4 mm/hour while a pump adds 120 litres/hour. Starting empty, how many hours are needed to store 600 litres? Use 1 mm over 1 m²=1 litre; assume both rates stay constant.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Convert a depth-loss rate before net filling",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-units-two_inflows_and_drain"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Convert a depth-loss rate before net filling. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-11-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-continuous_dosing_yield",
+      "template_id": "continuous_dosing_yield",
+      "variant_index": 1,
+      "prompt": "Water flows at 12 litres/minute. To reach retained additive concentration 5 mg/litre, only fraction 4/5 of injected additive remains in the stream. What constant injection rate in g/hour is required? Use 1000 mg=1 g and 60 minutes=1 hour.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Convert flow and concentration through a retention yield",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-units-divided_application"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Convert flow and concentration through a retention yield. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-11-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-continuous_dosing_yield",
+      "template_id": "continuous_dosing_yield",
+      "variant_index": 2,
+      "prompt": "Water flows at 15 litres/minute. To reach retained additive concentration 6 mg/litre, only fraction 4/5 of injected additive remains in the stream. What constant injection rate in g/hour is required? Use 1000 mg=1 g and 60 minutes=1 hour.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Convert flow and concentration through a retention yield",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-units-divided_application"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Convert flow and concentration through a retention yield. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-12-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-evaporation_target_concentration",
+      "template_id": "evaporation_target_concentration",
+      "variant_index": 1,
+      "prompt": "A well-mixed 40-litre solution has solute volume fraction 1/5. Pure solvent evaporates at 3 litres/hour; solute volume stays constant and volumes add. How many hours until solute fraction is 2/5?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Time to a concentration target under solvent-only loss",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-units-successive_drain_refill"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Time to a concentration target under solvent-only loss. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-12-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-evaporation_target_concentration",
+      "template_id": "evaporation_target_concentration",
+      "variant_index": 2,
+      "prompt": "A well-mixed 50-litre solution has solute volume fraction 1/5. Pure solvent evaporates at 4 litres/hour; solute volume stays constant and volumes add. How many hours until solute fraction is 2/5?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Time to a concentration target under solvent-only loss",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-units-successive_drain_refill"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Time to a concentration target under solvent-only loss. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-13-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-radiative_power_ratio",
+      "template_id": "radiative_power_ratio",
+      "variant_index": 1,
+      "prompt": "An ideal radiator's emitted power is proportional to absolute temperature to the fourth power, with fixed area. Temperature changes from 300 K to 450 K. What is final power divided by initial power?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Fourth-power temperature law in absolute units",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Fourth-power temperature law in absolute units. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-13-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-radiative_power_ratio",
+      "template_id": "radiative_power_ratio",
+      "variant_index": 2,
+      "prompt": "An ideal radiator's emitted power is proportional to absolute temperature to the fourth power, with fixed area. Temperature changes from 320 K to 490 K. What is final power divided by initial power?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Fourth-power temperature law in absolute units",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Fourth-power temperature law in absolute units. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-14-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-thin_lens_object_distance",
+      "template_id": "thin_lens_object_distance",
+      "variant_index": 1,
+      "prompt": "An ideal thin lens obeys 1/f=1/u+1/v with all lengths positive. Focal length f=12 cm and image distance v=36 cm. What is object distance u in centimetres?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Invert a reciprocal optical-distance law",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-algebra-harmonic_mean_inverse"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Invert a reciprocal optical-distance law. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-14-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-thin_lens_object_distance",
+      "template_id": "thin_lens_object_distance",
+      "variant_index": 2,
+      "prompt": "An ideal thin lens obeys 1/f=1/u+1/v with all lengths positive. Focal length f=15 cm and image distance v=45 cm. What is object distance u in centimetres?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Invert a reciprocal optical-distance law",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "fresh-v1-algebra-harmonic_mean_inverse"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Invert a reciprocal optical-distance law. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-15-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-optical_two_material_time",
+      "template_id": "optical_two_material_time",
+      "variant_index": 1,
+      "prompt": "A light pulse travels once through 60 cm of material with refractive index 3/2, then 90 cm with index 4/3. In each material speed equals c divided by its index, with c=300000000 m/s. Ignore boundary delays. What is total travel time in nanoseconds? Use 100 cm=1 m and 1000000000 ns=1 s.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Refractive speed conversion across two materials",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-units-layered_echo"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Refractive speed conversion across two materials. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-15-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-optical_two_material_time",
+      "template_id": "optical_two_material_time",
+      "variant_index": 2,
+      "prompt": "A light pulse travels once through 75 cm of material with refractive index 3/2, then 120 cm with index 5/3. In each material speed equals c divided by its index, with c=300000000 m/s. Ignore boundary delays. What is total travel time in nanoseconds? Use 100 cm=1 m and 1000000000 ns=1 s.",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Refractive speed conversion across two materials",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-units-layered_echo"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Refractive speed conversion across two materials. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-16-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-pulsed_peak_power",
+      "template_id": "pulsed_peak_power",
+      "variant_index": 1,
+      "prompt": "A device repeats 3 seconds on and 7 seconds off. Off power is zero; average power over a cycle is 45 W. What is its constant on power in W?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Infer active power from average and a zero-power duty interval",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-units-duty_cycle_energy"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Infer active power from average and a zero-power duty interval. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-16-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-pulsed_peak_power",
+      "template_id": "pulsed_peak_power",
+      "variant_index": 2,
+      "prompt": "A device repeats 4 seconds on and 8 seconds off. Off power is zero; average power over a cycle is 55 W. What is its constant on power in W?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Infer active power from average and a zero-power duty interval",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "long-v1-units-duty_cycle_energy"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Infer active power from average and a zero-power duty interval. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-17-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-compressed_transfer_time",
+      "template_id": "compressed_transfer_time",
+      "variant_index": 1,
+      "prompt": "A file has 120 decimal MB (1 MB=1000000 bytes). Compression retains fraction 3/5 of its bytes, then framing adds fraction 1/10 of the compressed size. A link sends 12 decimal megabits per second. Use 8 bits/byte and ignore setup time. How many seconds are required?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Compression, framing overhead and bit-rate conversion",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Compression, framing overhead and bit-rate conversion. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-17-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-compressed_transfer_time",
+      "template_id": "compressed_transfer_time",
+      "variant_index": 2,
+      "prompt": "A file has 150 decimal MB (1 MB=1000000 bytes). Compression retains fraction 3/5 of its bytes, then framing adds fraction 1/10 of the compressed size. A link sends 15 decimal megabits per second. Use 8 bits/byte and ignore setup time. How many seconds are required?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Compression, framing overhead and bit-rate conversion",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Compression, framing overhead and bit-rate conversion. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-18-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-relative_clock_drift",
+      "template_id": "relative_clock_drift",
+      "variant_index": 1,
+      "prompt": "Clock A gains 18 seconds per real day; B loses 12 seconds per real day. Initially A displays 90 seconds behind B. Treat rates as continuous. After how many real hours will their displays first match?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Relative drift resolves an initial displayed offset",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Relative drift resolves an initial displayed offset. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-18-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-relative_clock_drift",
+      "template_id": "relative_clock_drift",
+      "variant_index": 2,
+      "prompt": "Clock A gains 20 seconds per real day; B loses 13 seconds per real day. Initially A displays 105 seconds behind B. Treat rates as continuous. After how many real hours will their displays first match?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Relative drift resolves an initial displayed offset",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Relative drift resolves an initial displayed offset. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-19-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-currency_round_trip_fees",
+      "template_id": "currency_round_trip_fees",
+      "variant_index": 1,
+      "prompt": "In a hypothetical conversion, start with 200 units of A. Convert A to B at 3/2 B/A, deducting fee fraction 1/100 from the received B. Convert all B back at 3/5 A/B, again deducting fraction 1/100 from received A. How many A units remain?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Two directed conversions with sequential proportional fees",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-algebra-successive_discounts"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Two directed conversions with sequential proportional fees. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-19-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-currency_round_trip_fees",
+      "template_id": "currency_round_trip_fees",
+      "variant_index": 2,
+      "prompt": "In a hypothetical conversion, start with 250 units of A. Convert A to B at 3/2 B/A, deducting fee fraction 1/50 from the received B. Convert all B back at 3/5 A/B, again deducting fraction 1/50 from received A. How many A units remain?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Two directed conversions with sequential proportional fees",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-algebra-successive_discounts"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Two directed conversions with sequential proportional fees. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-20-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-payload_dependent_fuel",
+      "template_id": "payload_dependent_fuel",
+      "variant_index": 1,
+      "prompt": "A truck consumes (1/10+1/1000*payload_kg) litres/km. It drives 80 km carrying 200 kg, unloads fully, then drives 60 km empty. Ignore other fuel use. How many litres are consumed?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "A route with a payload change and affine distance consumption",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-units-remaining_fuel"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: A route with a payload change and affine distance consumption. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-20-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-payload_dependent_fuel",
+      "template_id": "payload_dependent_fuel",
+      "variant_index": 2,
+      "prompt": "A truck consumes (1/10+1/1000*payload_kg) litres/km. It drives 90 km carrying 250 kg, unloads fully, then drives 70 km empty. Ignore other fuel use. How many litres are consumed?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "A route with a payload change and affine distance consumption",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-units-remaining_fuel"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: A route with a payload change and affine distance consumption. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-21-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-orbital_squared_period_ratio",
+      "template_id": "orbital_squared_period_ratio",
+      "variant_index": 1,
+      "prompt": "For two orbits around the same central body, squared period T*T is proportional to orbital radius r*r*r. Radii are 2 and 6 arbitrary length units. What is (T2*T2)/(T1*T1)?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Cubic radius law for squared periods",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Cubic radius law for squared periods. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-21-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-orbital_squared_period_ratio",
+      "template_id": "orbital_squared_period_ratio",
+      "variant_index": 2,
+      "prompt": "For two orbits around the same central body, squared period T*T is proportional to orbital radius r*r*r. Radii are 3 and 8 arbitrary length units. What is (T2*T2)/(T1*T1)?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Cubic radius law for squared periods",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Cubic radius law for squared periods. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-22-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-wave_beat_period",
+      "template_id": "wave_beat_period",
+      "variant_index": 1,
+      "prompt": "Two steady tones have frequencies 440 and 444 Hz. Beat frequency is the positive difference of frequencies; time between beats is its reciprocal in seconds. What is that time in milliseconds?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Difference frequency followed by reciprocal-time conversion",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Difference frequency followed by reciprocal-time conversion. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-22-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-wave_beat_period",
+      "template_id": "wave_beat_period",
+      "variant_index": 2,
+      "prompt": "Two steady tones have frequencies 450 and 456 Hz. Beat frequency is the positive difference of frequencies; time between beats is its reciprocal in seconds. What is that time in milliseconds?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Difference frequency followed by reciprocal-time conversion",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Difference frequency followed by reciprocal-time conversion. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-23-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-diffusion_length_time",
+      "template_id": "diffusion_length_time",
+      "variant_index": 1,
+      "prompt": "For one fixed material, diffusion time is proportional to distance squared. A distance of 3 mm takes 12 seconds. How many minutes does distance 7 mm take?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Squared-distance time scaling",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Squared-distance time scaling. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-23-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-diffusion_length_time",
+      "template_id": "diffusion_length_time",
+      "variant_index": 2,
+      "prompt": "For one fixed material, diffusion time is proportional to distance squared. A distance of 4 mm takes 15 seconds. How many minutes does distance 8 mm take?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Squared-distance time scaling",
+      "novelty_class": "distinct_dependency",
+      "related_old_group_ids": [],
+      "novelty_rationale": "New declared dependency/query shape. The declared shape is: Squared-distance time scaling. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-24-01",
+      "family": "units",
+      "group_id": "three-arm-v1-units-sheet_purchase_with_waste",
+      "template_id": "sheet_purchase_with_waste",
+      "variant_index": 1,
+      "prompt": "A finished rectangular sheet is 30 cm by 20 cm and 1/2 cm thick. Material density is 4/5 g/cm³. Cutting discards fraction 1/10 of the purchased material mass. How many kilograms of material must be purchased?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Area-thickness-density mass with retained-fraction purchasing",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-units-density_mass"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Area-thickness-density mass with retained-fraction purchasing. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    },
+    {
+      "id": "three-arm-v1-units-24-02",
+      "family": "units",
+      "group_id": "three-arm-v1-units-sheet_purchase_with_waste",
+      "template_id": "sheet_purchase_with_waste",
+      "variant_index": 2,
+      "prompt": "A finished rectangular sheet is 35 cm by 25 cm and 1/2 cm thick. Material density is 4/5 g/cm³. Cutting discards fraction 1/10 of the purchased material mass. How many kilograms of material must be purchased?",
+      "probability": false,
+      "difficulty": "moderate",
+      "structural_signature": "Area-thickness-density mass with retained-fraction purchasing",
+      "novelty_class": "close_transfer",
+      "related_old_group_ids": [
+        "full-v1-units-density_mass"
+      ],
+      "novelty_rationale": "Close transfer to the named prior groups. The declared shape is: Area-thickness-density mass with retained-fraction purchasing. Shared identities and dependencies remain related; no mathematical independence is claimed."
+    }
+  ]
+}

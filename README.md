@@ -1,5 +1,7 @@
 # ML1 Project: communication versus self-revision
 
+**Fresh three-arm study ready to run:** 192 new questions in 96 template groups, three seed panels, eight updates/batches, both voters and warm-model timing; **72,000 answer calls**. Start with `.\tools\run_three_arm_study.ps1`. The selected model and exact scorer are unchanged. [Procedure and resume commands](docs/THREE_ARM_STUDY.md) · [Sample-size justification](analysis/three_arm_design/size_plan.md) · [All questions](docs/THREE_ARM_QUESTIONS.md). Setup and verification generated no benchmark answers.
+
 [Research manuscript](docs/MANUSCRIPT.md) · [Printable paper](output/pdf/peer_communication_manuscript.pdf) · [English literature-review translation](docs/literature/LITERATURE_REVIEW_ENGLISH.md) · [Source and build instructions](docs/manuscript/README.md). The paper centers on the fixed eight-round peer-access comparison, with the fresh token-budget study as a separate resource test. Manuscript literature claims are checked against primary sources.
 
 [Question-led project report](docs/PROJECT_REPORT.md): does peer access improve accuracy beyond private revision? The main eight-round comparison is followed by round-depth, voting and resource tests; full experimental designs and development history remain in appendices. It distinguishes the current answer from what a focused future confirmation would need to establish. Prepared November 30, 2026 from the preserved evidence; no new model inference.

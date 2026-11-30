@@ -1,0 +1,1612 @@
+{
+  "archived_reference": {
+    "effective_group_sd": 0.18352262954621032,
+    "fixed_panels": [
+      "panel-01",
+      "panel-02"
+    ],
+    "groups": 40,
+    "groups_by_family": {
+      "algebra": [
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0.25,
+            "current_round": -0.25
+          },
+          "group_id": "long-v1-algebra-absolute_roots_positive_sum",
+          "outcome_vector": "011111100000111111011000001001000000010010111000000011011110000011111111111111100111111111111111111111111111110001111111100111111111111111111111",
+          "question_ids": [
+            "long-v1-algebra-10-01",
+            "long-v1-algebra-10-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": -0.75,
+            "current_round": -0.5
+          },
+          "group_id": "long-v1-algebra-general_two_by_two",
+          "outcome_vector": "000000000000000000000000111000000001000000000000000000001100000000111011000000000000000000010001111011001111001111101000011111000000111000000011",
+          "question_ids": [
+            "long-v1-algebra-05-01",
+            "long-v1-algebra-05-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": -0.5,
+            "current_round": -0.5
+          },
+          "group_id": "long-v1-algebra-infinite_geometric_ratio",
+          "outcome_vector": "001111111001111111011111111001111111011000000011100000000111111001111111000000000000000000011111111011111111011111111011111111011111111011111111",
+          "question_ids": [
+            "long-v1-algebra-06-01",
+            "long-v1-algebra-06-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-algebra-inverse_second_order_recurrence",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-algebra-04-01",
+            "long-v1-algebra-04-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-algebra-mobius_composition_inverse",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-algebra-07-01",
+            "long-v1-algebra-07-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": -0.25,
+            "current_round": 0.5
+          },
+          "group_id": "long-v1-algebra-pair_products_square",
+          "outcome_vector": "011111111011111111000000001000000001001111111000111111000011110000011111000000011000000000000000011000000001111111111111111111110011100111111111",
+          "question_ids": [
+            "long-v1-algebra-03-01",
+            "long-v1-algebra-03-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-algebra-quadratic_interpolation",
+          "outcome_vector": "000000000000000000000001100000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-algebra-08-01",
+            "long-v1-algebra-08-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": -0.25
+          },
+          "group_id": "long-v1-algebra-reciprocal_difference_product",
+          "outcome_vector": "001101111001101111001110000000111111011000000011000000000000000010000000111100010111111111111111111111111111011100110011111111000111111001111111",
+          "question_ids": [
+            "long-v1-algebra-01-01",
+            "long-v1-algebra-01-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": -0.5,
+            "current_round": -0.5
+          },
+          "group_id": "long-v1-algebra-square_sum_from_sum_product",
+          "outcome_vector": "010000000010000000001111111011111111111000000111111111111111111111111111000000000000000000000000010000001111111111111111111111111111111111111111",
+          "question_ids": [
+            "long-v1-algebra-02-01",
+            "long-v1-algebra-02-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": -0.5,
+            "current_round": 0
+          },
+          "group_id": "long-v1-algebra-sum_cubes_product",
+          "outcome_vector": "011111111011111111000000000000110000000000000000000000000101111000001111000000000000000000011110110011111111000000000000000000000001100000000111",
+          "question_ids": [
+            "long-v1-algebra-09-01",
+            "long-v1-algebra-09-02"
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-evidence-informative_missing_report",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-evidence-01-01",
+            "long-v1-evidence-01-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-evidence-joint_state_type",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-evidence-03-01",
+            "long-v1-evidence-03-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-evidence-majority_decision_accuracy",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-evidence-05-01",
+            "long-v1-evidence-05-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-evidence-ordinal_observation",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-evidence-06-01",
+            "long-v1-evidence-06-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-evidence-recover_prior",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-evidence-07-01",
+            "long-v1-evidence-07-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-evidence-recover_sensitivity",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-evidence-08-01",
+            "long-v1-evidence-08-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-evidence-shared_fault_mode",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-evidence-02-01",
+            "long-v1-evidence-02-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-evidence-smoothing_initial",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-evidence-10-01",
+            "long-v1-evidence-10-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-evidence-two_hidden_xor",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-evidence-04-01",
+            "long-v1-evidence-04-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-evidence-two_item_state_difference",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-evidence-09-01",
+            "long-v1-evidence-09-02"
+          ]
+        }
+      ],
+      "reasoning": [
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-reasoning-adaptive_urn_switch",
+          "outcome_vector": "000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-reasoning-01-01",
+            "long-v1-reasoning-01-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-reasoning-capped_both_colors_expectation",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-reasoning-07-01",
+            "long-v1-reasoning-07-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-reasoning-distinct_individuals_replacement",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-reasoning-08-01",
+            "long-v1-reasoning-08-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": -0.25,
+            "current_round": 0
+          },
+          "group_id": "long-v1-reasoning-expected_matching_pairs",
+          "outcome_vector": "000000000000000000000000010000011111000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-reasoning-03-01",
+            "long-v1-reasoning-03-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0.25,
+            "current_round": 0.25
+          },
+          "group_id": "long-v1-reasoning-latent_replacement_protocol",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000011110000011111000000000000000000000000000111000000001000000000000000000",
+          "question_ids": [
+            "long-v1-reasoning-09-01",
+            "long-v1-reasoning-09-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-reasoning-latent_sample_size_posterior",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-reasoning-05-01",
+            "long-v1-reasoning-05-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-reasoning-marked_ball_given_any_red",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-reasoning-06-01",
+            "long-v1-reasoning-06-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-reasoning-positions_given_total_red",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-reasoning-10-01",
+            "long-v1-reasoning-10-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-reasoning-roundtrip_transfer",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-reasoning-02-01",
+            "long-v1-reasoning-02-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-reasoning-second_red_on_fourth",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-reasoning-04-01",
+            "long-v1-reasoning-04-02"
+          ]
+        }
+      ],
+      "units": [
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0.5,
+            "current_round": 0.25
+          },
+          "group_id": "long-v1-units-accelerated_motion",
+          "outcome_vector": "000000001000000000000000111000000000000101111000000111000000000000000000001000000000000000000000000000000000000011111000000011000000111000000000",
+          "question_ids": [
+            "long-v1-units-05-01",
+            "long-v1-units-05-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-units-charge_interval",
+          "outcome_vector": "000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-units-03-01",
+            "long-v1-units-03-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-units-compound_gears",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-units-07-01",
+            "long-v1-units-07-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0.25
+          },
+          "group_id": "long-v1-units-cubic_drag_power",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000001000101000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-units-10-01",
+            "long-v1-units-10-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": -0.25,
+            "current_round": 0.25
+          },
+          "group_id": "long-v1-units-duty_cycle_energy",
+          "outcome_vector": "111111111111111111111111110111111111111111111111111111111111111111111111000000111000000000000001111000000111111111111111111111111111111111111111",
+          "question_ids": [
+            "long-v1-units-09-01",
+            "long-v1-units-09-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": -0.75,
+            "current_round": -0.25
+          },
+          "group_id": "long-v1-units-gauge_compression",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000001010111001111111000100000000000000000111000000011111000000000000000000001111000000111111",
+          "question_ids": [
+            "long-v1-units-02-01",
+            "long-v1-units-02-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-units-layered_echo",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-units-08-01",
+            "long-v1-units-08-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": -0.25,
+            "current_round": 0.25
+          },
+          "group_id": "long-v1-units-lifting_turns",
+          "outcome_vector": "100000000110000000111110000111111111111111111111111111111111101111111111111111111111111111111011001111111111111111111111111111111111010111111111",
+          "question_ids": [
+            "long-v1-units-06-01",
+            "long-v1-units-06-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0.25,
+            "current_round": 0
+          },
+          "group_id": "long-v1-units-series_parallel_network",
+          "outcome_vector": "011000000011100000000101000000000000011010000011111111000000111000000000011111111011111111000000000000111111011111111011111111010000011010000011",
+          "question_ids": [
+            "long-v1-units-01-01",
+            "long-v1-units-01-02"
+          ]
+        },
+        {
+          "R8_paired_group_contrasts": {
+            "accumulated": 0,
+            "current_round": 0
+          },
+          "group_id": "long-v1-units-successive_drain_refill",
+          "outcome_vector": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "question_ids": [
+            "long-v1-units-04-01",
+            "long-v1-units-04-02"
+          ]
+        }
+      ]
+    },
+    "observed_primary_difference": -0.0125,
+    "questions": 80,
+    "unknown_returned_cost_accounting": {
+      "interpretation": "Measured returned-call costs exclude the aborted request; exact absolute token/time cost remains incomplete. The retained unknown request belongs to shared R0 and is logically charged equally to both policies, so its additive cost cancels in communication-minus-self time and equal-lambda utility contrasts under the declared common-initialization convention; this does not recover absolute totals.",
+      "unknown_request_count": 1,
+      "unknown_shared_initial_request": [
+        {
+          "active_call": {
+            "agent_id": 3,
+            "arm": "shared",
+            "call_index": 18108,
+            "panel_id": "panel-02",
+            "question_id": "long-v1-algebra-07-02",
+            "round": 0
+          },
+          "cost": "unknown unreturned request may have executed; excluded from durable token/time sums",
+          "explicit_resume": true,
+          "resumed_at": "2026-11-23T23:11:32.116033+00:00"
+        }
+      ],
+      "unknown_work_is_common_initialization": true,
+      "warm_policy_cost_accounting_complete": false
+    },
+    "variance_formula": "For equal groups per family: Var(family-macro mean) = mean(within-family group variances) / total_groups.",
+    "vector_order": {
+      "components_per_group": 144,
+      "encoding": "0/1 correctness; both variants, both fixed panels, arms, voters and R0-R8 remain one sampling unit",
+      "endpoints": [
+        [
+          "communication",
+          "current_round",
+          0
+        ],
+        [
+          "communication",
+          "current_round",
+          1
+        ],
+        [
+          "communication",
+          "current_round",
+          2
+        ],
+        [
+          "communication",
+          "current_round",
+          3
+        ],
+        [
+          "communication",
+          "current_round",
+          4
+        ],
+        [
+          "communication",
+          "current_round",
+          5
+        ],
+        [
+          "communication",
+          "current_round",
+          6
+        ],
+        [
+          "communication",
+          "current_round",
+          7
+        ],
+        [
+          "communication",
+          "current_round",
+          8
+        ],
+        [
+          "communication",
+          "accumulated",
+          0
+        ],
+        [
+          "communication",
+          "accumulated",
+          1
+        ],
+        [
+          "communication",
+          "accumulated",
+          2
+        ],
+        [
+          "communication",
+          "accumulated",
+          3
+        ],
+        [
+          "communication",
+          "accumulated",
+          4
+        ],
+        [
+          "communication",
+          "accumulated",
+          5
+        ],
+        [
+          "communication",
+          "accumulated",
+          6
+        ],
+        [
+          "communication",
+          "accumulated",
+          7
+        ],
+        [
+          "communication",
+          "accumulated",
+          8
+        ],
+        [
+          "self_revision",
+          "current_round",
+          0
+        ],
+        [
+          "self_revision",
+          "current_round",
+          1
+        ],
+        [
+          "self_revision",
+          "current_round",
+          2
+        ],
+        [
+          "self_revision",
+          "current_round",
+          3
+        ],
+        [
+          "self_revision",
+          "current_round",
+          4
+        ],
+        [
+          "self_revision",
+          "current_round",
+          5
+        ],
+        [
+          "self_revision",
+          "current_round",
+          6
+        ],
+        [
+          "self_revision",
+          "current_round",
+          7
+        ],
+        [
+          "self_revision",
+          "current_round",
+          8
+        ],
+        [
+          "self_revision",
+          "accumulated",
+          0
+        ],
+        [
+          "self_revision",
+          "accumulated",
+          1
+        ],
+        [
+          "self_revision",
+          "accumulated",
+          2
+        ],
+        [
+          "self_revision",
+          "accumulated",
+          3
+        ],
+        [
+          "self_revision",
+          "accumulated",
+          4
+        ],
+        [
+          "self_revision",
+          "accumulated",
+          5
+        ],
+        [
+          "self_revision",
+          "accumulated",
+          6
+        ],
+        [
+          "self_revision",
+          "accumulated",
+          7
+        ],
+        [
+          "self_revision",
+          "accumulated",
+          8
+        ]
+      ],
+      "outer": "sorted question_ids, then panel-01/panel-02, then endpoints below"
+    },
+    "within_family_group_variances": {
+      "algebra": 0.1,
+      "evidence": 0,
+      "reasoning": 0.00625,
+      "units": 0.02847222222222222
+    }
+  },
+  "five_point_80_percent_power_normal_sensitivity": [
+    {
+      "balanced_groups_for_at_least_80_percent_normal_power_at_5pp": 108,
+      "effective_group_sd": 0.18352262954621032,
+      "physical_generation_calls": 81000
+    },
+    {
+      "balanced_groups_for_at_least_80_percent_normal_power_at_5pp": 200,
+      "effective_group_sd": 0.25,
+      "physical_generation_calls": 150000
+    },
+    {
+      "balanced_groups_for_at_least_80_percent_normal_power_at_5pp": 284,
+      "effective_group_sd": 0.3,
+      "physical_generation_calls": 213000
+    }
+  ],
+  "input_bindings": [
+    {
+      "bytes": 22448,
+      "path": "analysis/three_arm_design/size_plan.py",
+      "sha256": "4468f74cd2acf6eef68ba6488bf13d1ef901b38de95986c96967eb03a2ea0ecf"
+    },
+    {
+      "bytes": 4544180,
+      "path": "archive/2026-11-23-long-horizon-results-v1/results/long-horizon-study/windows-v1/per_question.csv",
+      "sha256": "2d82510a63bf1e06a23f3ee5f2f8b0f41c5b3e932254e2f8de59990f7f28518f"
+    },
+    {
+      "bytes": 202662,
+      "path": "archive/2026-11-23-long-horizon-results-v1/results/long-horizon-study/windows-v1/plan.json",
+      "sha256": "8617023b634a501860acc4fd19a0ff1be5f8d01db4427f7551d710faceb3e6b0"
+    },
+    {
+      "bytes": 80267,
+      "path": "archive/2026-11-23-long-horizon-results-v1/analysis/long_horizon_results/audit.json",
+      "sha256": "28613faa66e3a4d41337ff9c8d632e851fedc54ee67db8c6e3e9f216ee7a4871"
+    },
+    {
+      "bytes": 16573,
+      "path": "archive/2026-11-23-long-horizon-results-v1/analysis/long_horizon_results/audit.py",
+      "sha256": "eafdb9413c9341422339e191c889a8f95dfef522fddd874a6cf8fc17ca28d9e3"
+    }
+  ],
+  "limitations": [
+    "The old forty groups and two fixed panels are planning evidence only; no archived outcome enters the new estimator.",
+    "Only ten observed groups per family support the empirical residual shape; zero observed variance in one family must not be interpreted as certainty. Inflated SD scenarios address uncertainty illustratively, not exhaustively.",
+    "Neither the third panel nor the independent arm has outcome evidence at the proposed design. Their variance and power are unknown; these projections concern C-S only and make no joint-superiority power claim.",
+    "Shifted and inflated continuous contrast residuals are sensitivity calculations, not synthetic binary model responses or a validated generative model.",
+    "A five-point practical difference is not an equivalence margin. Failure to reject zero would not establish practical equivalence; narrower intervals and any equivalence procedure require a separate prospective specification.",
+    "At 96 groups the .25/.30 SD scenarios have approximately five/six-point 95% half-widths and inadequate 80% power for five-point effects. Ten-point effects are more detectable under those assumptions.",
+    "Group bootstrap inference remains conditional on the three declared panels; numerical variants and fixed panels do not multiply the number of independent structural groups.",
+    "Warm cost is an illustrative serial operational-work proxy. New independent requests are priced at archived R0 cost; output lengths, model loading, failures, system changes and scorer overhead can alter it. It is not parallel deployment latency.",
+    "The archived aborted shared-initial request has unknown absolute time/tokens. Its missing cost is not recovered by these returned-call projections; future warmup and incident costs must be recorded separately.",
+    "Author fresh structural groups and independently audit their references before inference. Do not choose group count or remove questions using new correctness, agreement, eligibility or arm rankings."
+  ],
+  "new_model_calls": 0,
+  "planning_id": "three-arm-fixed-candidate-size-plan-v1",
+  "planning_method": {
+    "alpha": 0.05,
+    "draws_per_group_count": 20000,
+    "maximum_monte_carlo_standard_error": 0.0035355339059327377,
+    "multiplicity_sensitivity_alpha": 0.025,
+    "normal_cutoff_scope": "Planning approximation, not a guarantee of the future percentile-bootstrap test's coverage or power.",
+    "resampling": "Sample whole archived group vectors with replacement within each family; use equal fresh group counts per family. Project the current-R8 C-S contrast only after keeping all vector components together.",
+    "seed_plus_group_count": 20261130,
+    "simulation": "Center each family's archived contrast, correct empirical residual variance by n/(n-1), and inflate all group residuals to the scenario SD. Add stipulated effects 0, .05 or .10; compare with the two-sided known-variance normal cutoff. No fitted or simulated independent-arm correctness is invented.",
+    "third_panel": "No independence assumption or precision credit for the added third fixed panel; use the observed two-panel group scale unchanged, then inflate it in sensitivity scenarios."
+  },
+  "recommended_design": {
+    "fixed_panels": 3,
+    "groups": 96,
+    "groups_per_family": 24,
+    "physical_generation_calls": 72000,
+    "practical_effect_magnitude": 0.05,
+    "primary": "communication_minus_self_revision_current_round_R8",
+    "questions": 192,
+    "rationale": "96 fresh groups balance structural-authoring feasibility and approximately five-point precision under an inflated group SD of .25; this is not an 80%-power design for a five-point difference.",
+    "stopping": "Fixed complete sample; no outcome-based enlargement, trimming or early stopping; no new validation or round/voter selection.",
+    "variants_per_group": 2
+  },
+  "scenarios": [
+    {
+      "budget_proxy": {
+        "archived_mean_logical_costs": {
+          "communication_R8": {
+            "calls": 45,
+            "operational_seconds": 40.4510427294048,
+            "total_tokens": 51293.9625
+          },
+          "self_revision_R8": {
+            "calls": 45,
+            "operational_seconds": 36.394584750609646,
+            "total_tokens": 25622.0625
+          },
+          "shared_R0": {
+            "calls": 5,
+            "operational_seconds": 3.931432120615136,
+            "total_tokens": 1795.93125
+          }
+        },
+        "observed_returned_call_proxy_hours": 6.957710154954693,
+        "observed_returned_call_proxy_total_tokens": 21477010.5,
+        "per_question_panel_proxy": {
+          "calls": 125,
+          "operational_seconds": 104.3656523243204,
+          "total_tokens": 89487.54375
+        },
+        "physical_generation_calls": 30000,
+        "question_panel_outcomes": 240
+      },
+      "fixed_panels": 3,
+      "groups": 40,
+      "groups_per_family": 10,
+      "precision_and_power": [
+        {
+          "centered_group_resampling_error_95_interval": [
+            -0.052704627669472995,
+            0.059292706128157145
+          ],
+          "effect_sensitivity": [
+            {
+              "assumed_true_difference": 0,
+              "monte_carlo_standard_error": 0.001605144074530383,
+              "two_sided_normal_approximation_power_alpha_025": 0.02499999999999991,
+              "two_sided_normal_approximation_power_alpha_05": 0.050000000000000266,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.0545
+            },
+            {
+              "assumed_true_difference": 0.05,
+              "monte_carlo_standard_error": 0.0033895365464912753,
+              "two_sided_normal_approximation_power_alpha_025": 0.30216016343885266,
+              "two_sided_normal_approximation_power_alpha_05": 0.4064962167443078,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.3578
+            },
+            {
+              "assumed_true_difference": 0.1,
+              "monte_carlo_standard_error": 0.0017450713094312226,
+              "two_sided_normal_approximation_power_alpha_025": 0.8858590579086933,
+              "two_sided_normal_approximation_power_alpha_05": 0.9313915691634418,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.93485
+            }
+          ],
+          "effective_group_sd": 0.18352262954621032,
+          "normal_95_interval_half_width": 0.05687320705410574,
+          "scenario": "archived_empirical",
+          "variance_multiplier_from_archive": 1.0
+        },
+        {
+          "centered_group_resampling_error_95_interval": [
+            -0.07179581586177383,
+            0.08077029284449559
+          ],
+          "effect_sensitivity": [
+            {
+              "assumed_true_difference": 0,
+              "monte_carlo_standard_error": 0.001605144074530383,
+              "two_sided_normal_approximation_power_alpha_025": 0.02499999999999991,
+              "two_sided_normal_approximation_power_alpha_05": 0.050000000000000266,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.0545
+            },
+            {
+              "assumed_true_difference": 0.05,
+              "monte_carlo_standard_error": 0.0029012664260629354,
+              "two_sided_normal_approximation_power_alpha_025": 0.1646376181412832,
+              "two_sided_normal_approximation_power_alpha_05": 0.24414120703414088,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.21425
+            },
+            {
+              "assumed_true_difference": 0.1,
+              "monte_carlo_standard_error": 0.0032251858667369853,
+              "two_sided_normal_approximation_power_alpha_025": 0.6134880560797664,
+              "two_sided_normal_approximation_power_alpha_05": 0.7156166067891215,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.70485
+            }
+          ],
+          "effective_group_sd": 0.25,
+          "normal_95_interval_half_width": 0.07747437903807018,
+          "scenario": "inflated_0.25",
+          "variance_multiplier_from_archive": 1.8556701030927838
+        },
+        {
+          "centered_group_resampling_error_95_interval": [
+            -0.0861549790341286,
+            0.0969243514133947
+          ],
+          "effect_sensitivity": [
+            {
+              "assumed_true_difference": 0,
+              "monte_carlo_standard_error": 0.001605144074530383,
+              "two_sided_normal_approximation_power_alpha_025": 0.02499999999999991,
+              "two_sided_normal_approximation_power_alpha_05": 0.050000000000000266,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.0545
+            },
+            {
+              "assumed_true_difference": 0.05,
+              "monte_carlo_standard_error": 0.002903234209463646,
+              "two_sided_normal_approximation_power_alpha_025": 0.11804388996580051,
+              "two_sided_normal_approximation_power_alpha_05": 0.18379085243830007,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.21465
+            },
+            {
+              "assumed_true_difference": 0.1,
+              "monte_carlo_standard_error": 0.0035269354792794266,
+              "two_sided_normal_approximation_power_alpha_025": 0.44701745750704425,
+              "two_sided_normal_approximation_power_alpha_05": 0.5589395626303166,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.53485
+            }
+          ],
+          "effective_group_sd": 0.3,
+          "normal_95_interval_half_width": 0.0929692548456842,
+          "scenario": "inflated_0.30",
+          "variance_multiplier_from_archive": 2.6721649484536085
+        }
+      ],
+      "questions": 80
+    },
+    {
+      "budget_proxy": {
+        "archived_mean_logical_costs": {
+          "communication_R8": {
+            "calls": 45,
+            "operational_seconds": 40.4510427294048,
+            "total_tokens": 51293.9625
+          },
+          "self_revision_R8": {
+            "calls": 45,
+            "operational_seconds": 36.394584750609646,
+            "total_tokens": 25622.0625
+          },
+          "shared_R0": {
+            "calls": 5,
+            "operational_seconds": 3.931432120615136,
+            "total_tokens": 1795.93125
+          }
+        },
+        "observed_returned_call_proxy_hours": 11.132336247927508,
+        "observed_returned_call_proxy_total_tokens": 34363216.8,
+        "per_question_panel_proxy": {
+          "calls": 125,
+          "operational_seconds": 104.3656523243204,
+          "total_tokens": 89487.54375
+        },
+        "physical_generation_calls": 48000,
+        "question_panel_outcomes": 384
+      },
+      "fixed_panels": 3,
+      "groups": 64,
+      "groups_per_family": 16,
+      "precision_and_power": [
+        {
+          "centered_group_resampling_error_95_interval": [
+            -0.0444695295961178,
+            0.0461165492107889
+          ],
+          "effect_sensitivity": [
+            {
+              "assumed_true_difference": 0,
+              "monte_carlo_standard_error": 0.0015040570135470264,
+              "two_sided_normal_approximation_power_alpha_025": 0.02499999999999991,
+              "two_sided_normal_approximation_power_alpha_05": 0.050000000000000266,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.0475
+            },
+            {
+              "assumed_true_difference": 0.05,
+              "monte_carlo_standard_error": 0.0034788170403170096,
+              "two_sided_normal_approximation_power_alpha_025": 0.4753520269514806,
+              "two_sided_normal_approximation_power_alpha_05": 0.5869275113942911,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.5892
+            },
+            {
+              "assumed_true_difference": 0.1,
+              "monte_carlo_standard_error": 0.0005460769176590421,
+              "two_sided_normal_approximation_power_alpha_025": 0.9829011449775118,
+              "two_sided_normal_approximation_power_alpha_05": 0.9917838910665846,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.994
+            }
+          ],
+          "effective_group_sd": 0.18352262954621032,
+          "normal_95_interval_half_width": 0.044962218032332316,
+          "scenario": "archived_empirical",
+          "variance_multiplier_from_archive": 1.0
+        },
+        {
+          "centered_group_resampling_error_95_interval": [
+            -0.060577719633371614,
+            0.06282133887905214
+          ],
+          "effect_sensitivity": [
+            {
+              "assumed_true_difference": 0,
+              "monte_carlo_standard_error": 0.0015040570135470264,
+              "two_sided_normal_approximation_power_alpha_025": 0.02499999999999991,
+              "two_sided_normal_approximation_power_alpha_05": 0.050000000000000266,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.0475
+            },
+            {
+              "assumed_true_difference": 0.05,
+              "monte_carlo_standard_error": 0.0034231746778392714,
+              "two_sided_normal_approximation_power_alpha_025": 0.26069169725111174,
+              "two_sided_normal_approximation_power_alpha_05": 0.35962248626120374,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.37495
+            },
+            {
+              "assumed_true_difference": 0.1,
+              "monte_carlo_standard_error": 0.0020337035182149826,
+              "two_sided_normal_approximation_power_alpha_025": 0.8311191928393616,
+              "two_sided_normal_approximation_power_alpha_05": 0.8925190868765971,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.909
+            }
+          ],
+          "effective_group_sd": 0.25,
+          "normal_95_interval_half_width": 0.061248874516876675,
+          "scenario": "inflated_0.25",
+          "variance_multiplier_from_archive": 1.8556701030927838
+        },
+        {
+          "centered_group_resampling_error_95_interval": [
+            -0.07269326356004593,
+            0.07538560665486256
+          ],
+          "effect_sensitivity": [
+            {
+              "assumed_true_difference": 0,
+              "monte_carlo_standard_error": 0.0015040570135470264,
+              "two_sided_normal_approximation_power_alpha_025": 0.02499999999999991,
+              "two_sided_normal_approximation_power_alpha_05": 0.050000000000000266,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.0475
+            },
+            {
+              "assumed_true_difference": 0.05,
+              "monte_carlo_standard_error": 0.003066136799785685,
+              "two_sided_normal_approximation_power_alpha_025": 0.1820960703592227,
+              "two_sided_normal_approximation_power_alpha_05": 0.26594578432081817,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.25105
+            },
+            {
+              "assumed_true_difference": 0.1,
+              "monte_carlo_standard_error": 0.002930357806650921,
+              "two_sided_normal_approximation_power_alpha_025": 0.6646783207617858,
+              "two_sided_normal_approximation_power_alpha_05": 0.7601262270947844,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.77975
+            }
+          ],
+          "effective_group_sd": 0.3,
+          "normal_95_interval_half_width": 0.07349864942025201,
+          "scenario": "inflated_0.30",
+          "variance_multiplier_from_archive": 2.6721649484536085
+        }
+      ],
+      "questions": 128
+    },
+    {
+      "budget_proxy": {
+        "archived_mean_logical_costs": {
+          "communication_R8": {
+            "calls": 45,
+            "operational_seconds": 40.4510427294048,
+            "total_tokens": 51293.9625
+          },
+          "self_revision_R8": {
+            "calls": 45,
+            "operational_seconds": 36.394584750609646,
+            "total_tokens": 25622.0625
+          },
+          "shared_R0": {
+            "calls": 5,
+            "operational_seconds": 3.931432120615136,
+            "total_tokens": 1795.93125
+          }
+        },
+        "observed_returned_call_proxy_hours": 16.698504371891264,
+        "observed_returned_call_proxy_total_tokens": 51544825.199999996,
+        "per_question_panel_proxy": {
+          "calls": 125,
+          "operational_seconds": 104.3656523243204,
+          "total_tokens": 89487.54375
+        },
+        "physical_generation_calls": 72000,
+        "question_panel_outcomes": 576
+      },
+      "fixed_panels": 3,
+      "groups": 96,
+      "groups_per_family": 24,
+      "precision_and_power": [
+        {
+          "centered_group_resampling_error_95_interval": [
+            -0.03623443152276264,
+            0.03788145113743375
+          ],
+          "effect_sensitivity": [
+            {
+              "assumed_true_difference": 0,
+              "monte_carlo_standard_error": 0.0015093107284452729,
+              "two_sided_normal_approximation_power_alpha_025": 0.02499999999999991,
+              "two_sided_normal_approximation_power_alpha_05": 0.050000000000000266,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.04785
+            },
+            {
+              "assumed_true_difference": 0.05,
+              "monte_carlo_standard_error": 0.003041175759471984,
+              "two_sided_normal_approximation_power_alpha_025": 0.6656791394008493,
+              "two_sided_normal_approximation_power_alpha_05": 0.7609793256530204,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.755
+            },
+            {
+              "assumed_true_difference": 0.1,
+              "monte_carlo_standard_error": 9.998999949994449e-05,
+              "two_sided_normal_approximation_power_alpha_025": 0.9990239545512081,
+              "two_sided_normal_approximation_power_alpha_05": 0.9996360710311611,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.9998
+            }
+          ],
+          "effective_group_sd": 0.18352262954621032,
+          "normal_95_interval_half_width": 0.03671149729432629,
+          "scenario": "archived_empirical",
+          "variance_multiplier_from_archive": 1.0
+        },
+        {
+          "centered_group_resampling_error_95_interval": [
+            -0.04935962340496945,
+            0.051603242650649986
+          ],
+          "effect_sensitivity": [
+            {
+              "assumed_true_difference": 0,
+              "monte_carlo_standard_error": 0.0015093107284452729,
+              "two_sided_normal_approximation_power_alpha_025": 0.02499999999999991,
+              "two_sided_normal_approximation_power_alpha_05": 0.050000000000000266,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.04785
+            },
+            {
+              "assumed_true_difference": 0.05,
+              "monte_carlo_standard_error": 0.003532414188625111,
+              "two_sided_normal_approximation_power_alpha_025": 0.3890575307305504,
+              "two_sided_normal_approximation_power_alpha_05": 0.49989587371541055,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.479
+            },
+            {
+              "assumed_true_difference": 0.1,
+              "monte_carlo_standard_error": 0.0010162379150572961,
+              "two_sided_normal_approximation_power_alpha_025": 0.9533050568608151,
+              "two_sided_normal_approximation_power_alpha_05": 0.9749564649365117,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.9789
+            }
+          ],
+          "effective_group_sd": 0.25,
+          "normal_95_interval_half_width": 0.05000949662870114,
+          "scenario": "inflated_0.25",
+          "variance_multiplier_from_archive": 1.8556701030927838
+        },
+        {
+          "centered_group_resampling_error_95_interval": [
+            -0.05923154808596334,
+            0.06192389118077998
+          ],
+          "effect_sensitivity": [
+            {
+              "assumed_true_difference": 0,
+              "monte_carlo_standard_error": 0.0015093107284452729,
+              "two_sided_normal_approximation_power_alpha_025": 0.02499999999999991,
+              "two_sided_normal_approximation_power_alpha_05": 0.050000000000000266,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.04785
+            },
+            {
+              "assumed_true_difference": 0.05,
+              "monte_carlo_standard_error": 0.003404126154389699,
+              "two_sided_normal_approximation_power_alpha_025": 0.2715113791080347,
+              "two_sided_normal_approximation_power_alpha_05": 0.37200844992442617,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.36495
+            },
+            {
+              "assumed_true_difference": 0.1,
+              "monte_carlo_standard_error": 0.0021137568450510097,
+              "two_sided_normal_approximation_power_alpha_025": 0.8472201642769817,
+              "two_sided_normal_approximation_power_alpha_05": 0.9042276062099917,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.9008
+            }
+          ],
+          "effective_group_sd": 0.3,
+          "normal_95_interval_half_width": 0.06001139595444136,
+          "scenario": "inflated_0.30",
+          "variance_multiplier_from_archive": 2.6721649484536085
+        }
+      ],
+      "questions": 192
+    },
+    {
+      "budget_proxy": {
+        "archived_mean_logical_costs": {
+          "communication_R8": {
+            "calls": 45,
+            "operational_seconds": 40.4510427294048,
+            "total_tokens": 51293.9625
+          },
+          "self_revision_R8": {
+            "calls": 45,
+            "operational_seconds": 36.394584750609646,
+            "total_tokens": 25622.0625
+          },
+          "shared_R0": {
+            "calls": 5,
+            "operational_seconds": 3.931432120615136,
+            "total_tokens": 1795.93125
+          }
+        },
+        "observed_returned_call_proxy_hours": 25.047756557836895,
+        "observed_returned_call_proxy_total_tokens": 77317237.8,
+        "per_question_panel_proxy": {
+          "calls": 125,
+          "operational_seconds": 104.3656523243204,
+          "total_tokens": 89487.54375
+        },
+        "physical_generation_calls": 108000,
+        "question_panel_outcomes": 864
+      },
+      "fixed_panels": 3,
+      "groups": 144,
+      "groups_per_family": 36,
+      "precision_and_power": [
+        {
+          "centered_group_resampling_error_95_interval": [
+            -0.02891434434644695,
+            0.0314763748581575
+          ],
+          "effect_sensitivity": [
+            {
+              "assumed_true_difference": 0,
+              "monte_carlo_standard_error": 0.0015002905968511566,
+              "two_sided_normal_approximation_power_alpha_025": 0.02499999999999991,
+              "two_sided_normal_approximation_power_alpha_05": 0.050000000000000266,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.04725
+            },
+            {
+              "assumed_true_difference": 0.05,
+              "monte_carlo_standard_error": 0.001977242397886511,
+              "two_sided_normal_approximation_power_alpha_025": 0.8480130753696067,
+              "two_sided_normal_approximation_power_alpha_05": 0.9047985405140201,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.9145
+            },
+            {
+              "assumed_true_difference": 0.1,
+              "monte_carlo_standard_error": 0.0,
+              "two_sided_normal_approximation_power_alpha_025": 0.9999913554606357,
+              "two_sided_normal_approximation_power_alpha_05": 0.9999976610648109,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 1.0
+            }
+          ],
+          "effective_group_sd": 0.18352262954621032,
+          "normal_95_interval_half_width": 0.02997481202155488,
+          "scenario": "archived_empirical",
+          "variance_multiplier_from_archive": 1.0
+        },
+        {
+          "centered_group_resampling_error_95_interval": [
+            -0.039387982313056416,
+            0.042878056695226055
+          ],
+          "effect_sensitivity": [
+            {
+              "assumed_true_difference": 0,
+              "monte_carlo_standard_error": 0.0015002905968511566,
+              "two_sided_normal_approximation_power_alpha_025": 0.02499999999999991,
+              "two_sided_normal_approximation_power_alpha_05": 0.050000000000000266,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.04725
+            },
+            {
+              "assumed_true_difference": 0.05,
+              "monte_carlo_standard_error": 0.003357884378593164,
+              "two_sided_normal_approximation_power_alpha_025": 0.5630086413046722,
+              "two_sided_normal_approximation_power_alpha_05": 0.6700509928830293,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.6565
+            },
+            {
+              "assumed_true_difference": 0.1,
+              "monte_carlo_standard_error": 0.00029554504732781677,
+              "two_sided_normal_approximation_power_alpha_025": 0.9947452293304306,
+              "two_sided_normal_approximation_power_alpha_05": 0.99774457797143,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.99825
+            }
+          ],
+          "effective_group_sd": 0.25,
+          "normal_95_interval_half_width": 0.04083258301125112,
+          "scenario": "inflated_0.25",
+          "variance_multiplier_from_archive": 1.8556701030927838
+        },
+        {
+          "centered_group_resampling_error_95_interval": [
+            -0.0472655787756677,
+            0.05145366803427127
+          ],
+          "effect_sensitivity": [
+            {
+              "assumed_true_difference": 0,
+              "monte_carlo_standard_error": 0.0015002905968511566,
+              "two_sided_normal_approximation_power_alpha_025": 0.02499999999999991,
+              "two_sided_normal_approximation_power_alpha_05": 0.050000000000000266,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.04725
+            },
+            {
+              "assumed_true_difference": 0.05,
+              "monte_carlo_standard_error": 0.003534402194855588,
+              "two_sided_normal_approximation_power_alpha_025": 0.40463260582480576,
+              "two_sided_normal_approximation_power_alpha_05": 0.5160052739761751,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.51265
+            },
+            {
+              "assumed_true_difference": 0.1,
+              "monte_carlo_standard_error": 0.0008748770627922518,
+              "two_sided_normal_approximation_power_alpha_025": 0.9606770319127016,
+              "two_sided_normal_approximation_power_alpha_05": 0.9793266319025757,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.98445
+            }
+          ],
+          "effective_group_sd": 0.3,
+          "normal_95_interval_half_width": 0.04899909961350134,
+          "scenario": "inflated_0.30",
+          "variance_multiplier_from_archive": 2.6721649484536085
+        }
+      ],
+      "questions": 288
+    },
+    {
+      "budget_proxy": {
+        "archived_mean_logical_costs": {
+          "communication_R8": {
+            "calls": 45,
+            "operational_seconds": 40.4510427294048,
+            "total_tokens": 51293.9625
+          },
+          "self_revision_R8": {
+            "calls": 45,
+            "operational_seconds": 36.394584750609646,
+            "total_tokens": 25622.0625
+          },
+          "shared_R0": {
+            "calls": 5,
+            "operational_seconds": 3.931432120615136,
+            "total_tokens": 1795.93125
+          }
+        },
+        "observed_returned_call_proxy_hours": 33.39700874378253,
+        "observed_returned_call_proxy_total_tokens": 103089650.39999999,
+        "per_question_panel_proxy": {
+          "calls": 125,
+          "operational_seconds": 104.3656523243204,
+          "total_tokens": 89487.54375
+        },
+        "physical_generation_calls": 144000,
+        "question_panel_outcomes": 1152
+      },
+      "fixed_panels": 3,
+      "groups": 192,
+      "groups_per_family": 48,
+      "precision_and_power": [
+        {
+          "centered_group_resampling_error_95_interval": [
+            -0.025254300758289102,
+            0.026901320372960186
+          ],
+          "effect_sensitivity": [
+            {
+              "assumed_true_difference": 0,
+              "monte_carlo_standard_error": 0.0015130497348071542,
+              "two_sided_normal_approximation_power_alpha_025": 0.02499999999999991,
+              "two_sided_normal_approximation_power_alpha_05": 0.050000000000000266,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.0481
+            },
+            {
+              "assumed_true_difference": 0.05,
+              "monte_carlo_standard_error": 0.0012023302374971705,
+              "two_sided_normal_approximation_power_alpha_025": 0.9374506402033074,
+              "two_sided_normal_approximation_power_alpha_05": 0.965250192857706,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.9702
+            },
+            {
+              "assumed_true_difference": 0.1,
+              "monte_carlo_standard_error": 0.0,
+              "two_sided_normal_approximation_power_alpha_025": 0.9999999448378438,
+              "two_sided_normal_approximation_power_alpha_05": 0.9999999886648183,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 1.0
+            }
+          ],
+          "effective_group_sd": 0.18352262954621032,
+          "normal_95_interval_half_width": 0.02595894868432971,
+          "scenario": "archived_empirical",
+          "variance_multiplier_from_archive": 1.0
+        },
+        {
+          "centered_group_resampling_error_95_interval": [
+            -0.034402161767099905,
+            0.036645781012780404
+          ],
+          "effect_sensitivity": [
+            {
+              "assumed_true_difference": 0,
+              "monte_carlo_standard_error": 0.0015130497348071542,
+              "two_sided_normal_approximation_power_alpha_025": 0.02499999999999991,
+              "two_sided_normal_approximation_power_alpha_05": 0.050000000000000266,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.0481
+            },
+            {
+              "assumed_true_difference": 0.05,
+              "monte_carlo_standard_error": 0.0028742971097296117,
+              "two_sided_normal_approximation_power_alpha_025": 0.7019022038642287,
+              "two_sided_normal_approximation_power_alpha_05": 0.7914093790859856,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.79115
+            },
+            {
+              "assumed_true_difference": 0.1,
+              "monte_carlo_standard_error": 8.65960449443228e-05,
+              "two_sided_normal_approximation_power_alpha_025": 0.9995185699714553,
+              "two_sided_normal_approximation_power_alpha_05": 0.9998299034271082,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.99985
+            }
+          ],
+          "effective_group_sd": 0.25,
+          "normal_95_interval_half_width": 0.035362054189880365,
+          "scenario": "inflated_0.25",
+          "variance_multiplier_from_archive": 1.8556701030927838
+        },
+        {
+          "centered_group_resampling_error_95_interval": [
+            -0.041282594120519885,
+            0.04397493721533648
+          ],
+          "effect_sensitivity": [
+            {
+              "assumed_true_difference": 0,
+              "monte_carlo_standard_error": 0.0015130497348071542,
+              "two_sided_normal_approximation_power_alpha_025": 0.02499999999999991,
+              "two_sided_normal_approximation_power_alpha_05": 0.050000000000000266,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.0481
+            },
+            {
+              "assumed_true_difference": 0.05,
+              "monte_carlo_standard_error": 0.003447391024383512,
+              "two_sided_normal_approximation_power_alpha_025": 0.5271091978535818,
+              "two_sided_normal_approximation_power_alpha_05": 0.6366292061765924,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.61095
+            },
+            {
+              "assumed_true_difference": 0.1,
+              "monte_carlo_standard_error": 0.0004085815402095379,
+              "two_sided_normal_approximation_power_alpha_025": 0.9912824015542887,
+              "two_sided_normal_approximation_power_alpha_05": 0.9960794692078389,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.99665
+            }
+          ],
+          "effective_group_sd": 0.3,
+          "normal_95_interval_half_width": 0.04243446502785643,
+          "scenario": "inflated_0.30",
+          "variance_multiplier_from_archive": 2.6721649484536085
+        }
+      ],
+      "questions": 384
+    },
+    {
+      "budget_proxy": {
+        "archived_mean_logical_costs": {
+          "communication_R8": {
+            "calls": 45,
+            "operational_seconds": 40.4510427294048,
+            "total_tokens": 51293.9625
+          },
+          "self_revision_R8": {
+            "calls": 45,
+            "operational_seconds": 36.394584750609646,
+            "total_tokens": 25622.0625
+          },
+          "shared_R0": {
+            "calls": 5,
+            "operational_seconds": 3.931432120615136,
+            "total_tokens": 1795.93125
+          }
+        },
+        "observed_returned_call_proxy_hours": 49.39974210017832,
+        "observed_returned_call_proxy_total_tokens": 152486774.54999998,
+        "per_question_panel_proxy": {
+          "calls": 125,
+          "operational_seconds": 104.3656523243204,
+          "total_tokens": 89487.54375
+        },
+        "physical_generation_calls": 213000,
+        "question_panel_outcomes": 1704
+      },
+      "fixed_panels": 3,
+      "groups": 284,
+      "groups_per_family": 71,
+      "precision_and_power": [
+        {
+          "centered_group_resampling_error_95_interval": [
+            -0.022083981312208702,
+            0.021527242287531247
+          ],
+          "effect_sensitivity": [
+            {
+              "assumed_true_difference": 0,
+              "monte_carlo_standard_error": 0.0015678261622386585,
+              "two_sided_normal_approximation_power_alpha_025": 0.02499999999999991,
+              "two_sided_normal_approximation_power_alpha_05": 0.050000000000000266,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.05185
+            },
+            {
+              "assumed_true_difference": 0.05,
+              "monte_carlo_standard_error": 0.0004680085469305,
+              "two_sided_normal_approximation_power_alpha_025": 0.9906117382258067,
+              "two_sided_normal_approximation_power_alpha_05": 0.9957480183142101,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.9956
+            },
+            {
+              "assumed_true_difference": 0.1,
+              "monte_carlo_standard_error": 0.0,
+              "two_sided_normal_approximation_power_alpha_025": 0.9999999999980571,
+              "two_sided_normal_approximation_power_alpha_05": 0.9999999999997452,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 1.0
+            }
+          ],
+          "effective_group_sd": 0.18352262954621032,
+          "normal_95_interval_half_width": 0.02134413426899397,
+          "scenario": "archived_empirical",
+          "variance_multiplier_from_archive": 1.0
+        },
+        {
+          "centered_group_resampling_error_95_interval": [
+            -0.030083458054757272,
+            0.02932505154917526
+          ],
+          "effect_sensitivity": [
+            {
+              "assumed_true_difference": 0,
+              "monte_carlo_standard_error": 0.0015678261622386585,
+              "two_sided_normal_approximation_power_alpha_025": 0.02499999999999991,
+              "two_sided_normal_approximation_power_alpha_05": 0.050000000000000266,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.05185
+            },
+            {
+              "assumed_true_difference": 0.05,
+              "monte_carlo_standard_error": 0.001994428207532173,
+              "two_sided_normal_approximation_power_alpha_025": 0.8705631537458397,
+              "two_sided_normal_approximation_power_alpha_05": 0.9208033995279655,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.91285
+            },
+            {
+              "assumed_true_difference": 0.1,
+              "monte_carlo_standard_error": 0.0,
+              "two_sided_normal_approximation_power_alpha_025": 0.9999965945997893,
+              "two_sided_normal_approximation_power_alpha_05": 0.999999127681541,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 1.0
+            }
+          ],
+          "effective_group_sd": 0.25,
+          "normal_95_interval_half_width": 0.029075616344658457,
+          "scenario": "inflated_0.25",
+          "variance_multiplier_from_archive": 1.8556701030927838
+        },
+        {
+          "centered_group_resampling_error_95_interval": [
+            -0.03610014966570872,
+            0.03519006185901031
+          ],
+          "effect_sensitivity": [
+            {
+              "assumed_true_difference": 0,
+              "monte_carlo_standard_error": 0.0015678261622386585,
+              "two_sided_normal_approximation_power_alpha_025": 0.02499999999999991,
+              "two_sided_normal_approximation_power_alpha_05": 0.050000000000000266,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.05185
+            },
+            {
+              "assumed_true_difference": 0.05,
+              "monte_carlo_standard_error": 0.0028075326356072875,
+              "two_sided_normal_approximation_power_alpha_025": 0.7147497408853397,
+              "two_sided_normal_approximation_power_alpha_05": 0.8019914437192452,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.8039
+            },
+            {
+              "assumed_true_difference": 0.1,
+              "monte_carlo_standard_error": 7.070714249635216e-05,
+              "two_sided_normal_approximation_power_alpha_025": 0.9996323011071788,
+              "two_sided_normal_approximation_power_alpha_05": 0.9998726410708443,
+              "whole_group_resampling_normal_cutoff_rejection_probability": 0.9999
+            }
+          ],
+          "effective_group_sd": 0.3,
+          "normal_95_interval_half_width": 0.03489073961359015,
+          "scenario": "inflated_0.30",
+          "variance_multiplier_from_archive": 2.6721649484536085
+        }
+      ],
+      "questions": 568
+    }
+  ],
+  "schema_version": 1,
+  "scope": "prospective_planning_only_no_new_inference_or_new_outcomes"
+}

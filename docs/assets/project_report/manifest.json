@@ -1,0 +1,32 @@
+{
+  "command": "python -m analysis.project_report_figures.render",
+  "environment": {
+    "matplotlib": "3.10.7",
+    "numpy": "2.5.5",
+    "python": "3.12.14"
+  },
+  "input_sha256": {
+    "analysis/long_horizon_results/audit.json": "28613faa66e3a4d41337ff9c8d632e851fedc54ee67db8c6e3e9f216ee7a4871",
+    "analysis/project_report_figures/render.py": "9ffb00c4a8a1bef65aea6c5704c85894c7e918d4c8d0049f5317abf2eaaec5de",
+    "analysis/project_report_figures/requirements.txt": "16fa44d2e5200e943a5cdf3e90bd6416d78b3ca6ca3da7638eab045006122d0c",
+    "archive/2026-11-19-full-study-v2/results/full-experiment/study-v2/phases/test/summary.json": "3b2af14a56c170992b0f678fa4d575c851df480a34addaa9e13c0b566883a9a1",
+    "archive/2026-11-23-fresh-structure-results-v1/results/fresh-structure-study/windows-unicode-v2/study-summary.json": "34fd4a1af480638b35d327531d4c13e6e5700e99873dd73b1cbed8dde0fe850e",
+    "archive/2026-11-23-long-horizon-results-v1/results/long-horizon-study/windows-v1/summary.json": "637b1673deff0c3cd6dfc06f3c52f9187538457e0e3e343b0c655f42b217be80"
+  },
+  "model_calls": 0,
+  "output_sha256": {
+    "endpoint_contrasts.png": "22dd5d897193cbde6bbc762a7eee9807e5e8246727a9dd8010dd71c4eca06df6",
+    "endpoint_contrasts.svg": "0424e30b9d1377abac188bf9bd73b883ff3be722eeecb99b6ae6db0eea3ef96b",
+    "figure_data.json": "c5d50d2f83d10d9aa210bb83346b47f143e640cef5937edb615fcd0924f9403b",
+    "outcome_composition.png": "d3259dcfb8e27e13c7fe982b95952ff144fc88da1c01fabd4c86b783c706c282",
+    "outcome_composition.svg": "76d379408ad14103e0133abf0b869bf7226a4c779e4e46acfa3eca9837b0eaf4",
+    "round_trajectories.png": "e227303da2050d7fee81f32c591debf7248ab092ee74b72f13fdf81d0f0dac4f",
+    "round_trajectories.svg": "27b28b3f9f72d90e6d4ccce6143bf3123e178705fc93f2cc4125a4cdbfe032d3",
+    "token_budget_resources.png": "a69332805b17b11ef2612b22bd5077677087198fa29119c47df0058d5c8a2291",
+    "token_budget_resources.svg": "f79886de8f8b125b3bf80b7d7c50fbf5940b64b9b8c7b9155ed05ed7a2784a50",
+    "warm_accuracy_time.png": "07ffb9668f5465f0f3700fab442b349ffe2720266ac1bc51de692e648cd64791",
+    "warm_accuracy_time.svg": "244b5417914d134e57f8b3daf75bcc9850e381d1bbcb339e16541831a28105f1"
+  },
+  "purpose": "Descriptive project-report figures from saved evidence; no new inference or endpoint selection",
+  "schema_version": 1
+}

@@ -337,6 +337,10 @@ The declared strict-dependency subset did not restore that advantage: family-bal
 
 A Unicode continuation preserved 6,488 saved replies and added 102. Six outgoing prompts on one question escaped otherwise unencodable surrogate code units. This was a localized transport amendment, not mathematical repair or a new score. The question was incorrect or abstained for all arms in both panels and contributed zero to observed paired correctness differences; that does not establish an unavailable counterfactual about unamended prompts. [R5]
 
+![Additional calls, tokens and cold request time for the three fresh token-budget arms](assets/project_report/token_budget_resources.png)
+
+**Figure 1. Approximately matched tokens purchase different amounts of work.** Bars show additional branch calls, returned input-plus-output tokens and summed cold request seconds across both fresh-confirmation panels, in separate units. Shared initialization is excluded from each bar and separately cost 800 calls, 279,978 tokens and 2,061.59 request seconds. These are observed resource totals without uncertainty intervals. The panel-wise token-closeness checks passed, but call counts and request time were not matched. Loading contributed substantially to this cold timing regime; the time ordering does not establish warm or parallel-service performance. [R5]
+
 ### 6.6 What equal-token results do and do not establish
 
 The point estimates consistently failed to show an advantage for communication, but the fresh primary did not establish its inferiority. The justified statement is that communication **has not demonstrated an accuracy benefit at the tested token allowance**, while the earlier clear-looking self-revision lead on inspected questions attenuated on fresh structures.
@@ -420,6 +424,10 @@ Counts below are correct outcomes out of 160. Initialization is shared.
 | R7 | 25 | 30 | 27 | 36 |
 | R8 | 26 | 28 | 28 | 39 |
 
+![Communication and self-revision accuracy through eight rounds, with current and accumulated voting shown separately](assets/project_report/round_trajectories.png)
+
+**Figure 2. Eight-round accuracy depends on both revision and voting policy.** Points are observed correct collective outcomes divided by 160 question-panel outcomes; lines connect the same saved trajectories across rounds. Current-round voting uses five candidates, while accumulated voting retains R0 through the indicated round. R0 is shared. The primary comparison is current-round R8; its paired C−S interval is reported below. The curves are descriptive across rounds and do not make each outcome, round or agent an independent replicate. Higher observed intermediate points do not select a new stopping policy. [R6]
+
 The primary current-round R8 scores are **16.25% communication and 17.5% self-revision**. C minus S is **−1.25 points [−6.875,+3.75]**. Neither superiority nor equivalence is established.
 
 Both methods improve relative to R0 in nominal prespecified secondary comparisons: current R8 minus R0 is C **+8.125 [2.5,14.375]** points and S **+9.375 [3.125,16.25]**. Because there is no independent-sampling control here, those gains do not isolate a benefit of peer information from extra attempts.
@@ -462,6 +470,10 @@ Both use 45 calls per question/panel. Communication uses approximately twice the
 
 Early communication can be competitive: C R1 achieves 26/160 in 8.582 seconds per question, matching S R3's observed 26/160 in 16.619 seconds; C R2 achieves 29/160 in 13.340 seconds. Such point comparisons suggest useful operating regions. They are not newly validated choices selected from confirmation outcomes.
 
+![Observed accuracy against mean warm operational seconds across rounds for both arms and voters](assets/project_report/warm_accuracy_time.png)
+
+**Figure 3. Warm operating points expose the accuracy–time trade-off.** Each labeled point pairs a round's observed common-denominator accuracy with mean operational seconds per question-panel, including initialization once per logical policy and that voter's measured voting work. Lines connect successive rounds; the two panels keep current and accumulated voters separate. These are descriptive operating points without uncertainty intervals, rather than a causal efficiency frontier or a newly validated winner. Serial operational work is not parallel-deployment latency, and these warm measurements should not be combined with Figure 1's cold request times. [R6]
+
 Across validation and confirmation, retained generation work comprises 17,936,767 reported tokens and 17,322.52 request seconds, about 4.81 hours. Request loading is 56.61 seconds, about 0.33%. Six empty preloads add 7.27 seconds, with their loading subcomponent unavailable. This is a different timing regime from the earlier cold studies, not a reason to reinterpret their measurements as warm performance.
 
 ### 8.5 Locked time policies and the numerical tie discrepancy
@@ -502,6 +514,10 @@ Absolute resource accounting remains incomplete. The failed request belongs to s
 
 It would be incorrect to pool the raw accuracies across these different banks and endpoints into one overall win rate. Task difficulty, seed panels, history of inspection, aggregation, resource allocation and timing conditions differ.
 
+![Paired communication-minus-self-revision accuracy differences with nominal 95 percent intervals, grouped by study design](assets/project_report/endpoint_contrasts.png)
+
+**Figure 4. Paired endpoint contrasts remain design-specific.** Points show communication minus self-revision accuracy in percentage points; horizontal bars show nominal 95% paired, family-stratified whole-group bootstrap intervals from 2,000 draws. Original full-study R1–R3 are secondary endpoints; its locked primary was the shared R0 with structural difference zero. The fresh token-budget primary is sign-reversed from its prespecified S−C contrast for this common axis. Current-round R8 is the eight-round primary, and accumulated R8 is secondary. The latter interval ends at exactly zero under the arithmetic audit. Repeated-panel intervals are conditional on the two observed panels, retained together with both variants during resampling. These contrasts use different cohorts, resource constraints and voters; no pooled effect is estimated. [R1, R5, R6, A1]
+
 ### 9.2 Communication can help early without winning overall
 
 Communication sometimes turns a correct minority into useful agreement and can reach a reasonable current-vote answer faster than waiting for several private revisions. The original full study also showed improving individual communication accuracy across rounds. These are advantages worth reporting rather than dismissing every experiment as a negative debate result.
@@ -509,6 +525,10 @@ Communication sometimes turns a correct minority into useful agreement and can r
 In that full study's test set, correct individual communication replies rose from 50/200 at R0 to 59,67,70 at R1–R3; self-revision went from the same fifty to 51,50,44. The R3 output-level contrast was +13 points in communication's favor, with a descriptive group interval [5.5,21.5]. Agent replies remain correlated, and this diagnostic does not replace collective accuracy. Across all 1,200 test revisions, communication had 52 beneficial and 32 harmful transitions, versus self-revision's 34 and forty. Useful peer exposure and harmful agreement can coexist.
 
 The same exposure can concentrate errors. In the final study, R8/current voting answers 136/160 communication cases but gets 110 wrong; self-revision answers 46/160 and gets eighteen wrong. The common-denominator primary counts the many self abstentions as incorrect. Conditional accuracy among answered cases cannot be used to give either policy a different denominator, but the coverage contrast explains why apparent agreement is not enough.
+
+![R8 correct answers, wrong delivered answers and abstentions for both revision arms and voting policies](assets/project_report/outcome_composition.png)
+
+**Figure 5. Greater coverage can include many wrong answers.** Stacked bars partition the same 160 confirmation question-panel outcomes per policy into correct collective answers, wrong delivered answers and abstentions. Current-round C/S counts are 26/110/24 and 28/18/114; accumulated C/S counts are 28/124/8 and 39/92/29, respectively. These are observed compositions without uncertainty intervals. Both wrong answers and abstentions count as incorrect in primary accuracy; answered-only accuracy uses a different denominator. The four bars reuse the same saved trajectories and are not independent samples. [R6]
 
 ### 9.3 More rounds do not guarantee improvement
 
@@ -665,6 +685,15 @@ python -m tools.archive_project_history --check
 ```
 
 Use a working Python 3.10+ interpreter; the launchers accept `-Python` when necessary. The operational `results` directories are mostly Git-ignored. A fresh checkout contains versioned archives rather than every operational result path; restoring archived evidence may be necessary before running path-specific audits. Historical absolute paths and hardware pins also need to be respected. The one-use repeat-reset helper already completed and must not be rerun. Completed runners refuse additional inference.
+
+The five report figures can be regenerated offline from versioned archived results with [the figure renderer](../analysis/project_report_figures/render.py). It requires Matplotlib 3.10.7; see [the figure module README](../analysis/project_report_figures/README.md) for isolated optional-dependency installation. From the repository root, run:
+
+```powershell
+python -m analysis.project_report_figures.render
+python -m analysis.project_report_figures.render --check
+```
+
+The renderer writes the embedded PNGs and SVG counterparts, [extracted figure data](assets/project_report/figure_data.json) and a [provenance manifest](assets/project_report/manifest.json) under `docs/assets/project_report`. The check verifies the committed figure artifacts against their archived inputs; it makes no model calls and does not alter historical endpoints or selection locks.
 
 At publication, canonical replay verified all 20,400 final-study responses and report bytes. Seventy focused tests and twenty-six archive tests passed; 109 final-study/recovery source bindings and 715 indexed frozen/archive files were byte-checked. These are software and provenance checks, not additional statistical evidence or independent model trials.
 

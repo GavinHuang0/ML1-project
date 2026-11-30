@@ -1,0 +1,572 @@
+{
+  "accuracy_definition": "Family-balanced collective accuracy; abstentions count as incorrect. Balanced banks make it equal to correct/outcomes here.",
+  "contrast_scope": "Communication minus self-revision, percentage points; separate experimental banks and resource policies, no pooled effect.",
+  "contrasts": [
+    {
+      "design": "original",
+      "estimate": -2.500000000000002,
+      "interval_95": [
+        -12.5,
+        9.999999999999998
+      ],
+      "label": "R1, current vote",
+      "role": "secondary"
+    },
+    {
+      "design": "original",
+      "estimate": 2.500000000000002,
+      "interval_95": [
+        -10.000000000000004,
+        17.5
+      ],
+      "label": "R2, current vote",
+      "role": "secondary"
+    },
+    {
+      "design": "original",
+      "estimate": 10.000000000000004,
+      "interval_95": [
+        -2.4999999999999996,
+        22.500000000000004
+      ],
+      "label": "R3, current vote",
+      "role": "secondary"
+    },
+    {
+      "design": "fresh",
+      "estimate": -3.1250000000000027,
+      "interval_95": [
+        -8.125000000000004,
+        1.250000000000001
+      ],
+      "label": "Common allowance, accumulated vote",
+      "role": "primary",
+      "source_direction_reversed": true
+    },
+    {
+      "design": "long",
+      "estimate": -1.25,
+      "interval_95": [
+        -6.875000000000001,
+        3.75
+      ],
+      "interval_source": "exact_count_audit",
+      "label": "R8, current vote",
+      "role": "primary",
+      "voter": "current_round"
+    },
+    {
+      "design": "long",
+      "estimate": -6.875000000000001,
+      "interval_95": [
+        -13.750000000000002,
+        0.0
+      ],
+      "interval_source": "exact_count_audit",
+      "label": "R8, accumulated vote",
+      "role": "secondary",
+      "voter": "accumulated"
+    }
+  ],
+  "fresh_resource_scope": "Additional work after shared initialization; cold request times include model loading. Approximate, not exact token matching.",
+  "fresh_resources": [
+    {
+      "arm": "communication",
+      "calls": 947,
+      "correct": 34,
+      "input_tokens": 962263,
+      "loading_seconds": 1635.8536239,
+      "outcomes": 160,
+      "output_tokens": 123434,
+      "request_seconds": 2507.1072691999143,
+      "total_tokens": 1085697
+    },
+    {
+      "arm": "self_revision",
+      "calls": 1842,
+      "correct": 39,
+      "input_tokens": 822331,
+      "loading_seconds": 3179.2239511,
+      "outcomes": 160,
+      "output_tokens": 242712,
+      "request_seconds": 4768.445556099468,
+      "total_tokens": 1065043
+    },
+    {
+      "arm": "independent",
+      "calls": 3001,
+      "correct": 39,
+      "input_tokens": 666030,
+      "loading_seconds": 5183.0262185,
+      "outcomes": 160,
+      "output_tokens": 381884,
+      "request_seconds": 7664.435861799022,
+      "total_tokens": 1047914
+    }
+  ],
+  "fresh_shared_initialization": {
+    "calls": 800,
+    "input_tokens": 178920,
+    "loading_seconds": 1405.451685,
+    "output_tokens": 101058,
+    "request_seconds": 2061.5936546006415,
+    "total_tokens": 279978
+  },
+  "long_study": {
+    "bootstrap": {
+      "draws": 2000,
+      "family_stratified": true,
+      "interval_scope": "Nominal group-bootstrap intervals conditional on the two observed seed panels; secondary intervals are descriptive.",
+      "seed": 20261123,
+      "seed_panels_resampled": false,
+      "unit": "whole_template_group_with_both_variants_and_both_seed_panels"
+    },
+    "confirmation_questions": 80,
+    "curves": [
+      {
+        "abstained": 122,
+        "accuracy_percent": 8.125,
+        "arm": "communication",
+        "correct": 13,
+        "logical_total_tokens": 287349,
+        "operational_seconds_per_question_panel": 3.931432120615136,
+        "outcomes": 160,
+        "round": 0,
+        "voter": "current_round",
+        "wrong": 25
+      },
+      {
+        "abstained": 52,
+        "accuracy_percent": 16.25,
+        "arm": "communication",
+        "correct": 26,
+        "logical_total_tokens": 1266808,
+        "operational_seconds_per_question_panel": 8.581710196235871,
+        "outcomes": 160,
+        "round": 1,
+        "voter": "current_round",
+        "wrong": 82
+      },
+      {
+        "abstained": 36,
+        "accuracy_percent": 18.125,
+        "arm": "communication",
+        "correct": 29,
+        "logical_total_tokens": 2284268,
+        "operational_seconds_per_question_panel": 13.339529835615759,
+        "outcomes": 160,
+        "round": 2,
+        "voter": "current_round",
+        "wrong": 95
+      },
+      {
+        "abstained": 26,
+        "accuracy_percent": 16.25,
+        "arm": "communication",
+        "correct": 26,
+        "logical_total_tokens": 3288252,
+        "operational_seconds_per_question_panel": 17.993295454373946,
+        "outcomes": 160,
+        "round": 3,
+        "voter": "current_round",
+        "wrong": 108
+      },
+      {
+        "abstained": 21,
+        "accuracy_percent": 13.75,
+        "arm": "communication",
+        "correct": 22,
+        "logical_total_tokens": 4291377,
+        "operational_seconds_per_question_panel": 22.556978016257926,
+        "outcomes": 160,
+        "round": 4,
+        "voter": "current_round",
+        "wrong": 117
+      },
+      {
+        "abstained": 22,
+        "accuracy_percent": 13.75,
+        "arm": "communication",
+        "correct": 22,
+        "logical_total_tokens": 5286485,
+        "operational_seconds_per_question_panel": 27.162616822513883,
+        "outcomes": 160,
+        "round": 5,
+        "voter": "current_round",
+        "wrong": 116
+      },
+      {
+        "abstained": 24,
+        "accuracy_percent": 16.875,
+        "arm": "communication",
+        "correct": 27,
+        "logical_total_tokens": 6256183,
+        "operational_seconds_per_question_panel": 31.604263692509267,
+        "outcomes": 160,
+        "round": 6,
+        "voter": "current_round",
+        "wrong": 109
+      },
+      {
+        "abstained": 20,
+        "accuracy_percent": 15.625,
+        "arm": "communication",
+        "correct": 25,
+        "logical_total_tokens": 7232538,
+        "operational_seconds_per_question_panel": 36.032095431273774,
+        "outcomes": 160,
+        "round": 7,
+        "voter": "current_round",
+        "wrong": 115
+      },
+      {
+        "abstained": 24,
+        "accuracy_percent": 16.25,
+        "arm": "communication",
+        "correct": 26,
+        "logical_total_tokens": 8207034,
+        "operational_seconds_per_question_panel": 40.4510427294048,
+        "outcomes": 160,
+        "round": 8,
+        "voter": "current_round",
+        "wrong": 110
+      },
+      {
+        "abstained": 122,
+        "accuracy_percent": 8.125,
+        "arm": "self_revision",
+        "correct": 13,
+        "logical_total_tokens": 287349,
+        "operational_seconds_per_question_panel": 3.931432120615136,
+        "outcomes": 160,
+        "round": 0,
+        "voter": "current_round",
+        "wrong": 25
+      },
+      {
+        "abstained": 120,
+        "accuracy_percent": 13.125,
+        "arm": "self_revision",
+        "correct": 21,
+        "logical_total_tokens": 766880,
+        "operational_seconds_per_question_panel": 8.197438560621958,
+        "outcomes": 160,
+        "round": 1,
+        "voter": "current_round",
+        "wrong": 19
+      },
+      {
+        "abstained": 122,
+        "accuracy_percent": 14.375,
+        "arm": "self_revision",
+        "correct": 23,
+        "logical_total_tokens": 1254175,
+        "operational_seconds_per_question_panel": 12.3967126374886,
+        "outcomes": 160,
+        "round": 2,
+        "voter": "current_round",
+        "wrong": 15
+      },
+      {
+        "abstained": 120,
+        "accuracy_percent": 16.25,
+        "arm": "self_revision",
+        "correct": 26,
+        "logical_total_tokens": 1740755,
+        "operational_seconds_per_question_panel": 16.619398084365095,
+        "outcomes": 160,
+        "round": 3,
+        "voter": "current_round",
+        "wrong": 14
+      },
+      {
+        "abstained": 120,
+        "accuracy_percent": 16.25,
+        "arm": "self_revision",
+        "correct": 26,
+        "logical_total_tokens": 2218619,
+        "operational_seconds_per_question_panel": 20.698115046861496,
+        "outcomes": 160,
+        "round": 4,
+        "voter": "current_round",
+        "wrong": 14
+      },
+      {
+        "abstained": 111,
+        "accuracy_percent": 16.875,
+        "arm": "self_revision",
+        "correct": 27,
+        "logical_total_tokens": 2692046,
+        "operational_seconds_per_question_panel": 24.660608670610962,
+        "outcomes": 160,
+        "round": 5,
+        "voter": "current_round",
+        "wrong": 22
+      },
+      {
+        "abstained": 109,
+        "accuracy_percent": 18.125,
+        "arm": "self_revision",
+        "correct": 29,
+        "logical_total_tokens": 3164375,
+        "operational_seconds_per_question_panel": 28.61589118998818,
+        "outcomes": 160,
+        "round": 6,
+        "voter": "current_round",
+        "wrong": 22
+      },
+      {
+        "abstained": 110,
+        "accuracy_percent": 18.75,
+        "arm": "self_revision",
+        "correct": 30,
+        "logical_total_tokens": 3634255,
+        "operational_seconds_per_question_panel": 32.51719047811057,
+        "outcomes": 160,
+        "round": 7,
+        "voter": "current_round",
+        "wrong": 20
+      },
+      {
+        "abstained": 114,
+        "accuracy_percent": 17.5,
+        "arm": "self_revision",
+        "correct": 28,
+        "logical_total_tokens": 4099530,
+        "operational_seconds_per_question_panel": 36.394584750609646,
+        "outcomes": 160,
+        "round": 8,
+        "voter": "current_round",
+        "wrong": 18
+      },
+      {
+        "abstained": 122,
+        "accuracy_percent": 8.125,
+        "arm": "communication",
+        "correct": 13,
+        "logical_total_tokens": 287349,
+        "operational_seconds_per_question_panel": 3.931405159988208,
+        "outcomes": 160,
+        "round": 0,
+        "voter": "accumulated",
+        "wrong": 25
+      },
+      {
+        "abstained": 44,
+        "accuracy_percent": 15.625,
+        "arm": "communication",
+        "correct": 25,
+        "logical_total_tokens": 1266808,
+        "operational_seconds_per_question_panel": 8.581678305604873,
+        "outcomes": 160,
+        "round": 1,
+        "voter": "accumulated",
+        "wrong": 91
+      },
+      {
+        "abstained": 28,
+        "accuracy_percent": 15.625,
+        "arm": "communication",
+        "correct": 25,
+        "logical_total_tokens": 2284268,
+        "operational_seconds_per_question_panel": 13.339509613737391,
+        "outcomes": 160,
+        "round": 2,
+        "voter": "accumulated",
+        "wrong": 107
+      },
+      {
+        "abstained": 18,
+        "accuracy_percent": 16.25,
+        "arm": "communication",
+        "correct": 26,
+        "logical_total_tokens": 3288252,
+        "operational_seconds_per_question_panel": 17.99330303624229,
+        "outcomes": 160,
+        "round": 3,
+        "voter": "accumulated",
+        "wrong": 116
+      },
+      {
+        "abstained": 13,
+        "accuracy_percent": 14.375,
+        "arm": "communication",
+        "correct": 23,
+        "logical_total_tokens": 4291377,
+        "operational_seconds_per_question_panel": 22.55702897187839,
+        "outcomes": 160,
+        "round": 4,
+        "voter": "accumulated",
+        "wrong": 124
+      },
+      {
+        "abstained": 15,
+        "accuracy_percent": 15.0,
+        "arm": "communication",
+        "correct": 24,
+        "logical_total_tokens": 5286485,
+        "operational_seconds_per_question_panel": 27.162728633761798,
+        "outcomes": 160,
+        "round": 5,
+        "voter": "accumulated",
+        "wrong": 121
+      },
+      {
+        "abstained": 13,
+        "accuracy_percent": 15.625,
+        "arm": "communication",
+        "correct": 25,
+        "logical_total_tokens": 6256183,
+        "operational_seconds_per_question_panel": 31.60445440625772,
+        "outcomes": 160,
+        "round": 6,
+        "voter": "accumulated",
+        "wrong": 122
+      },
+      {
+        "abstained": 10,
+        "accuracy_percent": 16.875,
+        "arm": "communication",
+        "correct": 27,
+        "logical_total_tokens": 7232538,
+        "operational_seconds_per_question_panel": 36.03237588314441,
+        "outcomes": 160,
+        "round": 7,
+        "voter": "accumulated",
+        "wrong": 123
+      },
+      {
+        "abstained": 8,
+        "accuracy_percent": 17.5,
+        "arm": "communication",
+        "correct": 28,
+        "logical_total_tokens": 8207034,
+        "operational_seconds_per_question_panel": 40.45142756565038,
+        "outcomes": 160,
+        "round": 8,
+        "voter": "accumulated",
+        "wrong": 124
+      },
+      {
+        "abstained": 122,
+        "accuracy_percent": 8.125,
+        "arm": "self_revision",
+        "correct": 13,
+        "logical_total_tokens": 287349,
+        "operational_seconds_per_question_panel": 3.931405159988208,
+        "outcomes": 160,
+        "round": 0,
+        "voter": "accumulated",
+        "wrong": 25
+      },
+      {
+        "abstained": 102,
+        "accuracy_percent": 13.125,
+        "arm": "self_revision",
+        "correct": 21,
+        "logical_total_tokens": 766880,
+        "operational_seconds_per_question_panel": 8.197403984992343,
+        "outcomes": 160,
+        "round": 1,
+        "voter": "accumulated",
+        "wrong": 37
+      },
+      {
+        "abstained": 82,
+        "accuracy_percent": 15.0,
+        "arm": "self_revision",
+        "correct": 24,
+        "logical_total_tokens": 1254175,
+        "operational_seconds_per_question_panel": 12.396686234984008,
+        "outcomes": 160,
+        "round": 2,
+        "voter": "accumulated",
+        "wrong": 54
+      },
+      {
+        "abstained": 69,
+        "accuracy_percent": 16.875,
+        "arm": "self_revision",
+        "correct": 27,
+        "logical_total_tokens": 1740755,
+        "operational_seconds_per_question_panel": 16.619394881233166,
+        "outcomes": 160,
+        "round": 3,
+        "voter": "accumulated",
+        "wrong": 64
+      },
+      {
+        "abstained": 59,
+        "accuracy_percent": 18.75,
+        "arm": "self_revision",
+        "correct": 30,
+        "logical_total_tokens": 2218619,
+        "operational_seconds_per_question_panel": 20.698149063106758,
+        "outcomes": 160,
+        "round": 4,
+        "voter": "accumulated",
+        "wrong": 71
+      },
+      {
+        "abstained": 45,
+        "accuracy_percent": 20.0,
+        "arm": "self_revision",
+        "correct": 32,
+        "logical_total_tokens": 2692046,
+        "operational_seconds_per_question_panel": 24.660697849984352,
+        "outcomes": 160,
+        "round": 5,
+        "voter": "accumulated",
+        "wrong": 83
+      },
+      {
+        "abstained": 31,
+        "accuracy_percent": 20.625,
+        "arm": "self_revision",
+        "correct": 33,
+        "logical_total_tokens": 3164375,
+        "operational_seconds_per_question_panel": 28.616050314360837,
+        "outcomes": 160,
+        "round": 6,
+        "voter": "accumulated",
+        "wrong": 96
+      },
+      {
+        "abstained": 31,
+        "accuracy_percent": 22.5,
+        "arm": "self_revision",
+        "correct": 36,
+        "logical_total_tokens": 3634255,
+        "operational_seconds_per_question_panel": 32.51743442748339,
+        "outcomes": 160,
+        "round": 7,
+        "voter": "accumulated",
+        "wrong": 93
+      },
+      {
+        "abstained": 29,
+        "accuracy_percent": 24.375,
+        "arm": "self_revision",
+        "correct": 39,
+        "logical_total_tokens": 4099530,
+        "operational_seconds_per_question_panel": 36.39493910435849,
+        "outcomes": 160,
+        "round": 8,
+        "voter": "accumulated",
+        "wrong": 92
+      }
+    ],
+    "groups": 40,
+    "panels": [
+      "panel-01",
+      "panel-02"
+    ],
+    "timing_scope": "Saved serial warm operational work, not parallel deployment latency; absolute totals omit an unknown aborted shared-initialization cost."
+  },
+  "model_calls": 0,
+  "original_primary": {
+    "description": "Shared initialization, no communication effect identified",
+    "round": 0
+  },
+  "schema_version": 1
+}

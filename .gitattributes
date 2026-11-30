@@ -57,6 +57,9 @@ tools/resume_fresh_structure_study.ps1 -text whitespace=cr-at-eol
 tools/resume_long_horizon_study.ps1 -text whitespace=cr-at-eol
 tools/run_long_horizon_study.ps1 -text whitespace=cr-at-eol
 analysis/**/*.json -text whitespace=cr-at-eol
+# Keep generated report graphics and their integrity manifest byte-identical.
+docs/assets/project_report/** -text
+analysis/project_report_figures/requirements.txt text eol=lf
 # These generated, source-bound files retain their recorded final blank line.
 docs/*_QUESTIONS.md whitespace=-blank-at-eof
 experiments/fresh_structure_study/analysis.py whitespace=-blank-at-eof

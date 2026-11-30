@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "experiment_id": "expression-fidelity-development-pilot-v1",
+  "pilot": "expression_fidelity",
+  "task_manifest": "full_benchmark.json",
+  "task_ids": [
+    "full-v1-reasoning-development-01",
+    "full-v1-reasoning-development-02",
+    "full-v1-reasoning-development-03",
+    "full-v1-reasoning-development-04",
+    "full-v1-reasoning-development-05",
+    "full-v1-evidence-development-01",
+    "full-v1-evidence-development-02",
+    "full-v1-evidence-development-03",
+    "full-v1-evidence-development-04",
+    "full-v1-evidence-development-05",
+    "full-v1-algebra-development-01",
+    "full-v1-algebra-development-02",
+    "full-v1-algebra-development-03",
+    "full-v1-algebra-development-04",
+    "full-v1-algebra-development-05",
+    "full-v1-units-development-01",
+    "full-v1-units-development-02",
+    "full-v1-units-development-03",
+    "full-v1-units-development-04",
+    "full-v1-units-development-05"
+  ],
+  "num_agents": 5,
+  "agent_ids": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "protocol": {
+    "model": "llama3.2:3b",
+    "temperature": 0.7,
+    "max_tokens": 1024,
+    "context_tokens": 16384,
+    "keep_alive": 0,
+    "num_agents": 5,
+    "peer_count": 4,
+    "max_rounds": 0,
+    "study_role": "setup_only_previously_inspected_development_no_validation_test_inference",
+    "seed_namespace": "expression-pilots-development-v1",
+    "seed_policy": "question_round_agent_generation_matched_across_profiles_conditions_arms",
+    "peer_order": "independent_seeded_order_all_four_other_agents_identical_across_fault_conditions",
+    "history_policy": "only_original_question_and_own_branch_immediately_preceding_complete_snapshot",
+    "shared_fields": [
+      "explanation",
+      "expression",
+      "computed_fraction",
+      "status"
+    ],
+    "voting": "unique_eligible_exact_rational_current_round_plurality_ties_abstain",
+    "scoring": "exact_equality_abstention_counts_incorrect",
+    "failure_policy": {
+      "output_cap_invalid_json": "one_ineligible_answer_without_repair_or_retry",
+      "admission": "done_reason_length_eval_count_exactly_1024_valid_wrapper_unsaturated_context_invalid_JSON_syntax",
+      "other_schema_violations": "fatal_including_valid_JSON_that_violates_schema",
+      "well_typed_construction_failure": "one_ineligible_answer_without_repair_or_retry",
+      "repair": false,
+      "retry": false,
+      "prompt_change": false,
+      "cap_change": false
+    },
+    "initial_system": "Solve the user's problem by constructing one arithmetic expression. A separate calculator will evaluate your expression; do not manually evaluate it. Use the original given values, any conditioning information, and the requested units. Use standard unit-conversion constants when needed. Return ONLY one valid JSON object in this structure: {\"explanation\":\"Briefly explain the setup.\",\"expression\":\"Unevaluated arithmetic expression\"}. Both fields must be strings. Keep explanation to at most 60 words. The expression may contain only plain integer or decimal numbers, parentheses, and +, -, *, /, including unary signs. Do not use names, functions, powers, LaTeX, Markdown, or text outside the JSON object.",
+    "strict_schema": {
+      "type": "object",
+      "properties": {
+        "explanation": {
+          "type": "string"
+        },
+        "expression": {
+          "type": "string",
+          "pattern": "^[0-9.()+*/ -]{1,1000}$"
+        }
+      },
+      "required": [
+        "explanation",
+        "expression"
+      ],
+      "additionalProperties": false
+    },
+    "full_trajectory_collection": true,
+    "online_early_stopping": false,
+    "automatic_retries": false,
+    "repairs": false,
+    "reference_feedback": false,
+    "planned_initial_calls": 200,
+    "planned_revision_calls": 0,
+    "planned_unique_calls": 200,
+    "primary_endpoint": "family_balanced_individual_exact_accuracy_R0",
+    "secondary_endpoints": "R0_collective_plurality",
+    "selection": "none_no_winner_ranking_or_automatic_validation_test_progression",
+    "structured_system": "Solve the user's problem by constructing one arithmetic expression. A separate calculator will evaluate your expression; do not manually evaluate it. Use the original given values, any conditioning information, and the requested units. Use standard unit-conversion constants when needed. Return ONLY one valid JSON object with exactly explanation (a string of at most 60 words) and program (a flat array of 1 through 199 typed nodes). A literal node is {\"kind\":\"literal\",\"value\":\"number\"}; value must be a plain unsigned integer or decimal string of at most 64 characters. A unary node is {\"kind\":\"unary\",\"op\":\"+ or -\",\"arg\":0}. A binary node is {\"kind\":\"binary\",\"op\":\"+ or - or * or /\",\"left\":0,\"right\":1}. References are zero-based integer indices strictly earlier than the referring node. The final node is the root. Every node must be reachable from the root; references may be reused. A deterministic compiler fully parenthesizes the nodes, expanding reused references, without doing arithmetic. The resulting expression must fit 1000 characters and the unchanged calculator limits. Do not return a manually evaluated answer, names, functions, powers, LaTeX, Markdown, or text outside JSON.",
+    "structured_schema": {
+      "type": "object",
+      "properties": {
+        "explanation": {
+          "type": "string"
+        },
+        "program": {
+          "type": "array",
+          "items": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "literal"
+                    ]
+                  },
+                  "value": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "kind",
+                  "value"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "unary"
+                    ]
+                  },
+                  "op": {
+                    "type": "string",
+                    "enum": [
+                      "+",
+                      "-"
+                    ]
+                  },
+                  "arg": {
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "kind",
+                  "op",
+                  "arg"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "binary"
+                    ]
+                  },
+                  "op": {
+                    "type": "string",
+                    "enum": [
+                      "+",
+                      "-",
+                      "*",
+                      "/"
+                    ]
+                  },
+                  "left": {
+                    "type": "integer"
+                  },
+                  "right": {
+                    "type": "integer"
+                  }
+                },
+                "required": [
+                  "kind",
+                  "op",
+                  "left",
+                  "right"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          }
+        }
+      },
+      "required": [
+        "explanation",
+        "program"
+      ],
+      "additionalProperties": false
+    },
+    "max_program_nodes": 199,
+    "profiles": [
+      "current_format",
+      "structured_expression"
+    ],
+    "schedule": "question_agent_alternating_fresh_profile_pairs_R0_only"
+  }
+}

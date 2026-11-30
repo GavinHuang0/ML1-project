@@ -1,0 +1,56 @@
+{
+  "study_id": "eight-round-warm-debate-v1",
+  "plan_sha256": "8617023b634a501860acc4fd19a0ff1be5f8d01db4427f7551d710faceb3e6b0",
+  "status": "failed",
+  "started_at": "2026-11-23T17:08:37.965352+00:00",
+  "calls_completed": 18108,
+  "generations_saved": 18108,
+  "request_timeout": 600.0,
+  "segments": [
+    {
+      "started_at": "2026-11-23T17:08:37.965658+00:00",
+      "calls_before": 0,
+      "finished_at": "2026-11-23T20:27:21.429844+00:00",
+      "calls_after": 13505,
+      "status": "paused"
+    },
+    {
+      "started_at": "2026-11-23T21:42:28.801950+00:00",
+      "calls_before": 13505,
+      "finished_at": "2026-11-23T22:51:55.117794+00:00",
+      "calls_after": 18108,
+      "status": "failed"
+    }
+  ],
+  "last_started_at": "2026-11-23T21:42:28.801966+00:00",
+  "evidence_checkpoint": {
+    "generations.jsonl": {
+      "records": 18108,
+      "bytes": 89792082,
+      "sha256": "2cc85b32489e7e5725f39a4cc7cc65e7b8729582317709d38faa42e561e999bb"
+    },
+    "answers.jsonl": {
+      "records": 18108,
+      "bytes": 107463435,
+      "sha256": "df6a6a7f2ba471ec315242f4f7d51e2aae4f9497d1ad41b9584ab23c0ab5b692"
+    },
+    "warmups.jsonl": {
+      "records": 5,
+      "bytes": 1963,
+      "sha256": "59e2fe4147e59d3ccf34cd01a330a2c5f7f7d16a7f703f3fcf36b5605c2e2420"
+    }
+  },
+  "updated_at": "2026-11-23T22:51:55.117820+00:00",
+  "selection_sha256": "c1ed77e2dd610b3b1f4c7f04e939c4798ad1d37ab45d443b461ee37abe482534",
+  "selection_locked_before_call_index": 6800,
+  "active_call": {
+    "call_index": 18108,
+    "panel_id": "panel-02",
+    "question_id": "long-v1-algebra-07-02",
+    "round": 0,
+    "arm": "shared",
+    "agent_id": 3
+  },
+  "request_outcome_uncertain": true,
+  "error": "OllamaError: Ollama HTTP 500: {\"error\":\"prediction aborted, token repeat limit reached\"}"
+}

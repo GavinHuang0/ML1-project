@@ -1,0 +1,16 @@
+{
+  "offline_audit": "passed",
+  "study_id": "ml1-five-agent-full-study-v2",
+  "status": "complete",
+  "calls_completed": 3500,
+  "generations_saved": 3500,
+  "completed_phases": [
+    "development",
+    "validation",
+    "test"
+  ],
+  "summary_reproduced": true,
+  "pending_artifact_recovery": [],
+  "primary_round": 0,
+  "analysis_model_calls": 0
+}

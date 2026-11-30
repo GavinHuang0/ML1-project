@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "environment_id": "matched-token-budget-replication-windows26300-ollama0.40.17-v1",
+  "amendment_id": "replication-prospective-ollama-0.40.17-v1",
+  "model": "llama3.2:3b",
+  "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+  "original_ollama_version": "0.40.16",
+  "ollama_version": "0.40.17",
+  "hardware_snapshot": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "architecture": "AMD64",
+    "cpu_count": 16,
+    "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "memory_bytes": 33514393600,
+    "hostname_sha256": "05923234c2ba44a773036d74cefb6f4b01c6daa0186e82d6d0403796207c232d",
+    "nvidia_gpu_and_driver": "NVIDIA GeForce RTX 4070 SUPER, 12282 MiB, 621.24"
+  },
+  "original_environment_path": "config/token_budget_environment.json",
+  "original_environment_sha256": "27cfaf6af1ca7d60db78ff2075c3f78cf656f0f9a487434af733dd211db88f08",
+  "allowed_change": {
+    "ollama_version": {
+      "before": "0.40.16",
+      "after": "0.40.17"
+    }
+  },
+  "reason": "Ollama automatically updated before the first replication request. Read-only /api/version and /api/tags confirm server0.40.17 and the unchanged selected model digest; preflight rejected the old runtime pin before creating a replication directory.",
+  "scope": "prospective exact-runtime amendment for both new panels before any replication inference; original profile/environment/results remain unchanged",
+  "new_model_calls_at_amendment": 0,
+  "original_comparison_runtime_confounded": true,
+  "model_unchanged": true,
+  "interpretation": "Both new panels share Ollama0.40.17. Their three-arm primary comparisons remain matched on runtime; differences from the original0.40.16 panel cannot be attributed solely to random seeds. All-three output is cross-runtime descriptive evidence."
+}

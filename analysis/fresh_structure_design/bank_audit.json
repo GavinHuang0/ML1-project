@@ -1,0 +1,1009 @@
+{
+  "audit_id": "fresh-structure-independent-bank-audit-v1",
+  "calculator_witness_mismatches": 0,
+  "exact_prompt_duplicates_with_prior": 0,
+  "independent_reference_mismatches": 0,
+  "novelty_group_counts": {
+    "close_transfer": 4,
+    "distinct_dependency": 36
+  },
+  "novelty_notes": {
+    "bottleneck_convention": "Prompts explicitly state steady state, ignore start/end delays, and apply quality yield after both processing stages; variants make different stages binding.",
+    "close_transfer_groups": {
+      "delayed_overtake": {
+        "note": "Compute a head-start gap and solve a relative-rate closing equation; this composes familiar staged accumulation and net-rate mathematics.",
+        "related_old_groups": [
+          "full-v1-units-staged_pump",
+          "full-v1-units-two_inflows_and_drain"
+        ]
+      },
+      "dependent_pair": {
+        "note": "Supplied joint likelihoods require declining the old conditional-independence product, but normalization reduces to the familiar single-event Bayes calculation.",
+        "related_old_groups": [
+          "full-v1-evidence-two_positive",
+          "full-v1-evidence-two_conflict"
+        ]
+      },
+      "line_interpolation": {
+        "note": "Infer the line from two observations, then predict a coordinate. Affine mathematics is intentionally shared with earlier algebra.",
+        "related_old_groups": [
+          "full-v1-algebra-affine",
+          "full-v1-algebra-both_sides"
+        ]
+      },
+      "rain_collection": {
+        "note": "Infer retained volume from roof area, rain depth and capture fraction. Product arithmetic and dimensional conversion are close to older tasks.",
+        "related_old_groups": [
+          "full-v1-units-area_cm_to_m",
+          "full-v1-units-density_mass"
+        ]
+      }
+    },
+    "expectation_tasks": {
+      "note": "These ask scalar expectations that can exceed one; the unchanged probability gate is disabled according to the actual question semantics.",
+      "probability_range_gate": false,
+      "questions": 4,
+      "templates": [
+        "capped_first_red_expectation",
+        "expected_distinct_colors"
+      ]
+    },
+    "limitations": [
+      "New group labels do not prove mathematical non-isomorphism or statistical independence across related templates.",
+      "The confirmation is held out from this project's prior model inference, not known to be absent from model pretraining.",
+      "Novelty strata are pre-inference qualitative design labels, not model-performance-selected subgroups; all eighty questions remain primary."
+    ],
+    "novelty_classes": {
+      "close_transfer": "An explicitly retained near-transfer formulation with shared mathematical structure but additional interpretation/inference; not presented as an unrelated new mathematical skill.",
+      "distinct_dependency": "A new declared sampling update, latent dependency, event/query, nonlinear constraint, or dimensional relationship relative to the inspected bank; core arithmetic and standard mathematical knowledge remain shared."
+    },
+    "physics_conventions": "Resistance definition, heat conservation, ideal-gas relationship and Kelvin offset are supplied in prompts; no unsupported formula retrieval is required.",
+    "replacement_before_freeze": {
+      "new_requirement": "Infer an unobserved current from two observed equal-distance travel times via two latent velocity equations.",
+      "reason": "Known-distance/two-speed closing time was a context-only isomorph of the old known-capacity/net-inflow problem.",
+      "removed": "opposing_meet",
+      "replacement": "river_current_inference"
+    },
+    "review_basis": "Manual comparison of all forty new mechanism/constraint/query templates against the fifty-two full-bank templates and the active legacy pilot/baseline prompts before any fresh-bank inference."
+  },
+  "novelty_question_counts": {
+    "close_transfer": 8,
+    "distinct_dependency": 72
+  },
+  "novelty_scope": "New declared generative templates audited against the prior bank; not proof of mathematical independence or absence from model pretraining.",
+  "per_question": [
+    {
+      "calculator_witness_equal": true,
+      "family": "reasoning",
+      "group_id": "fresh-v1-reasoning-replacement_count",
+      "id": "fresh-v1-reasoning-01-01",
+      "independent_fraction": "864/2401",
+      "method": "Exact finite-state colored-draw enumeration, including state updates, latent urns and stopping events.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "replacement_count"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "reasoning",
+      "group_id": "fresh-v1-reasoning-replacement_count",
+      "id": "fresh-v1-reasoning-01-02",
+      "independent_fraction": "216/625",
+      "method": "Exact finite-state colored-draw enumeration, including state updates, latent urns and stopping events.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "replacement_count"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "reasoning",
+      "group_id": "fresh-v1-reasoning-same_reinforcement",
+      "id": "fresh-v1-reasoning-02-01",
+      "independent_fraction": "3/14",
+      "method": "Exact finite-state colored-draw enumeration, including state updates, latent urns and stopping events.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "same_reinforcement"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "reasoning",
+      "group_id": "fresh-v1-reasoning-same_reinforcement",
+      "id": "fresh-v1-reasoning-02-02",
+      "independent_fraction": "1/5",
+      "method": "Exact finite-state colored-draw enumeration, including state updates, latent urns and stopping events.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "same_reinforcement"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "reasoning",
+      "group_id": "fresh-v1-reasoning-opposite_reinforcement",
+      "id": "fresh-v1-reasoning-03-01",
+      "independent_fraction": "9/56",
+      "method": "Exact finite-state colored-draw enumeration, including state updates, latent urns and stopping events.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "opposite_reinforcement"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "reasoning",
+      "group_id": "fresh-v1-reasoning-opposite_reinforcement",
+      "id": "fresh-v1-reasoning-03-02",
+      "independent_fraction": "2/15",
+      "method": "Exact finite-state colored-draw enumeration, including state updates, latent urns and stopping events.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "opposite_reinforcement"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "reasoning",
+      "group_id": "fresh-v1-reasoning-random_transfer",
+      "id": "fresh-v1-reasoning-04-01",
+      "independent_fraction": "1/3",
+      "method": "Exact finite-state colored-draw enumeration, including state updates, latent urns and stopping events.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "random_transfer"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "reasoning",
+      "group_id": "fresh-v1-reasoning-random_transfer",
+      "id": "fresh-v1-reasoning-04-02",
+      "independent_fraction": "29/80",
+      "method": "Exact finite-state colored-draw enumeration, including state updates, latent urns and stopping events.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "random_transfer"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "reasoning",
+      "group_id": "fresh-v1-reasoning-hidden_urn_posterior",
+      "id": "fresh-v1-reasoning-05-01",
+      "independent_fraction": "98/125",
+      "method": "Exact finite-state colored-draw enumeration, including state updates, latent urns and stopping events.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "hidden_urn_posterior"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "reasoning",
+      "group_id": "fresh-v1-reasoning-hidden_urn_posterior",
+      "id": "fresh-v1-reasoning-05-02",
+      "independent_fraction": "675/803",
+      "method": "Exact finite-state colored-draw enumeration, including state updates, latent urns and stopping events.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "hidden_urn_posterior"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "reasoning",
+      "group_id": "fresh-v1-reasoning-capped_first_red_expectation",
+      "id": "fresh-v1-reasoning-06-01",
+      "independent_fraction": "13/7",
+      "method": "Exact finite-state colored-draw enumeration, including state updates, latent urns and stopping events.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "capped_first_red_expectation"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "reasoning",
+      "group_id": "fresh-v1-reasoning-capped_first_red_expectation",
+      "id": "fresh-v1-reasoning-06-02",
+      "independent_fraction": "29/15",
+      "method": "Exact finite-state colored-draw enumeration, including state updates, latent urns and stopping events.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "capped_first_red_expectation"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "reasoning",
+      "group_id": "fresh-v1-reasoning-truncated_geometric",
+      "id": "fresh-v1-reasoning-07-01",
+      "independent_fraction": "112/715",
+      "method": "Exact finite-state colored-draw enumeration, including state updates, latent urns and stopping events.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "truncated_geometric"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "reasoning",
+      "group_id": "fresh-v1-reasoning-truncated_geometric",
+      "id": "fresh-v1-reasoning-07-02",
+      "independent_fraction": "45/272",
+      "method": "Exact finite-state colored-draw enumeration, including state updates, latent urns and stopping events.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "truncated_geometric"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "reasoning",
+      "group_id": "fresh-v1-reasoning-expected_distinct_colors",
+      "id": "fresh-v1-reasoning-08-01",
+      "independent_fraction": "31/18",
+      "method": "Exact finite-state colored-draw enumeration, including state updates, latent urns and stopping events.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "expected_distinct_colors"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "reasoning",
+      "group_id": "fresh-v1-reasoning-expected_distinct_colors",
+      "id": "fresh-v1-reasoning-08-02",
+      "independent_fraction": "22/13",
+      "method": "Exact finite-state colored-draw enumeration, including state updates, latent urns and stopping events.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "expected_distinct_colors"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "reasoning",
+      "group_id": "fresh-v1-reasoning-selective_return",
+      "id": "fresh-v1-reasoning-09-01",
+      "independent_fraction": "10/21",
+      "method": "Exact finite-state colored-draw enumeration, including state updates, latent urns and stopping events.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "selective_return"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "reasoning",
+      "group_id": "fresh-v1-reasoning-selective_return",
+      "id": "fresh-v1-reasoning-09-02",
+      "independent_fraction": "58/135",
+      "method": "Exact finite-state colored-draw enumeration, including state updates, latent urns and stopping events.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "selective_return"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "reasoning",
+      "group_id": "fresh-v1-reasoning-weighted_without_replacement",
+      "id": "fresh-v1-reasoning-10-01",
+      "independent_fraction": "3/10",
+      "method": "Exact finite-state colored-draw enumeration, including state updates, latent urns and stopping events.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "weighted_without_replacement"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "reasoning",
+      "group_id": "fresh-v1-reasoning-weighted_without_replacement",
+      "id": "fresh-v1-reasoning-10-02",
+      "independent_fraction": "2/5",
+      "method": "Exact finite-state colored-draw enumeration, including state updates, latent urns and stopping events.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "weighted_without_replacement"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "evidence",
+      "group_id": "fresh-v1-evidence-asymmetric_positive",
+      "id": "fresh-v1-evidence-01-01",
+      "independent_fraction": "2/3",
+      "method": "Explicit joint latent-state/observation enumeration and exact normalization; no symmetric-reliability assumption.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "asymmetric_positive"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "evidence",
+      "group_id": "fresh-v1-evidence-asymmetric_positive",
+      "id": "fresh-v1-evidence-01-02",
+      "independent_fraction": "27/41",
+      "method": "Explicit joint latent-state/observation enumeration and exact normalization; no symmetric-reliability assumption.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "asymmetric_positive"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "evidence",
+      "group_id": "fresh-v1-evidence-stratified_population",
+      "id": "fresh-v1-evidence-02-01",
+      "independent_fraction": "16/19",
+      "method": "Explicit joint latent-state/observation enumeration and exact normalization; no symmetric-reliability assumption.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "stratified_population"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "evidence",
+      "group_id": "fresh-v1-evidence-stratified_population",
+      "id": "fresh-v1-evidence-02-02",
+      "independent_fraction": "3/4",
+      "method": "Explicit joint latent-state/observation enumeration and exact normalization; no symmetric-reliability assumption.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "stratified_population"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "evidence",
+      "group_id": "fresh-v1-evidence-dependent_pair",
+      "id": "fresh-v1-evidence-03-01",
+      "independent_fraction": "3/5",
+      "method": "Explicit joint latent-state/observation enumeration and exact normalization; no symmetric-reliability assumption.",
+      "novelty_class": "close_transfer",
+      "prompt_semantics_checked": true,
+      "template_id": "dependent_pair"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "evidence",
+      "group_id": "fresh-v1-evidence-dependent_pair",
+      "id": "fresh-v1-evidence-03-02",
+      "independent_fraction": "2/3",
+      "method": "Explicit joint latent-state/observation enumeration and exact normalization; no symmetric-reliability assumption.",
+      "novelty_class": "close_transfer",
+      "prompt_semantics_checked": true,
+      "template_id": "dependent_pair"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "evidence",
+      "group_id": "fresh-v1-evidence-at_least_one_positive",
+      "id": "fresh-v1-evidence-04-01",
+      "independent_fraction": "23/51",
+      "method": "Explicit joint latent-state/observation enumeration and exact normalization; no symmetric-reliability assumption.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "at_least_one_positive"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "evidence",
+      "group_id": "fresh-v1-evidence-at_least_one_positive",
+      "id": "fresh-v1-evidence-04-02",
+      "independent_fraction": "291/599",
+      "method": "Explicit joint latent-state/observation enumeration and exact normalization; no symmetric-reliability assumption.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "at_least_one_positive"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "evidence",
+      "group_id": "fresh-v1-evidence-exactly_one_positive",
+      "id": "fresh-v1-evidence-05-01",
+      "independent_fraction": "11/37",
+      "method": "Explicit joint latent-state/observation enumeration and exact normalization; no symmetric-reliability assumption.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "exactly_one_positive"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "evidence",
+      "group_id": "fresh-v1-evidence-exactly_one_positive",
+      "id": "fresh-v1-evidence-05-02",
+      "independent_fraction": "51/184",
+      "method": "Explicit joint latent-state/observation enumeration and exact normalization; no symmetric-reliability assumption.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "exactly_one_positive"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "evidence",
+      "group_id": "fresh-v1-evidence-noisy_channel",
+      "id": "fresh-v1-evidence-06-01",
+      "independent_fraction": "11/19",
+      "method": "Explicit joint latent-state/observation enumeration and exact normalization; no symmetric-reliability assumption.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "noisy_channel"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "evidence",
+      "group_id": "fresh-v1-evidence-noisy_channel",
+      "id": "fresh-v1-evidence-06-02",
+      "independent_fraction": "123/214",
+      "method": "Explicit joint latent-state/observation enumeration and exact normalization; no symmetric-reliability assumption.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "noisy_channel"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "evidence",
+      "group_id": "fresh-v1-evidence-latent_sensor_type",
+      "id": "fresh-v1-evidence-07-01",
+      "independent_fraction": "17/33",
+      "method": "Explicit joint latent-state/observation enumeration and exact normalization; no symmetric-reliability assumption.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "latent_sensor_type"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "evidence",
+      "group_id": "fresh-v1-evidence-latent_sensor_type",
+      "id": "fresh-v1-evidence-07-02",
+      "independent_fraction": "41/69",
+      "method": "Explicit joint latent-state/observation enumeration and exact normalization; no symmetric-reliability assumption.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "latent_sensor_type"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "evidence",
+      "group_id": "fresh-v1-evidence-three_state",
+      "id": "fresh-v1-evidence-08-01",
+      "independent_fraction": "20/27",
+      "method": "Explicit joint latent-state/observation enumeration and exact normalization; no symmetric-reliability assumption.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "three_state"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "evidence",
+      "group_id": "fresh-v1-evidence-three_state",
+      "id": "fresh-v1-evidence-08-02",
+      "independent_fraction": "7/13",
+      "method": "Explicit joint latent-state/observation enumeration and exact normalization; no symmetric-reliability assumption.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "three_state"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "evidence",
+      "group_id": "fresh-v1-evidence-posterior_predictive",
+      "id": "fresh-v1-evidence-09-01",
+      "independent_fraction": "7/15",
+      "method": "Explicit joint latent-state/observation enumeration and exact normalization; no symmetric-reliability assumption.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "posterior_predictive"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "evidence",
+      "group_id": "fresh-v1-evidence-posterior_predictive",
+      "id": "fresh-v1-evidence-09-02",
+      "independent_fraction": "231/410",
+      "method": "Explicit joint latent-state/observation enumeration and exact normalization; no symmetric-reliability assumption.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "posterior_predictive"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "evidence",
+      "group_id": "fresh-v1-evidence-markov_state",
+      "id": "fresh-v1-evidence-10-01",
+      "independent_fraction": "9/11",
+      "method": "Explicit joint latent-state/observation enumeration and exact normalization; no symmetric-reliability assumption.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "markov_state"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "evidence",
+      "group_id": "fresh-v1-evidence-markov_state",
+      "id": "fresh-v1-evidence-10-02",
+      "independent_fraction": "539/718",
+      "method": "Explicit joint latent-state/observation enumeration and exact normalization; no symmetric-reliability assumption.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "markov_state"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "algebra",
+      "group_id": "fresh-v1-algebra-ratio_transfer",
+      "id": "fresh-v1-algebra-01-01",
+      "independent_fraction": "12",
+      "method": "Independent rational equation solution, Gauss-Jordan elimination or reconstruction/substitution of identity constraints.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "ratio_transfer"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "algebra",
+      "group_id": "fresh-v1-algebra-ratio_transfer",
+      "id": "fresh-v1-algebra-01-02",
+      "independent_fraction": "24",
+      "method": "Independent rational equation solution, Gauss-Jordan elimination or reconstruction/substitution of identity constraints.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "ratio_transfer"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "algebra",
+      "group_id": "fresh-v1-algebra-reciprocal_sum_ratio",
+      "id": "fresh-v1-algebra-02-01",
+      "independent_fraction": "6",
+      "method": "Independent rational equation solution, Gauss-Jordan elimination or reconstruction/substitution of identity constraints.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "reciprocal_sum_ratio"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "algebra",
+      "group_id": "fresh-v1-algebra-reciprocal_sum_ratio",
+      "id": "fresh-v1-algebra-02-02",
+      "independent_fraction": "12",
+      "method": "Independent rational equation solution, Gauss-Jordan elimination or reconstruction/substitution of identity constraints.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "reciprocal_sum_ratio"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "algebra",
+      "group_id": "fresh-v1-algebra-geometric_three_sum",
+      "id": "fresh-v1-algebra-03-01",
+      "independent_fraction": "3",
+      "method": "Independent rational equation solution, Gauss-Jordan elimination or reconstruction/substitution of identity constraints.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "geometric_three_sum"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "algebra",
+      "group_id": "fresh-v1-algebra-geometric_three_sum",
+      "id": "fresh-v1-algebra-03-02",
+      "independent_fraction": "4",
+      "method": "Independent rational equation solution, Gauss-Jordan elimination or reconstruction/substitution of identity constraints.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "geometric_three_sum"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "algebra",
+      "group_id": "fresh-v1-algebra-line_interpolation",
+      "id": "fresh-v1-algebra-04-01",
+      "independent_fraction": "7",
+      "method": "Independent rational equation solution, Gauss-Jordan elimination or reconstruction/substitution of identity constraints.",
+      "novelty_class": "close_transfer",
+      "prompt_semantics_checked": true,
+      "template_id": "line_interpolation"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "algebra",
+      "group_id": "fresh-v1-algebra-line_interpolation",
+      "id": "fresh-v1-algebra-04-02",
+      "independent_fraction": "23/2",
+      "method": "Independent rational equation solution, Gauss-Jordan elimination or reconstruction/substitution of identity constraints.",
+      "novelty_class": "close_transfer",
+      "prompt_semantics_checked": true,
+      "template_id": "line_interpolation"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "algebra",
+      "group_id": "fresh-v1-algebra-mobius_inverse",
+      "id": "fresh-v1-algebra-05-01",
+      "independent_fraction": "5",
+      "method": "Independent rational equation solution, Gauss-Jordan elimination or reconstruction/substitution of identity constraints.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "mobius_inverse"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "algebra",
+      "group_id": "fresh-v1-algebra-mobius_inverse",
+      "id": "fresh-v1-algebra-05-02",
+      "independent_fraction": "6",
+      "method": "Independent rational equation solution, Gauss-Jordan elimination or reconstruction/substitution of identity constraints.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "mobius_inverse"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "algebra",
+      "group_id": "fresh-v1-algebra-harmonic_mean_inverse",
+      "id": "fresh-v1-algebra-06-01",
+      "independent_fraction": "3",
+      "method": "Independent rational equation solution, Gauss-Jordan elimination or reconstruction/substitution of identity constraints.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "harmonic_mean_inverse"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "algebra",
+      "group_id": "fresh-v1-algebra-harmonic_mean_inverse",
+      "id": "fresh-v1-algebra-06-02",
+      "independent_fraction": "6",
+      "method": "Independent rational equation solution, Gauss-Jordan elimination or reconstruction/substitution of identity constraints.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "harmonic_mean_inverse"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "algebra",
+      "group_id": "fresh-v1-algebra-rectangle_area_perimeter_diagonal",
+      "id": "fresh-v1-algebra-07-01",
+      "independent_fraction": "12",
+      "method": "Independent rational equation solution, Gauss-Jordan elimination or reconstruction/substitution of identity constraints.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "rectangle_area_perimeter_diagonal"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "algebra",
+      "group_id": "fresh-v1-algebra-rectangle_area_perimeter_diagonal",
+      "id": "fresh-v1-algebra-07-02",
+      "independent_fraction": "60",
+      "method": "Independent rational equation solution, Gauss-Jordan elimination or reconstruction/substitution of identity constraints.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "rectangle_area_perimeter_diagonal"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "algebra",
+      "group_id": "fresh-v1-algebra-difference_of_squares_sum",
+      "id": "fresh-v1-algebra-08-01",
+      "independent_fraction": "13",
+      "method": "Independent rational equation solution, Gauss-Jordan elimination or reconstruction/substitution of identity constraints.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "difference_of_squares_sum"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "algebra",
+      "group_id": "fresh-v1-algebra-difference_of_squares_sum",
+      "id": "fresh-v1-algebra-08-02",
+      "independent_fraction": "16",
+      "method": "Independent rational equation solution, Gauss-Jordan elimination or reconstruction/substitution of identity constraints.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "difference_of_squares_sum"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "algebra",
+      "group_id": "fresh-v1-algebra-product_reciprocal_sum",
+      "id": "fresh-v1-algebra-09-01",
+      "independent_fraction": "11",
+      "method": "Independent rational equation solution, Gauss-Jordan elimination or reconstruction/substitution of identity constraints.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "product_reciprocal_sum"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "algebra",
+      "group_id": "fresh-v1-algebra-product_reciprocal_sum",
+      "id": "fresh-v1-algebra-09-02",
+      "independent_fraction": "14",
+      "method": "Independent rational equation solution, Gauss-Jordan elimination or reconstruction/substitution of identity constraints.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "product_reciprocal_sum"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "algebra",
+      "group_id": "fresh-v1-algebra-three_pairwise_sums",
+      "id": "fresh-v1-algebra-10-01",
+      "independent_fraction": "4",
+      "method": "Independent rational equation solution, Gauss-Jordan elimination or reconstruction/substitution of identity constraints.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "three_pairwise_sums"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "algebra",
+      "group_id": "fresh-v1-algebra-three_pairwise_sums",
+      "id": "fresh-v1-algebra-10-02",
+      "independent_fraction": "5",
+      "method": "Independent rational equation solution, Gauss-Jordan elimination or reconstruction/substitution of identity constraints.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "three_pairwise_sums"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "units",
+      "group_id": "fresh-v1-units-river_current_inference",
+      "id": "fresh-v1-units-01-01",
+      "independent_fraction": "5/3",
+      "method": "Independent base-unit conservation, elapsed-time simulation, current balance or energy/gas-law residuals.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "river_current_inference"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "units",
+      "group_id": "fresh-v1-units-river_current_inference",
+      "id": "fresh-v1-units-01-02",
+      "independent_fraction": "125/72",
+      "method": "Independent base-unit conservation, elapsed-time simulation, current balance or energy/gas-law residuals.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "river_current_inference"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "units",
+      "group_id": "fresh-v1-units-delayed_overtake",
+      "id": "fresh-v1-units-02-01",
+      "independent_fraction": "20",
+      "method": "Independent base-unit conservation, elapsed-time simulation, current balance or energy/gas-law residuals.",
+      "novelty_class": "close_transfer",
+      "prompt_semantics_checked": true,
+      "template_id": "delayed_overtake"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "units",
+      "group_id": "fresh-v1-units-delayed_overtake",
+      "id": "fresh-v1-units-02-02",
+      "independent_fraction": "25",
+      "method": "Independent base-unit conservation, elapsed-time simulation, current balance or energy/gas-law residuals.",
+      "novelty_class": "close_transfer",
+      "prompt_semantics_checked": true,
+      "template_id": "delayed_overtake"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "units",
+      "group_id": "fresh-v1-units-train_bridge",
+      "id": "fresh-v1-units-03-01",
+      "independent_fraction": "20",
+      "method": "Independent base-unit conservation, elapsed-time simulation, current balance or energy/gas-law residuals.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "train_bridge"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "units",
+      "group_id": "fresh-v1-units-train_bridge",
+      "id": "fresh-v1-units-03-02",
+      "independent_fraction": "39/2",
+      "method": "Independent base-unit conservation, elapsed-time simulation, current balance or energy/gas-law residuals.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "train_bridge"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "units",
+      "group_id": "fresh-v1-units-alternating_rate_cycle",
+      "id": "fresh-v1-units-04-01",
+      "independent_fraction": "9/2",
+      "method": "Independent base-unit conservation, elapsed-time simulation, current balance or energy/gas-law residuals.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "alternating_rate_cycle"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "units",
+      "group_id": "fresh-v1-units-alternating_rate_cycle",
+      "id": "fresh-v1-units-04-02",
+      "independent_fraction": "14/3",
+      "method": "Independent base-unit conservation, elapsed-time simulation, current balance or energy/gas-law residuals.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "alternating_rate_cycle"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "units",
+      "group_id": "fresh-v1-units-two_stage_bottleneck",
+      "id": "fresh-v1-units-05-01",
+      "independent_fraction": "24",
+      "method": "Independent base-unit conservation, elapsed-time simulation, current balance or energy/gas-law residuals.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "two_stage_bottleneck"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "units",
+      "group_id": "fresh-v1-units-two_stage_bottleneck",
+      "id": "fresh-v1-units-05-02",
+      "independent_fraction": "81",
+      "method": "Independent base-unit conservation, elapsed-time simulation, current balance or energy/gas-law residuals.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "two_stage_bottleneck"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "units",
+      "group_id": "fresh-v1-units-parallel_resistance",
+      "id": "fresh-v1-units-06-01",
+      "independent_fraction": "2",
+      "method": "Independent base-unit conservation, elapsed-time simulation, current balance or energy/gas-law residuals.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "parallel_resistance"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "units",
+      "group_id": "fresh-v1-units-parallel_resistance",
+      "id": "fresh-v1-units-06-02",
+      "independent_fraction": "18/5",
+      "method": "Independent base-unit conservation, elapsed-time simulation, current balance or energy/gas-law residuals.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "parallel_resistance"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "units",
+      "group_id": "fresh-v1-units-divided_application",
+      "id": "fresh-v1-units-07-01",
+      "independent_fraction": "16",
+      "method": "Independent base-unit conservation, elapsed-time simulation, current balance or energy/gas-law residuals.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "divided_application"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "units",
+      "group_id": "fresh-v1-units-divided_application",
+      "id": "fresh-v1-units-07-02",
+      "independent_fraction": "15",
+      "method": "Independent base-unit conservation, elapsed-time simulation, current balance or energy/gas-law residuals.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "divided_application"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "units",
+      "group_id": "fresh-v1-units-rain_collection",
+      "id": "fresh-v1-units-08-01",
+      "independent_fraction": "384",
+      "method": "Independent base-unit conservation, elapsed-time simulation, current balance or energy/gas-law residuals.",
+      "novelty_class": "close_transfer",
+      "prompt_semantics_checked": true,
+      "template_id": "rain_collection"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "units",
+      "group_id": "fresh-v1-units-rain_collection",
+      "id": "fresh-v1-units-08-02",
+      "independent_fraction": "945",
+      "method": "Independent base-unit conservation, elapsed-time simulation, current balance or energy/gas-law residuals.",
+      "novelty_class": "close_transfer",
+      "prompt_semantics_checked": true,
+      "template_id": "rain_collection"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "units",
+      "group_id": "fresh-v1-units-heat_equilibrium",
+      "id": "fresh-v1-units-09-01",
+      "independent_fraction": "35",
+      "method": "Independent base-unit conservation, elapsed-time simulation, current balance or energy/gas-law residuals.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "heat_equilibrium"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "units",
+      "group_id": "fresh-v1-units-heat_equilibrium",
+      "id": "fresh-v1-units-09-02",
+      "independent_fraction": "310/7",
+      "method": "Independent base-unit conservation, elapsed-time simulation, current balance or energy/gas-law residuals.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "heat_equilibrium"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "units",
+      "group_id": "fresh-v1-units-gas_state",
+      "id": "fresh-v1-units-10-01",
+      "independent_fraction": "969450/5863",
+      "method": "Independent base-unit conservation, elapsed-time simulation, current balance or energy/gas-law residuals.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "gas_state"
+    },
+    {
+      "calculator_witness_equal": true,
+      "family": "units",
+      "group_id": "fresh-v1-units-gas_state",
+      "id": "fresh-v1-units-10-02",
+      "independent_fraction": "1066080/5963",
+      "method": "Independent base-unit conservation, elapsed-time simulation, current balance or energy/gas-law residuals.",
+      "novelty_class": "distinct_dependency",
+      "prompt_semantics_checked": true,
+      "template_id": "gas_state"
+    }
+  ],
+  "questions": 80,
+  "reused_group_ids": 0,
+  "schema_version": 1,
+  "scope": "pre-inference exact-reference and declared-template audit; no model calls",
+  "source_bindings": [
+    {
+      "bytes": 136139,
+      "path": "config/fresh_structure_questions.json",
+      "sha256": "cfee39c09cb1f9ef76f08ac55cbd9977a500ef5d6398a7dc6766762ccec625ba"
+    },
+    {
+      "bytes": 37311,
+      "path": "experiments/fresh_structure_study/bank.py",
+      "sha256": "12560aa18db48fe53886b1b7c5f9c2563d3be677f5facf7e05178151ff4dc1ec"
+    },
+    {
+      "bytes": 38967,
+      "path": "analysis/fresh_structure_design/audit_bank.py",
+      "sha256": "3154800a923a5a2b5e3f4b64029e401e96841d6b097d1e0642a8302442f356c4"
+    },
+    {
+      "bytes": 27589,
+      "path": "docs/FRESH_STRUCTURE_QUESTIONS.md",
+      "sha256": "70b9f052abb32d6fb7492bc85b7249ff1e32de9117883504bd3336643324d117"
+    },
+    {
+      "bytes": 50382,
+      "path": "docs/FRESH_STRUCTURE_QUESTIONS.json",
+      "sha256": "06b2ef11d1b0741d1028e0bf95ec01dc9454204e186668236b106fbfeebfbe2b"
+    },
+    {
+      "bytes": 116656,
+      "path": "config/full_benchmark.json",
+      "sha256": "96933a962d4ea778ddbe22b66dd740a4dd1d46c2a82daa14395adc8c8b3ecb62"
+    },
+    {
+      "bytes": 16396,
+      "path": "config/baseline.json",
+      "sha256": "eaccc0c5259c9734a1335e122fd76ad01022114f064e34a92a0703f8b90b4c92"
+    },
+    {
+      "bytes": 17271,
+      "path": "config/format_followup_tasks.json",
+      "sha256": "9f0b7971a55dc3e87510a311752dd36e6720f64591237c6b6e32a1beaa5557de"
+    },
+    {
+      "bytes": 3703,
+      "path": "config/multi_agent_pilot.json",
+      "sha256": "4b43e863a98fb574c633807197d541f5968c7130a845cf044f832afc26e9a89e"
+    }
+  ],
+  "structural_groups": 40,
+  "variants_per_group": 2
+}

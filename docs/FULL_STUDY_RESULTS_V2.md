@@ -1,5 +1,7 @@
 # Completed five-agent full study: verification and results
 
+**Supplement added November 19:** [penalty sensitivity, Pareto/break-even analysis and saved-error annotations](FULL_STUDY_SUPPLEMENT_V1.md) are complete using the same saved evidence. They add no model calls and do not change any primary result below.
+
 **Verification passed.** All 3,500 planned generations and evaluations are saved, all three phase reports reproduce, and there are no pending artifact recoveries. The prespecified validation procedure selected **round 0: five initial answers with plurality, without revision**. Its held-out test accuracy is **12/40 (30%)**. This is the primary result; later-round findings remain secondary.
 
 The conclusion is more nuanced than saying communication is always worse. Later test rounds show a possible collective benefit over repeated self-revision and a clearer individual-answer improvement. However, those findings do not replace the frozen endpoint or demonstrate a general communication advantage.

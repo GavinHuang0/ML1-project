@@ -1,0 +1,5 @@
+phase,scope,calls,total_tokens,request_seconds,request_seconds_exact,loading_seconds,loading_seconds_exact,interpretation,calls_exact,total_tokens_exact
+development,actual_incurred_all_rounds_both_arms_shared_initial_once,700,532127,1886.91495920124,47172873980031/25000000000,1309.1637833,13091637833/10000000,already incurred; supplementary choices do not recover or alter this cost,,
+validation,actual_incurred_all_rounds_both_arms_shared_initial_once,1400,1053010,3811.969243698404,952992310924601/250000000000,2630.9546161,26309546161/10000000,already incurred; supplementary choices do not recover or alter this cost,,
+test,actual_incurred_all_rounds_both_arms_shared_initial_once,1400,1053116,3735.2653312002076,9338163328000519/2500000000000,2591.1836786,12955918393/5000000,already incurred; supplementary choices do not recover or alter this cost,,
+all_study,actual_incurred_all_rounds_both_arms_shared_initial_once,3500.0,2638253.0,9434.149534099852,23585373835249629/2500000000000,6531.302078,3265651039/500000,already incurred; no new inference,3500,2638253

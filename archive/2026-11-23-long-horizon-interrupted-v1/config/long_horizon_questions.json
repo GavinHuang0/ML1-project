@@ -1,0 +1,3322 @@
+{
+  "schema_version": 1,
+  "manifest_id": "long-horizon-question-bank-v1",
+  "source": {
+    "generator": "experiments/long_horizon_study/bank.py",
+    "parameter_policy": "fixed prospective two-variant formulas, no outcome-based sampling",
+    "kind": "new_declared_templates_relative_to_both_prior_banks",
+    "groups": 40,
+    "variants_per_group": 2,
+    "inference_policy": "no model calls during construction; no completed study answers reused",
+    "novelty_scope": "Curated new generative templates with explicitly labeled close transfers, not a proof of mathematical non-isomorphism or absence from pretraining.",
+    "template_inventory": [
+      {
+        "group_id": "long-v1-reasoning-adaptive_urn_switch",
+        "family": "reasoning",
+        "template_id": "adaptive_urn_switch",
+        "structural_signature": "Color-dependent choice of the second urn",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "A returned first ball controls which urn supplies the second draw; no balls are transferred.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-reasoning-roundtrip_transfer",
+        "family": "reasoning",
+        "template_id": "roundtrip_transfer",
+        "structural_signature": "Two unobserved transfers followed by a final draw",
+        "difficulty": "hard",
+        "variants": 2,
+        "novelty_class": "close_transfer",
+        "novelty_rationale": "A second reverse transfer changes the target urn again; this is an explicit extension of the earlier one-transfer model.",
+        "related_old_group_ids": [
+          "fresh-v1-reasoning-random_transfer"
+        ]
+      },
+      {
+        "group_id": "long-v1-reasoning-expected_matching_pairs",
+        "family": "reasoning",
+        "template_id": "expected_matching_pairs",
+        "structural_signature": "Expected number of matching unordered sample pairs",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "The query counts matching pairs among replacement draws rather than represented colors or a fixed-color event.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-reasoning-second_red_on_fourth",
+        "family": "reasoning",
+        "template_id": "second_red_on_fourth",
+        "structural_signature": "Index of the second success without replacement",
+        "difficulty": "hard",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "A second-success stopping index replaces fixed-count queries and the earlier first-red stopping queries.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-reasoning-latent_sample_size_posterior",
+        "family": "reasoning",
+        "template_id": "latent_sample_size_posterior",
+        "structural_signature": "Infer an unobserved sample size from an all-red report",
+        "difficulty": "hard",
+        "variants": 2,
+        "novelty_class": "close_transfer",
+        "novelty_rationale": "The latent variable is sample size, inferred through size-specific without-replacement likelihoods; a close latent-urn-model transfer.",
+        "related_old_group_ids": [
+          "fresh-v1-reasoning-hidden_urn_posterior"
+        ]
+      },
+      {
+        "group_id": "long-v1-reasoning-marked_ball_given_any_red",
+        "family": "reasoning",
+        "template_id": "marked_ball_given_any_red",
+        "structural_signature": "Conditional inclusion of one individually marked ball",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "Condition on a color event but query inclusion of a particular labeled member, rather than another color-count event.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-reasoning-capped_both_colors_expectation",
+        "family": "reasoning",
+        "template_id": "capped_both_colors_expectation",
+        "structural_signature": "Expected time to see both colors with a cap",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "Stopping depends on collecting two color categories rather than observing the first red.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-reasoning-distinct_individuals_replacement",
+        "family": "reasoning",
+        "template_id": "distinct_individuals_replacement",
+        "structural_signature": "Expected number of individual balls seen",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "close_transfer",
+        "novelty_rationale": "Individual identities under replacement create collision/coverage events; this is a close transfer of earlier distinct-color expectations.",
+        "related_old_group_ids": [
+          "fresh-v1-reasoning-expected_distinct_colors"
+        ]
+      },
+      {
+        "group_id": "long-v1-reasoning-latent_replacement_protocol",
+        "family": "reasoning",
+        "template_id": "latent_replacement_protocol",
+        "structural_signature": "Infer the sampling protocol from a red pair",
+        "difficulty": "hard",
+        "variants": 2,
+        "novelty_class": "close_transfer",
+        "novelty_rationale": "A hidden replacement/no-replacement procedure changes the likelihood; this is a close latent-procedure posterior transfer.",
+        "related_old_group_ids": [
+          "fresh-v1-reasoning-hidden_urn_posterior"
+        ]
+      },
+      {
+        "group_id": "long-v1-reasoning-positions_given_total_red",
+        "family": "reasoning",
+        "template_id": "positions_given_total_red",
+        "structural_signature": "Position event conditional on a whole-sample count",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "A reported total color count conditions a subset-of-positions event; no exact sampled position is revealed.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-evidence-informative_missing_report",
+        "family": "evidence",
+        "template_id": "informative_missing_report",
+        "structural_signature": "Posterior after an informative non-report",
+        "difficulty": "hard",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "Report availability depends on the unobserved test outcome; no report is itself the observation.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-evidence-shared_fault_mode",
+        "family": "evidence",
+        "template_id": "shared_fault_mode",
+        "structural_signature": "Infer a common fault from two positive reports",
+        "difficulty": "hard",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "A shared latent fault can force both reports positive; query the fault rather than the hidden item state.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-evidence-joint_state_type",
+        "family": "evidence",
+        "template_id": "joint_state_type",
+        "structural_signature": "Joint posterior of hidden state and sensor type",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "close_transfer",
+        "novelty_rationale": "The same type-mixture model now queries a joint event rather than a state marginal; explicitly a close transfer.",
+        "related_old_group_ids": [
+          "fresh-v1-evidence-latent_sensor_type"
+        ]
+      },
+      {
+        "group_id": "long-v1-evidence-two_hidden_xor",
+        "family": "evidence",
+        "template_id": "two_hidden_xor",
+        "structural_signature": "Posterior in a two-parent hidden-state network",
+        "difficulty": "hard",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "Two independent hidden variables jointly determine a noisy XOR observation.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-evidence-majority_decision_accuracy",
+        "family": "evidence",
+        "template_id": "majority_decision_accuracy",
+        "structural_signature": "Unconditional accuracy of a three-test voting rule",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "Query a decision rule's prior predictive correctness rather than a posterior given particular readings.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-evidence-ordinal_observation",
+        "family": "evidence",
+        "template_id": "ordinal_observation",
+        "structural_signature": "Posterior from a coarsened categorical measurement",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "close_transfer",
+        "novelty_rationale": "A three-category measurement is coarsened into an interval; related to but distinct from binary OR/XOR reports.",
+        "related_old_group_ids": [
+          "fresh-v1-evidence-at_least_one_positive"
+        ]
+      },
+      {
+        "group_id": "long-v1-evidence-recover_prior",
+        "family": "evidence",
+        "template_id": "recover_prior",
+        "structural_signature": "Infer a population base rate from the positive rate",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "Invert the marginal observation law to recover an unknown prior rather than apply a supplied prior.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-evidence-recover_sensitivity",
+        "family": "evidence",
+        "template_id": "recover_sensitivity",
+        "structural_signature": "Infer an unknown sensitivity from a posterior target",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "An observation likelihood is the unknown parameter, not the hidden state probability.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-evidence-two_item_state_difference",
+        "family": "evidence",
+        "template_id": "two_item_state_difference",
+        "structural_signature": "Joint posterior event for two separate hidden items",
+        "difficulty": "hard",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "Tests concern distinct independent items; query whether the two true states differ.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-evidence-smoothing_initial",
+        "family": "evidence",
+        "template_id": "smoothing_initial",
+        "structural_signature": "Infer a past state using a later observation",
+        "difficulty": "hard",
+        "variants": 2,
+        "novelty_class": "close_transfer",
+        "novelty_rationale": "The temporal model is shared with earlier final-state filtering; the query is backward smoothing, explicitly a close transfer.",
+        "related_old_group_ids": [
+          "fresh-v1-evidence-markov_state"
+        ]
+      },
+      {
+        "group_id": "long-v1-algebra-reciprocal_difference_product",
+        "family": "algebra",
+        "template_id": "reciprocal_difference_product",
+        "structural_signature": "Product from a difference and reciprocal difference",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "close_transfer",
+        "novelty_rationale": "A reciprocal-difference identity determines a product; this transfers earlier reciprocal constraint skills to a new requested invariant.",
+        "related_old_group_ids": [
+          "fresh-v1-algebra-product_reciprocal_sum"
+        ]
+      },
+      {
+        "group_id": "long-v1-algebra-square_sum_from_sum_product",
+        "family": "algebra",
+        "template_id": "square_sum_from_sum_product",
+        "structural_signature": "Squared sum of components from symmetric constraints",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "A quadratic symmetric invariant is requested from a sum and product, not either unknown itself.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-algebra-pair_products_square",
+        "family": "algebra",
+        "template_id": "pair_products_square",
+        "structural_signature": "Squared variable from three pairwise products",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "Three multiplicative pair constraints replace the prior cyclic pairwise sums.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-algebra-inverse_second_order_recurrence",
+        "family": "algebra",
+        "template_id": "inverse_second_order_recurrence",
+        "structural_signature": "Recover two latent initial terms from two later recurrence values",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "A second-order recurrence constrains two unknown initial values, so reverse inference must recover both rather than repeat a known affine step.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-algebra-general_two_by_two",
+        "family": "algebra",
+        "template_id": "general_two_by_two",
+        "structural_signature": "Recover a component from a general two-by-two system",
+        "difficulty": "hard",
+        "variants": 2,
+        "novelty_class": "close_transfer",
+        "novelty_rationale": "Both equations have two arbitrary coefficients; this extends the earlier ticket-count/affine systems and is labeled close.",
+        "related_old_group_ids": [
+          "full-v1-algebra-ticket_mix",
+          "fresh-v1-algebra-line_interpolation"
+        ]
+      },
+      {
+        "group_id": "long-v1-algebra-infinite_geometric_ratio",
+        "family": "algebra",
+        "template_id": "infinite_geometric_ratio",
+        "structural_signature": "Recover the ratio from an infinite sum",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "An infinite-series limit and convergence constraint replace the prior finite three-term sum.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-algebra-mobius_composition_inverse",
+        "family": "algebra",
+        "template_id": "mobius_composition_inverse",
+        "structural_signature": "Invert a composed linear-fractional map",
+        "difficulty": "hard",
+        "variants": 2,
+        "novelty_class": "close_transfer",
+        "novelty_rationale": "Apply the inverse twice to a composed rational map; the earlier one-step inverse is a close predecessor.",
+        "related_old_group_ids": [
+          "fresh-v1-algebra-mobius_inverse"
+        ]
+      },
+      {
+        "group_id": "long-v1-algebra-quadratic_interpolation",
+        "family": "algebra",
+        "template_id": "quadratic_interpolation",
+        "structural_signature": "Predict a quadratic from three values",
+        "difficulty": "hard",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "A curvature term and three constraints replace the earlier two-point straight-line interpolation.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-algebra-sum_cubes_product",
+        "family": "algebra",
+        "template_id": "sum_cubes_product",
+        "structural_signature": "Product from a sum and sum of cubes",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "A cubic symmetric identity determines the product without finding roots.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-algebra-absolute_roots_positive_sum",
+        "family": "algebra",
+        "template_id": "absolute_roots_positive_sum",
+        "structural_signature": "Sum of positive solutions of an absolute-value equation",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "A piecewise sign constraint controls which members of a two-root solution set enter the answer.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-units-series_parallel_network",
+        "family": "units",
+        "template_id": "series_parallel_network",
+        "structural_signature": "Series-plus-parallel resistance topology",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "close_transfer",
+        "novelty_rationale": "A series element is composed with a parallel pair; the prior two-resistor law is an explicit close predecessor.",
+        "related_old_group_ids": [
+          "fresh-v1-units-parallel_resistance"
+        ]
+      },
+      {
+        "group_id": "long-v1-units-gauge_compression",
+        "family": "units",
+        "template_id": "gauge_compression",
+        "structural_signature": "Gauge pressure after an isothermal compression",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "close_transfer",
+        "novelty_rationale": "Gauge-to-absolute offsets enter both ends of the gas relation; this is a close extension of the earlier absolute gas-state relation.",
+        "related_old_group_ids": [
+          "fresh-v1-units-gas_state"
+        ]
+      },
+      {
+        "group_id": "long-v1-units-charge_interval",
+        "family": "units",
+        "template_id": "charge_interval",
+        "structural_signature": "Charging time between two state-of-charge fractions",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "Infer duration from an energy-state difference, power and input efficiency.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-units-successive_drain_refill",
+        "family": "units",
+        "template_id": "successive_drain_refill",
+        "structural_signature": "Concentration after two homogeneous removal/refill cycles",
+        "difficulty": "hard",
+        "variants": 2,
+        "novelty_class": "close_transfer",
+        "novelty_rationale": "Each removal also removes solute before clean refill, unlike earlier addition-only dilution; related concentration skills remain close.",
+        "related_old_group_ids": [
+          "full-v1-units-dilution",
+          "full-v1-algebra-mixture"
+        ]
+      },
+      {
+        "group_id": "long-v1-units-accelerated_motion",
+        "family": "units",
+        "template_id": "accelerated_motion",
+        "structural_signature": "Distance under constant acceleration",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "Velocity changes continuously and distance has a quadratic time contribution, unlike constant-speed tasks.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-units-lifting_turns",
+        "family": "units",
+        "template_id": "lifting_turns",
+        "structural_signature": "Input turns needed for a lossy lifting mechanism",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "Energy efficiency and per-turn input determine work required for gravitational lifting; governing laws are supplied.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-units-compound_gears",
+        "family": "units",
+        "template_id": "compound_gears",
+        "structural_signature": "Rotation rate through two gear engagements",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "Two coupled inverse tooth-count ratios are linked through a shared shaft.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-units-layered_echo",
+        "family": "units",
+        "template_id": "layered_echo",
+        "structural_signature": "Infer a second layer's thickness from a round-trip echo",
+        "difficulty": "hard",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "Subtract known travel time in one medium before inverting the remaining round-trip propagation time.",
+        "related_old_group_ids": []
+      },
+      {
+        "group_id": "long-v1-units-duty_cycle_energy",
+        "family": "units",
+        "template_id": "duty_cycle_energy",
+        "structural_signature": "Energy from periodic active and idle power",
+        "difficulty": "moderate",
+        "variants": 2,
+        "novelty_class": "close_transfer",
+        "novelty_rationale": "A repeating duty cycle weights two powers before energy integration, a close transfer of energy and alternating-rate models.",
+        "related_old_group_ids": [
+          "full-v1-units-electricity_cost",
+          "fresh-v1-units-alternating_rate_cycle"
+        ]
+      },
+      {
+        "group_id": "long-v1-units-cubic_drag_power",
+        "family": "units",
+        "template_id": "cubic_drag_power",
+        "structural_signature": "Power after changing speed under quadratic drag",
+        "difficulty": "hard",
+        "variants": 2,
+        "novelty_class": "distinct_dependency",
+        "novelty_rationale": "Calibrate an unknown drag coefficient then combine force scaling with power, yielding cubic speed dependence.",
+        "related_old_group_ids": []
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "long-v1-reasoning-01-01",
+      "family": "reasoning",
+      "group_id": "long-v1-reasoning-adaptive_urn_switch",
+      "split": "confirmation",
+      "template_id": "adaptive_urn_switch",
+      "variant_index": 1,
+      "prompt": "Urn A contains 3 red and 5 blue balls; B contains 5 red and 2 blue. Draw uniformly from A and return the ball. If it was red, draw next from B; if blue, draw next from A. All urns are mixed before a draw. What is the probability the second ball is red?",
+      "probability": true,
+      "gold_fraction": "225/448",
+      "witness_expression": "(((3/8)*(5/7))+((1-(3/8))*(3/8)))",
+      "reference_expression": "(((3/8)*(5/7))+((1-(3/8))*(3/8)))",
+      "parameters": {
+        "red": 3,
+        "blue": 5,
+        "red_b": 5,
+        "blue_b": 2
+      },
+      "generator_params": {
+        "red": 3,
+        "blue": 5,
+        "red_b": 5,
+        "blue_b": 2
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Color-dependent choice of the second urn",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "A returned first ball controls which urn supplies the second draw; no balls are transferred.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-reasoning-01-02",
+      "family": "reasoning",
+      "group_id": "long-v1-reasoning-adaptive_urn_switch",
+      "split": "confirmation",
+      "template_id": "adaptive_urn_switch",
+      "variant_index": 2,
+      "prompt": "Urn A contains 4 red and 6 blue balls; B contains 6 red and 3 blue. Draw uniformly from A and return the ball. If it was red, draw next from B; if blue, draw next from A. All urns are mixed before a draw. What is the probability the second ball is red?",
+      "probability": true,
+      "gold_fraction": "38/75",
+      "witness_expression": "(((4/10)*(6/9))+((1-(4/10))*(4/10)))",
+      "reference_expression": "(((4/10)*(6/9))+((1-(4/10))*(4/10)))",
+      "parameters": {
+        "red": 4,
+        "blue": 6,
+        "red_b": 6,
+        "blue_b": 3
+      },
+      "generator_params": {
+        "red": 4,
+        "blue": 6,
+        "red_b": 6,
+        "blue_b": 3
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Color-dependent choice of the second urn",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "A returned first ball controls which urn supplies the second draw; no balls are transferred.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-reasoning-02-01",
+      "family": "reasoning",
+      "group_id": "long-v1-reasoning-roundtrip_transfer",
+      "split": "confirmation",
+      "template_id": "roundtrip_transfer",
+      "variant_index": 1,
+      "prompt": "Urn A has 3 red and 5 blue balls; B has 5 red and 2 blue. Transfer one uniformly chosen ball from A to B, mix B, then transfer one uniformly chosen ball from B back to A. Neither transferred color is observed. Mix A and draw uniformly from A. What is the probability this final ball is red?",
+      "probability": true,
+      "gold_fraction": "211/512",
+      "witness_expression": "(((3-(3/8))+((5+(3/8))/8))/8)",
+      "reference_expression": "(((3-(3/8))+((5+(3/8))/8))/8)",
+      "parameters": {
+        "red": 3,
+        "blue": 5,
+        "red_b": 5,
+        "blue_b": 2
+      },
+      "generator_params": {
+        "red": 3,
+        "blue": 5,
+        "red_b": 5,
+        "blue_b": 2
+      },
+      "difficulty": "hard",
+      "structural_signature": "Two unobserved transfers followed by a final draw",
+      "required_operations": [
+        "addition",
+        "division",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "A second reverse transfer changes the target urn again; this is an explicit extension of the earlier one-transfer model.",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-random_transfer"
+      ]
+    },
+    {
+      "id": "long-v1-reasoning-02-02",
+      "family": "reasoning",
+      "group_id": "long-v1-reasoning-roundtrip_transfer",
+      "split": "confirmation",
+      "template_id": "roundtrip_transfer",
+      "variant_index": 2,
+      "prompt": "Urn A has 4 red and 6 blue balls; B has 6 red and 3 blue. Transfer one uniformly chosen ball from A to B, mix B, then transfer one uniformly chosen ball from B back to A. Neither transferred color is observed. Mix A and draw uniformly from A. What is the probability this final ball is red?",
+      "probability": true,
+      "gold_fraction": "53/125",
+      "witness_expression": "(((4-(4/10))+((6+(4/10))/10))/10)",
+      "reference_expression": "(((4-(4/10))+((6+(4/10))/10))/10)",
+      "parameters": {
+        "red": 4,
+        "blue": 6,
+        "red_b": 6,
+        "blue_b": 3
+      },
+      "generator_params": {
+        "red": 4,
+        "blue": 6,
+        "red_b": 6,
+        "blue_b": 3
+      },
+      "difficulty": "hard",
+      "structural_signature": "Two unobserved transfers followed by a final draw",
+      "required_operations": [
+        "addition",
+        "division",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "A second reverse transfer changes the target urn again; this is an explicit extension of the earlier one-transfer model.",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-random_transfer"
+      ]
+    },
+    {
+      "id": "long-v1-reasoning-03-01",
+      "family": "reasoning",
+      "group_id": "long-v1-reasoning-expected_matching_pairs",
+      "split": "confirmation",
+      "template_id": "expected_matching_pairs",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red, 5 blue and 2 green balls. Draw uniformly four times with replacement, mixing every time. Among the six unordered pairs of draw positions, count how many pairs have matching colors. What is the expected count?",
+      "probability": false,
+      "gold_fraction": "57/25",
+      "witness_expression": "((6*(((3*3)+(5*5))+(2*2)))/(10*10))",
+      "reference_expression": "((6*(((3*3)+(5*5))+(2*2)))/(10*10))",
+      "parameters": {
+        "red": 3,
+        "blue": 5,
+        "green": 2,
+        "draws": 4
+      },
+      "generator_params": {
+        "red": 3,
+        "blue": 5,
+        "green": 2,
+        "draws": 4
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Expected number of matching unordered sample pairs",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "The query counts matching pairs among replacement draws rather than represented colors or a fixed-color event.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-reasoning-03-02",
+      "family": "reasoning",
+      "group_id": "long-v1-reasoning-expected_matching_pairs",
+      "split": "confirmation",
+      "template_id": "expected_matching_pairs",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red, 6 blue and 3 green balls. Draw uniformly four times with replacement, mixing every time. Among the six unordered pairs of draw positions, count how many pairs have matching colors. What is the expected count?",
+      "probability": false,
+      "gold_fraction": "366/169",
+      "witness_expression": "((6*(((4*4)+(6*6))+(3*3)))/(13*13))",
+      "reference_expression": "((6*(((4*4)+(6*6))+(3*3)))/(13*13))",
+      "parameters": {
+        "red": 4,
+        "blue": 6,
+        "green": 3,
+        "draws": 4
+      },
+      "generator_params": {
+        "red": 4,
+        "blue": 6,
+        "green": 3,
+        "draws": 4
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Expected number of matching unordered sample pairs",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "The query counts matching pairs among replacement draws rather than represented colors or a fixed-color event.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-reasoning-04-01",
+      "family": "reasoning",
+      "group_id": "long-v1-reasoning-second_red_on_fourth",
+      "split": "confirmation",
+      "template_id": "second_red_on_fourth",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue balls. Draw uniformly without replacement until the second red ball appears. What is the probability that the second red ball appears on draw 4, counting the first draw as 1?",
+      "probability": true,
+      "gold_fraction": "3/14",
+      "witness_expression": "((((3*(3/8))*(5/7))*(4/6))*(2/5))",
+      "reference_expression": "((((3*(3/8))*(5/7))*(4/6))*(2/5))",
+      "parameters": {
+        "red": 3,
+        "blue": 5
+      },
+      "generator_params": {
+        "red": 3,
+        "blue": 5
+      },
+      "difficulty": "hard",
+      "structural_signature": "Index of the second success without replacement",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "A second-success stopping index replaces fixed-count queries and the earlier first-red stopping queries.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-reasoning-04-02",
+      "family": "reasoning",
+      "group_id": "long-v1-reasoning-second_red_on_fourth",
+      "split": "confirmation",
+      "template_id": "second_red_on_fourth",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 6 blue balls. Draw uniformly without replacement until the second red ball appears. What is the probability that the second red ball appears on draw 4, counting the first draw as 1?",
+      "probability": true,
+      "gold_fraction": "3/14",
+      "witness_expression": "((((3*(4/10))*(6/9))*(5/8))*(3/7))",
+      "reference_expression": "((((3*(4/10))*(6/9))*(5/8))*(3/7))",
+      "parameters": {
+        "red": 4,
+        "blue": 6
+      },
+      "generator_params": {
+        "red": 4,
+        "blue": 6
+      },
+      "difficulty": "hard",
+      "structural_signature": "Index of the second success without replacement",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "A second-success stopping index replaces fixed-count queries and the earlier first-red stopping queries.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-reasoning-05-01",
+      "family": "reasoning",
+      "group_id": "long-v1-reasoning-latent_sample_size_posterior",
+      "split": "confirmation",
+      "template_id": "latent_sample_size_posterior",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue balls. A hidden rule chooses sample size 1 with probability 2/5, otherwise size 2. The chosen sample is drawn uniformly without replacement behind a screen. An observer sends only the binary message 'all red' if every sampled ball was red, otherwise 'not all red'; the count remains hidden. Given 'all red', what is the posterior probability the size was 2?",
+      "probability": true,
+      "gold_fraction": "3/10",
+      "witness_expression": "(((1-(2/5))*((3/8)*(2/7)))/(((2/5)*(3/8))+((1-(2/5))*((3/8)*(2/7)))))",
+      "reference_expression": "(((1-(2/5))*((3/8)*(2/7)))/(((2/5)*(3/8))+((1-(2/5))*((3/8)*(2/7)))))",
+      "parameters": {
+        "red": 3,
+        "blue": 5,
+        "probability_size_one": "2/5"
+      },
+      "generator_params": {
+        "red": 3,
+        "blue": 5,
+        "probability_size_one": "2/5"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Infer an unobserved sample size from an all-red report",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "The latent variable is sample size, inferred through size-specific without-replacement likelihoods; a close latent-urn-model transfer.",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-hidden_urn_posterior"
+      ]
+    },
+    {
+      "id": "long-v1-reasoning-05-02",
+      "family": "reasoning",
+      "group_id": "long-v1-reasoning-latent_sample_size_posterior",
+      "split": "confirmation",
+      "template_id": "latent_sample_size_posterior",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 6 blue balls. A hidden rule chooses sample size 1 with probability 3/5, otherwise size 2. The chosen sample is drawn uniformly without replacement behind a screen. An observer sends only the binary message 'all red' if every sampled ball was red, otherwise 'not all red'; the count remains hidden. Given 'all red', what is the posterior probability the size was 2?",
+      "probability": true,
+      "gold_fraction": "2/11",
+      "witness_expression": "(((1-(3/5))*((4/10)*(3/9)))/(((3/5)*(4/10))+((1-(3/5))*((4/10)*(3/9)))))",
+      "reference_expression": "(((1-(3/5))*((4/10)*(3/9)))/(((3/5)*(4/10))+((1-(3/5))*((4/10)*(3/9)))))",
+      "parameters": {
+        "red": 4,
+        "blue": 6,
+        "probability_size_one": "3/5"
+      },
+      "generator_params": {
+        "red": 4,
+        "blue": 6,
+        "probability_size_one": "3/5"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Infer an unobserved sample size from an all-red report",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "The latent variable is sample size, inferred through size-specific without-replacement likelihoods; a close latent-urn-model transfer.",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-hidden_urn_posterior"
+      ]
+    },
+    {
+      "id": "long-v1-reasoning-06-01",
+      "family": "reasoning",
+      "group_id": "long-v1-reasoning-marked_ball_given_any_red",
+      "split": "confirmation",
+      "template_id": "marked_ball_given_any_red",
+      "variant_index": 1,
+      "prompt": "An urn contains 3 red and 5 blue balls. Exactly one of the red balls has a special mark; all balls are individually distinct. Draw two uniformly without replacement. Given the pair contains at least one red ball, what is the probability the marked ball is in the pair?",
+      "probability": true,
+      "gold_fraction": "7/18",
+      "witness_expression": "((2/8)/(1-((5/8)*(4/7))))",
+      "reference_expression": "((2/8)/(1-((5/8)*(4/7))))",
+      "parameters": {
+        "red": 3,
+        "blue": 5
+      },
+      "generator_params": {
+        "red": 3,
+        "blue": 5
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Conditional inclusion of one individually marked ball",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Condition on a color event but query inclusion of a particular labeled member, rather than another color-count event.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-reasoning-06-02",
+      "family": "reasoning",
+      "group_id": "long-v1-reasoning-marked_ball_given_any_red",
+      "split": "confirmation",
+      "template_id": "marked_ball_given_any_red",
+      "variant_index": 2,
+      "prompt": "An urn contains 4 red and 6 blue balls. Exactly one of the red balls has a special mark; all balls are individually distinct. Draw two uniformly without replacement. Given the pair contains at least one red ball, what is the probability the marked ball is in the pair?",
+      "probability": true,
+      "gold_fraction": "3/10",
+      "witness_expression": "((2/10)/(1-((6/10)*(5/9))))",
+      "reference_expression": "((2/10)/(1-((6/10)*(5/9))))",
+      "parameters": {
+        "red": 4,
+        "blue": 6
+      },
+      "generator_params": {
+        "red": 4,
+        "blue": 6
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Conditional inclusion of one individually marked ball",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Condition on a color event but query inclusion of a particular labeled member, rather than another color-count event.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-reasoning-07-01",
+      "family": "reasoning",
+      "group_id": "long-v1-reasoning-capped_both_colors_expectation",
+      "split": "confirmation",
+      "template_id": "capped_both_colors_expectation",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue balls. Draw uniformly with replacement, mixing each time, until both colors have appeared or three draws have been made, whichever comes first. What is the expected number of draws actually made?",
+      "probability": false,
+      "gold_fraction": "81/32",
+      "witness_expression": "((2+((3/8)*(3/8)))+((5/8)*(5/8)))",
+      "reference_expression": "((2+((3/8)*(3/8)))+((5/8)*(5/8)))",
+      "parameters": {
+        "red": 3,
+        "blue": 5,
+        "cap": 3
+      },
+      "generator_params": {
+        "red": 3,
+        "blue": 5,
+        "cap": 3
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Expected time to see both colors with a cap",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Stopping depends on collecting two color categories rather than observing the first red.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-reasoning-07-02",
+      "family": "reasoning",
+      "group_id": "long-v1-reasoning-capped_both_colors_expectation",
+      "split": "confirmation",
+      "template_id": "capped_both_colors_expectation",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 6 blue balls. Draw uniformly with replacement, mixing each time, until both colors have appeared or three draws have been made, whichever comes first. What is the expected number of draws actually made?",
+      "probability": false,
+      "gold_fraction": "63/25",
+      "witness_expression": "((2+((4/10)*(4/10)))+((6/10)*(6/10)))",
+      "reference_expression": "((2+((4/10)*(4/10)))+((6/10)*(6/10)))",
+      "parameters": {
+        "red": 4,
+        "blue": 6,
+        "cap": 3
+      },
+      "generator_params": {
+        "red": 4,
+        "blue": 6,
+        "cap": 3
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Expected time to see both colors with a cap",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Stopping depends on collecting two color categories rather than observing the first red.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-reasoning-08-01",
+      "family": "reasoning",
+      "group_id": "long-v1-reasoning-distinct_individuals_replacement",
+      "split": "confirmation",
+      "template_id": "distinct_individuals_replacement",
+      "variant_index": 1,
+      "prompt": "An urn contains 8 individually labeled balls. Draw uniformly three times with replacement, mixing each time. What is the expected number of distinct individual labels observed?",
+      "probability": false,
+      "gold_fraction": "169/64",
+      "witness_expression": "(8*(1-(((7/8)*(7/8))*(7/8))))",
+      "reference_expression": "(8*(1-(((7/8)*(7/8))*(7/8))))",
+      "parameters": {
+        "balls": 8,
+        "draws": 3
+      },
+      "generator_params": {
+        "balls": 8,
+        "draws": 3
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Expected number of individual balls seen",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "Individual identities under replacement create collision/coverage events; this is a close transfer of earlier distinct-color expectations.",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-expected_distinct_colors"
+      ]
+    },
+    {
+      "id": "long-v1-reasoning-08-02",
+      "family": "reasoning",
+      "group_id": "long-v1-reasoning-distinct_individuals_replacement",
+      "split": "confirmation",
+      "template_id": "distinct_individuals_replacement",
+      "variant_index": 2,
+      "prompt": "An urn contains 10 individually labeled balls. Draw uniformly three times with replacement, mixing each time. What is the expected number of distinct individual labels observed?",
+      "probability": false,
+      "gold_fraction": "271/100",
+      "witness_expression": "(10*(1-(((9/10)*(9/10))*(9/10))))",
+      "reference_expression": "(10*(1-(((9/10)*(9/10))*(9/10))))",
+      "parameters": {
+        "balls": 10,
+        "draws": 3
+      },
+      "generator_params": {
+        "balls": 10,
+        "draws": 3
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Expected number of individual balls seen",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "Individual identities under replacement create collision/coverage events; this is a close transfer of earlier distinct-color expectations.",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-expected_distinct_colors"
+      ]
+    },
+    {
+      "id": "long-v1-reasoning-09-01",
+      "family": "reasoning",
+      "group_id": "long-v1-reasoning-latent_replacement_protocol",
+      "split": "confirmation",
+      "template_id": "latent_replacement_protocol",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue balls. Choose protocol W with probability 2/5, otherwise N. W draws twice with replacement and mixing; N draws twice without replacement. All draws are uniform. The protocol is hidden. Both observed balls are red. What is the posterior probability protocol W was used?",
+      "probability": true,
+      "gold_fraction": "7/15",
+      "witness_expression": "(((2/5)*((3/8)*(3/8)))/(((2/5)*((3/8)*(3/8)))+((1-(2/5))*((3/8)*(2/7)))))",
+      "reference_expression": "(((2/5)*((3/8)*(3/8)))/(((2/5)*((3/8)*(3/8)))+((1-(2/5))*((3/8)*(2/7)))))",
+      "parameters": {
+        "red": 3,
+        "blue": 5,
+        "probability_replacement": "2/5"
+      },
+      "generator_params": {
+        "red": 3,
+        "blue": 5,
+        "probability_replacement": "2/5"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Infer the sampling protocol from a red pair",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "A hidden replacement/no-replacement procedure changes the likelihood; this is a close latent-procedure posterior transfer.",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-hidden_urn_posterior"
+      ]
+    },
+    {
+      "id": "long-v1-reasoning-09-02",
+      "family": "reasoning",
+      "group_id": "long-v1-reasoning-latent_replacement_protocol",
+      "split": "confirmation",
+      "template_id": "latent_replacement_protocol",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 6 blue balls. Choose protocol W with probability 3/5, otherwise N. W draws twice with replacement and mixing; N draws twice without replacement. All draws are uniform. The protocol is hidden. Both observed balls are red. What is the posterior probability protocol W was used?",
+      "probability": true,
+      "gold_fraction": "9/14",
+      "witness_expression": "(((3/5)*((4/10)*(4/10)))/(((3/5)*((4/10)*(4/10)))+((1-(3/5))*((4/10)*(3/9)))))",
+      "reference_expression": "(((3/5)*((4/10)*(4/10)))/(((3/5)*((4/10)*(4/10)))+((1-(3/5))*((4/10)*(3/9)))))",
+      "parameters": {
+        "red": 4,
+        "blue": 6,
+        "probability_replacement": "3/5"
+      },
+      "generator_params": {
+        "red": 4,
+        "blue": 6,
+        "probability_replacement": "3/5"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Infer the sampling protocol from a red pair",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "A hidden replacement/no-replacement procedure changes the likelihood; this is a close latent-procedure posterior transfer.",
+      "related_old_group_ids": [
+        "fresh-v1-reasoning-hidden_urn_posterior"
+      ]
+    },
+    {
+      "id": "long-v1-reasoning-10-01",
+      "family": "reasoning",
+      "group_id": "long-v1-reasoning-positions_given_total_red",
+      "split": "confirmation",
+      "template_id": "positions_given_total_red",
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 5 blue balls. Draw 4 balls uniformly without replacement, retaining their order. You are told exactly two of the 4 drawn balls are red. What is the probability the first two drawn balls are both red?",
+      "probability": true,
+      "gold_fraction": "1/6",
+      "witness_expression": "(2/(4*3))",
+      "reference_expression": "(2/(4*3))",
+      "parameters": {
+        "red": 3,
+        "blue": 5,
+        "draws": 4,
+        "total_red": 2
+      },
+      "generator_params": {
+        "red": 3,
+        "blue": 5,
+        "draws": 4,
+        "total_red": 2
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Position event conditional on a whole-sample count",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "A reported total color count conditions a subset-of-positions event; no exact sampled position is revealed.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-reasoning-10-02",
+      "family": "reasoning",
+      "group_id": "long-v1-reasoning-positions_given_total_red",
+      "split": "confirmation",
+      "template_id": "positions_given_total_red",
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 6 blue balls. Draw 5 balls uniformly without replacement, retaining their order. You are told exactly two of the 5 drawn balls are red. What is the probability the first two drawn balls are both red?",
+      "probability": true,
+      "gold_fraction": "1/10",
+      "witness_expression": "(2/(5*4))",
+      "reference_expression": "(2/(5*4))",
+      "parameters": {
+        "red": 4,
+        "blue": 6,
+        "draws": 5,
+        "total_red": 2
+      },
+      "generator_params": {
+        "red": 4,
+        "blue": 6,
+        "draws": 5,
+        "total_red": 2
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Position event conditional on a whole-sample count",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "A reported total color count conditions a subset-of-positions event; no exact sampled position is revealed.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-evidence-01-01",
+      "family": "evidence",
+      "group_id": "long-v1-evidence-informative_missing_report",
+      "split": "confirmation",
+      "template_id": "informative_missing_report",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. A test has positive likelihood 4/5 if Y=1 and 1/10 if Y=0. A positive test result is reported with probability 4/5; a negative result is reported with probability 1/5. Reporting is otherwise independent of Y given the test result. No report is received. What is P(Y=1|no report)?",
+      "probability": true,
+      "gold_fraction": "48/307",
+      "witness_expression": "(((3/10)*(((4/5)*(1-(4/5)))+((1-(4/5))*(1-(1/5)))))/(((3/10)*(((4/5)*(1-(4/5)))+((1-(4/5))*(1-(1/5)))))+((1-(3/10))*(((1/10)*(1-(4/5)))+((1-(1/10))*(1-(1/5)))))))",
+      "reference_expression": "(((3/10)*(((4/5)*(1-(4/5)))+((1-(4/5))*(1-(1/5)))))/(((3/10)*(((4/5)*(1-(4/5)))+((1-(4/5))*(1-(1/5)))))+((1-(3/10))*(((1/10)*(1-(4/5)))+((1-(1/10))*(1-(1/5)))))))",
+      "parameters": {
+        "prior_y1": "3/10",
+        "sensitivity": "4/5",
+        "false_positive": "1/10",
+        "report_given_positive": "4/5",
+        "report_given_negative": "1/5"
+      },
+      "generator_params": {
+        "prior_y1": "3/10",
+        "sensitivity": "4/5",
+        "false_positive": "1/10",
+        "report_given_positive": "4/5",
+        "report_given_negative": "1/5"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Posterior after an informative non-report",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Report availability depends on the unobserved test outcome; no report is itself the observation.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-evidence-01-02",
+      "family": "evidence",
+      "group_id": "long-v1-evidence-informative_missing_report",
+      "split": "confirmation",
+      "template_id": "informative_missing_report",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. A test has positive likelihood 9/10 if Y=1 and 1/5 if Y=0. A positive test result is reported with probability 4/5; a negative result is reported with probability 3/10. Reporting is otherwise independent of Y given the test result. No report is received. What is P(Y=1|no report)?",
+      "probability": true,
+      "gold_fraction": "5/23",
+      "witness_expression": "(((2/5)*(((9/10)*(1-(4/5)))+((1-(9/10))*(1-(3/10)))))/(((2/5)*(((9/10)*(1-(4/5)))+((1-(9/10))*(1-(3/10)))))+((1-(2/5))*(((1/5)*(1-(4/5)))+((1-(1/5))*(1-(3/10)))))))",
+      "reference_expression": "(((2/5)*(((9/10)*(1-(4/5)))+((1-(9/10))*(1-(3/10)))))/(((2/5)*(((9/10)*(1-(4/5)))+((1-(9/10))*(1-(3/10)))))+((1-(2/5))*(((1/5)*(1-(4/5)))+((1-(1/5))*(1-(3/10)))))))",
+      "parameters": {
+        "prior_y1": "2/5",
+        "sensitivity": "9/10",
+        "false_positive": "1/5",
+        "report_given_positive": "4/5",
+        "report_given_negative": "3/10"
+      },
+      "generator_params": {
+        "prior_y1": "2/5",
+        "sensitivity": "9/10",
+        "false_positive": "1/5",
+        "report_given_positive": "4/5",
+        "report_given_negative": "3/10"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Posterior after an informative non-report",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Report availability depends on the unobserved test outcome; no report is itself the observation.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-evidence-02-01",
+      "family": "evidence",
+      "group_id": "long-v1-evidence-shared_fault_mode",
+      "split": "confirmation",
+      "template_id": "shared_fault_mode",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. Independently of Y, a shared fault occurs with probability 1/10; if it occurs both tests report positive with certainty. Without the fault the tests are independent given Y, with P(A+|Y=1)=4/5, P(A+|Y=0)=1/10, P(B+|Y=1)=7/10, and P(B+|Y=0)=1/5. Both reports are positive. What is the posterior probability the shared fault occurred?",
+      "probability": true,
+      "gold_fraction": "500/1319",
+      "witness_expression": "((1/10)/((1/10)+((1-(1/10))*((((3/10)*(4/5))*(7/10))+(((1-(3/10))*(1/10))*(1/5))))))",
+      "reference_expression": "((1/10)/((1/10)+((1-(1/10))*((((3/10)*(4/5))*(7/10))+(((1-(3/10))*(1/10))*(1/5))))))",
+      "parameters": {
+        "prior_y1": "3/10",
+        "sensitivity": "4/5",
+        "false_positive": "1/10",
+        "fault_probability": "1/10",
+        "sensitivity_2": "7/10",
+        "false_positive_2": "1/5"
+      },
+      "generator_params": {
+        "prior_y1": "3/10",
+        "sensitivity": "4/5",
+        "false_positive": "1/10",
+        "fault_probability": "1/10",
+        "sensitivity_2": "7/10",
+        "false_positive_2": "1/5"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Infer a common fault from two positive reports",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "A shared latent fault can force both reports positive; query the fault rather than the hidden item state.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-evidence-02-02",
+      "family": "evidence",
+      "group_id": "long-v1-evidence-shared_fault_mode",
+      "split": "confirmation",
+      "template_id": "shared_fault_mode",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. Independently of Y, a shared fault occurs with probability 1/5; if it occurs both tests report positive with certainty. Without the fault the tests are independent given Y, with P(A+|Y=1)=9/10, P(A+|Y=0)=1/5, P(B+|Y=1)=4/5, and P(B+|Y=0)=3/10. Both reports are positive. What is the posterior probability the shared fault occurred?",
+      "probability": true,
+      "gold_fraction": "125/287",
+      "witness_expression": "((1/5)/((1/5)+((1-(1/5))*((((2/5)*(9/10))*(4/5))+(((1-(2/5))*(1/5))*(3/10))))))",
+      "reference_expression": "((1/5)/((1/5)+((1-(1/5))*((((2/5)*(9/10))*(4/5))+(((1-(2/5))*(1/5))*(3/10))))))",
+      "parameters": {
+        "prior_y1": "2/5",
+        "sensitivity": "9/10",
+        "false_positive": "1/5",
+        "fault_probability": "1/5",
+        "sensitivity_2": "4/5",
+        "false_positive_2": "3/10"
+      },
+      "generator_params": {
+        "prior_y1": "2/5",
+        "sensitivity": "9/10",
+        "false_positive": "1/5",
+        "fault_probability": "1/5",
+        "sensitivity_2": "4/5",
+        "false_positive_2": "3/10"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Infer a common fault from two positive reports",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "A shared latent fault can force both reports positive; query the fault rather than the hidden item state.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-evidence-03-01",
+      "family": "evidence",
+      "group_id": "long-v1-evidence-joint_state_type",
+      "split": "confirmation",
+      "template_id": "joint_state_type",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. Independently choose sensor type A with probability 2/5, otherwise B. A has P(+|Y=1)=4/5 and P(+|Y=0)=1/10; B has P(+|Y=1)=3/5 and P(+|Y=0)=3/10. The chosen sensor is positive but its type is hidden. What is the posterior probability that BOTH Y=1 and type A was chosen?",
+      "probability": true,
+      "gold_fraction": "48/179",
+      "witness_expression": "((((3/10)*(2/5))*(4/5))/(((2/5)*(((3/10)*(4/5))+((1-(3/10))*(1/10))))+((1-(2/5))*(((3/10)*(3/5))+((1-(3/10))*(3/10))))))",
+      "reference_expression": "((((3/10)*(2/5))*(4/5))/(((2/5)*(((3/10)*(4/5))+((1-(3/10))*(1/10))))+((1-(2/5))*(((3/10)*(3/5))+((1-(3/10))*(3/10))))))",
+      "parameters": {
+        "prior_y1": "3/10",
+        "sensitivity": "4/5",
+        "false_positive": "1/10",
+        "type_a_probability": "2/5",
+        "sensitivity_b": "3/5",
+        "false_positive_b": "3/10"
+      },
+      "generator_params": {
+        "prior_y1": "3/10",
+        "sensitivity": "4/5",
+        "false_positive": "1/10",
+        "type_a_probability": "2/5",
+        "sensitivity_b": "3/5",
+        "false_positive_b": "3/10"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Joint posterior of hidden state and sensor type",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "The same type-mixture model now queries a joint event rather than a state marginal; explicitly a close transfer.",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-latent_sensor_type"
+      ]
+    },
+    {
+      "id": "long-v1-evidence-03-02",
+      "family": "evidence",
+      "group_id": "long-v1-evidence-joint_state_type",
+      "split": "confirmation",
+      "template_id": "joint_state_type",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. Independently choose sensor type A with probability 3/5, otherwise B. A has P(+|Y=1)=9/10 and P(+|Y=0)=1/5; B has P(+|Y=1)=7/10 and P(+|Y=0)=3/10. The chosen sensor is positive but its type is hidden. What is the posterior probability that BOTH Y=1 and type A was chosen?",
+      "probability": true,
+      "gold_fraction": "27/59",
+      "witness_expression": "((((2/5)*(3/5))*(9/10))/(((3/5)*(((2/5)*(9/10))+((1-(2/5))*(1/5))))+((1-(3/5))*(((2/5)*(7/10))+((1-(2/5))*(3/10))))))",
+      "reference_expression": "((((2/5)*(3/5))*(9/10))/(((3/5)*(((2/5)*(9/10))+((1-(2/5))*(1/5))))+((1-(3/5))*(((2/5)*(7/10))+((1-(2/5))*(3/10))))))",
+      "parameters": {
+        "prior_y1": "2/5",
+        "sensitivity": "9/10",
+        "false_positive": "1/5",
+        "type_a_probability": "3/5",
+        "sensitivity_b": "7/10",
+        "false_positive_b": "3/10"
+      },
+      "generator_params": {
+        "prior_y1": "2/5",
+        "sensitivity": "9/10",
+        "false_positive": "1/5",
+        "type_a_probability": "3/5",
+        "sensitivity_b": "7/10",
+        "false_positive_b": "3/10"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Joint posterior of hidden state and sensor type",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "The same type-mixture model now queries a joint event rather than a state marginal; explicitly a close transfer.",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-latent_sensor_type"
+      ]
+    },
+    {
+      "id": "long-v1-evidence-04-01",
+      "family": "evidence",
+      "group_id": "long-v1-evidence-two_hidden_xor",
+      "split": "confirmation",
+      "template_id": "two_hidden_xor",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. Another binary state Z is independent of Y, with P(Z=1)=2/5. Let X=1 when Y and Z differ, otherwise X=0. A report has positive likelihood 4/5 if X=1 and 1/10 if X=0. The report is positive. What is P(Y=1|positive)?",
+      "probability": true,
+      "gold_fraction": "78/211",
+      "witness_expression": "(((3/10)*(((1-(2/5))*(4/5))+((2/5)*(1/10))))/(((3/10)*(((1-(2/5))*(4/5))+((2/5)*(1/10))))+((1-(3/10))*(((2/5)*(4/5))+((1-(2/5))*(1/10))))))",
+      "reference_expression": "(((3/10)*(((1-(2/5))*(4/5))+((2/5)*(1/10))))/(((3/10)*(((1-(2/5))*(4/5))+((2/5)*(1/10))))+((1-(3/10))*(((2/5)*(4/5))+((1-(2/5))*(1/10))))))",
+      "parameters": {
+        "prior_y1": "3/10",
+        "sensitivity": "4/5",
+        "false_positive": "1/10",
+        "prior_z1": "2/5"
+      },
+      "generator_params": {
+        "prior_y1": "3/10",
+        "sensitivity": "4/5",
+        "false_positive": "1/10",
+        "prior_z1": "2/5"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Posterior in a two-parent hidden-state network",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Two independent hidden variables jointly determine a noisy XOR observation.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-evidence-04-02",
+      "family": "evidence",
+      "group_id": "long-v1-evidence-two_hidden_xor",
+      "split": "confirmation",
+      "template_id": "two_hidden_xor",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. Another binary state Z is independent of Y, with P(Z=1)=1/2. Let X=1 when Y and Z differ, otherwise X=0. A report has positive likelihood 9/10 if X=1 and 1/5 if X=0. The report is positive. What is P(Y=1|positive)?",
+      "probability": true,
+      "gold_fraction": "2/5",
+      "witness_expression": "(((2/5)*(((1-(1/2))*(9/10))+((1/2)*(1/5))))/(((2/5)*(((1-(1/2))*(9/10))+((1/2)*(1/5))))+((1-(2/5))*(((1/2)*(9/10))+((1-(1/2))*(1/5))))))",
+      "reference_expression": "(((2/5)*(((1-(1/2))*(9/10))+((1/2)*(1/5))))/(((2/5)*(((1-(1/2))*(9/10))+((1/2)*(1/5))))+((1-(2/5))*(((1/2)*(9/10))+((1-(1/2))*(1/5))))))",
+      "parameters": {
+        "prior_y1": "2/5",
+        "sensitivity": "9/10",
+        "false_positive": "1/5",
+        "prior_z1": "1/2"
+      },
+      "generator_params": {
+        "prior_y1": "2/5",
+        "sensitivity": "9/10",
+        "false_positive": "1/5",
+        "prior_z1": "1/2"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Posterior in a two-parent hidden-state network",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Two independent hidden variables jointly determine a noisy XOR observation.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-evidence-05-01",
+      "family": "evidence",
+      "group_id": "long-v1-evidence-majority_decision_accuracy",
+      "split": "confirmation",
+      "template_id": "majority_decision_accuracy",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. Three tests are independent given Y, each with P(+|Y=1)=4/5 and P(+|Y=0)=1/10. Before observing any reports, a decision rule predicts state 1 if at least two reports are positive, otherwise 0. What is the probability this rule predicts the true state?",
+      "probability": true,
+      "gold_fraction": "2373/2500",
+      "witness_expression": "(((((3/10)*(4/5))*(4/5))*(3-(2*(4/5))))+((((1-(3/10))*(1-(1/10)))*(1-(1/10)))*(1+(2*(1/10)))))",
+      "reference_expression": "(((((3/10)*(4/5))*(4/5))*(3-(2*(4/5))))+((((1-(3/10))*(1-(1/10)))*(1-(1/10)))*(1+(2*(1/10)))))",
+      "parameters": {
+        "prior_y1": "3/10",
+        "sensitivity": "4/5",
+        "false_positive": "1/10"
+      },
+      "generator_params": {
+        "prior_y1": "3/10",
+        "sensitivity": "4/5",
+        "false_positive": "1/10"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Unconditional accuracy of a three-test voting rule",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Query a decision rule's prior predictive correctness rather than a posterior given particular readings.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-evidence-05-02",
+      "family": "evidence",
+      "group_id": "long-v1-evidence-majority_decision_accuracy",
+      "split": "confirmation",
+      "template_id": "majority_decision_accuracy",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. Three tests are independent given Y, each with P(+|Y=1)=9/10 and P(+|Y=0)=1/5. Before observing any reports, a decision rule predicts state 1 if at least two reports are positive, otherwise 0. What is the probability this rule predicts the true state?",
+      "probability": true,
+      "gold_fraction": "579/625",
+      "witness_expression": "(((((2/5)*(9/10))*(9/10))*(3-(2*(9/10))))+((((1-(2/5))*(1-(1/5)))*(1-(1/5)))*(1+(2*(1/5)))))",
+      "reference_expression": "(((((2/5)*(9/10))*(9/10))*(3-(2*(9/10))))+((((1-(2/5))*(1-(1/5)))*(1-(1/5)))*(1+(2*(1/5)))))",
+      "parameters": {
+        "prior_y1": "2/5",
+        "sensitivity": "9/10",
+        "false_positive": "1/5"
+      },
+      "generator_params": {
+        "prior_y1": "2/5",
+        "sensitivity": "9/10",
+        "false_positive": "1/5"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Unconditional accuracy of a three-test voting rule",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Query a decision rule's prior predictive correctness rather than a posterior given particular readings.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-evidence-06-01",
+      "family": "evidence",
+      "group_id": "long-v1-evidence-ordinal_observation",
+      "split": "confirmation",
+      "template_id": "ordinal_observation",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. A measurement takes category 0, 1 or 2. Given Y=1, these probabilities are 1/10, 3/10, 3/5; given Y=0, they are 3/5, 3/10, 1/10. You learn only that the category is at least 1. What is P(Y=1|category at least 1)?",
+      "probability": true,
+      "gold_fraction": "27/55",
+      "witness_expression": "(((3/10)*((3/10)+(3/5)))/(((3/10)*((3/10)+(3/5)))+((1-(3/10))*((3/10)+(1/10)))))",
+      "reference_expression": "(((3/10)*((3/10)+(3/5)))/(((3/10)*((3/10)+(3/5)))+((1-(3/10))*((3/10)+(1/10)))))",
+      "parameters": {
+        "prior_y1": "3/10",
+        "likelihoods_y1": [
+          "1/10",
+          "3/10",
+          "3/5"
+        ],
+        "likelihoods_y0": [
+          "3/5",
+          "3/10",
+          "1/10"
+        ]
+      },
+      "generator_params": {
+        "prior_y1": "3/10",
+        "likelihoods_y1": [
+          "1/10",
+          "3/10",
+          "3/5"
+        ],
+        "likelihoods_y0": [
+          "3/5",
+          "3/10",
+          "1/10"
+        ]
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Posterior from a coarsened categorical measurement",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "A three-category measurement is coarsened into an interval; related to but distinct from binary OR/XOR reports.",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-at_least_one_positive"
+      ]
+    },
+    {
+      "id": "long-v1-evidence-06-02",
+      "family": "evidence",
+      "group_id": "long-v1-evidence-ordinal_observation",
+      "split": "confirmation",
+      "template_id": "ordinal_observation",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. A measurement takes category 0, 1 or 2. Given Y=1, these probabilities are 1/5, 3/10, 1/2; given Y=0, they are 1/2, 2/5, 1/10. You learn only that the category is at least 1. What is P(Y=1|category at least 1)?",
+      "probability": true,
+      "gold_fraction": "16/31",
+      "witness_expression": "(((2/5)*((3/10)+(1/2)))/(((2/5)*((3/10)+(1/2)))+((1-(2/5))*((2/5)+(1/10)))))",
+      "reference_expression": "(((2/5)*((3/10)+(1/2)))/(((2/5)*((3/10)+(1/2)))+((1-(2/5))*((2/5)+(1/10)))))",
+      "parameters": {
+        "prior_y1": "2/5",
+        "likelihoods_y1": [
+          "1/5",
+          "3/10",
+          "1/2"
+        ],
+        "likelihoods_y0": [
+          "1/2",
+          "2/5",
+          "1/10"
+        ]
+      },
+      "generator_params": {
+        "prior_y1": "2/5",
+        "likelihoods_y1": [
+          "1/5",
+          "3/10",
+          "1/2"
+        ],
+        "likelihoods_y0": [
+          "1/2",
+          "2/5",
+          "1/10"
+        ]
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Posterior from a coarsened categorical measurement",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "A three-category measurement is coarsened into an interval; related to but distinct from binary OR/XOR reports.",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-at_least_one_positive"
+      ]
+    },
+    {
+      "id": "long-v1-evidence-07-01",
+      "family": "evidence",
+      "group_id": "long-v1-evidence-recover_prior",
+      "split": "confirmation",
+      "template_id": "recover_prior",
+      "variant_index": 1,
+      "prompt": "A binary-state population has unknown P(Y=1). A test has P(+|Y=1)=4/5 and P(+|Y=0)=1/10. Its overall positive probability in that population is exactly 31/100. What is P(Y=1)?",
+      "probability": true,
+      "gold_fraction": "3/10",
+      "witness_expression": "(((31/100)-(1/10))/((4/5)-(1/10)))",
+      "reference_expression": "(((31/100)-(1/10))/((4/5)-(1/10)))",
+      "parameters": {
+        "sensitivity": "4/5",
+        "false_positive": "1/10",
+        "positive_rate": "31/100"
+      },
+      "generator_params": {
+        "sensitivity": "4/5",
+        "false_positive": "1/10",
+        "positive_rate": "31/100"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Infer a population base rate from the positive rate",
+      "required_operations": [
+        "division",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Invert the marginal observation law to recover an unknown prior rather than apply a supplied prior.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-evidence-07-02",
+      "family": "evidence",
+      "group_id": "long-v1-evidence-recover_prior",
+      "split": "confirmation",
+      "template_id": "recover_prior",
+      "variant_index": 2,
+      "prompt": "A binary-state population has unknown P(Y=1). A test has P(+|Y=1)=9/10 and P(+|Y=0)=1/5. Its overall positive probability in that population is exactly 12/25. What is P(Y=1)?",
+      "probability": true,
+      "gold_fraction": "2/5",
+      "witness_expression": "(((12/25)-(1/5))/((9/10)-(1/5)))",
+      "reference_expression": "(((12/25)-(1/5))/((9/10)-(1/5)))",
+      "parameters": {
+        "sensitivity": "9/10",
+        "false_positive": "1/5",
+        "positive_rate": "12/25"
+      },
+      "generator_params": {
+        "sensitivity": "9/10",
+        "false_positive": "1/5",
+        "positive_rate": "12/25"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Infer a population base rate from the positive rate",
+      "required_operations": [
+        "division",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Invert the marginal observation law to recover an unknown prior rather than apply a supplied prior.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-evidence-08-01",
+      "family": "evidence",
+      "group_id": "long-v1-evidence-recover_sensitivity",
+      "split": "confirmation",
+      "template_id": "recover_sensitivity",
+      "variant_index": 1,
+      "prompt": "A hidden binary state Y has P(Y=1)=3/10. A test has known P(+|Y=0)=1/10, but unknown sensitivity P(+|Y=1). The posterior probability P(Y=1|+) is exactly 3/4. What is the sensitivity?",
+      "probability": true,
+      "gold_fraction": "7/10",
+      "witness_expression": "((((3/4)*(1-(3/10)))*(1/10))/((3/10)*(1-(3/4))))",
+      "reference_expression": "((((3/4)*(1-(3/10)))*(1/10))/((3/10)*(1-(3/4))))",
+      "parameters": {
+        "prior_y1": "3/10",
+        "false_positive": "1/10",
+        "posterior_y1_positive": "3/4"
+      },
+      "generator_params": {
+        "prior_y1": "3/10",
+        "false_positive": "1/10",
+        "posterior_y1_positive": "3/4"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Infer an unknown sensitivity from a posterior target",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "An observation likelihood is the unknown parameter, not the hidden state probability.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-evidence-08-02",
+      "family": "evidence",
+      "group_id": "long-v1-evidence-recover_sensitivity",
+      "split": "confirmation",
+      "template_id": "recover_sensitivity",
+      "variant_index": 2,
+      "prompt": "A hidden binary state Y has P(Y=1)=2/5. A test has known P(+|Y=0)=1/5, but unknown sensitivity P(+|Y=1). The posterior probability P(Y=1|+) is exactly 8/11. What is the sensitivity?",
+      "probability": true,
+      "gold_fraction": "4/5",
+      "witness_expression": "((((8/11)*(1-(2/5)))*(1/5))/((2/5)*(1-(8/11))))",
+      "reference_expression": "((((8/11)*(1-(2/5)))*(1/5))/((2/5)*(1-(8/11))))",
+      "parameters": {
+        "prior_y1": "2/5",
+        "false_positive": "1/5",
+        "posterior_y1_positive": "8/11"
+      },
+      "generator_params": {
+        "prior_y1": "2/5",
+        "false_positive": "1/5",
+        "posterior_y1_positive": "8/11"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Infer an unknown sensitivity from a posterior target",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "An observation likelihood is the unknown parameter, not the hidden state probability.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-evidence-09-01",
+      "family": "evidence",
+      "group_id": "long-v1-evidence-two_item_state_difference",
+      "split": "confirmation",
+      "template_id": "two_item_state_difference",
+      "variant_index": 1,
+      "prompt": "Two items have independent binary states Y_A and Y_B, each with probability 3/10 of state 1. Test noises are independent given both states. Each test has positive likelihood 4/5 in state 1 and 1/10 in state 0. Item A tests positive and item B tests negative. What is the posterior probability their true states differ?",
+      "probability": true,
+      "gold_fraction": "518/713",
+      "witness_expression": "((((3/10)*(1-(3/10)))*(((4/5)*(1-(1/10)))+((1/10)*(1-(4/5)))))/((((3/10)*(4/5))+((1-(3/10))*(1/10)))*(((3/10)*(1-(4/5)))+((1-(3/10))*(1-(1/10))))))",
+      "reference_expression": "((((3/10)*(1-(3/10)))*(((4/5)*(1-(1/10)))+((1/10)*(1-(4/5)))))/((((3/10)*(4/5))+((1-(3/10))*(1/10)))*(((3/10)*(1-(4/5)))+((1-(3/10))*(1-(1/10))))))",
+      "parameters": {
+        "prior_y1": "3/10",
+        "sensitivity": "4/5",
+        "false_positive": "1/10"
+      },
+      "generator_params": {
+        "prior_y1": "3/10",
+        "sensitivity": "4/5",
+        "false_positive": "1/10"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Joint posterior event for two separate hidden items",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Tests concern distinct independent items; query whether the two true states differ.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-evidence-09-02",
+      "family": "evidence",
+      "group_id": "long-v1-evidence-two_item_state_difference",
+      "split": "confirmation",
+      "template_id": "two_item_state_difference",
+      "variant_index": 2,
+      "prompt": "Two items have independent binary states Y_A and Y_B, each with probability 2/5 of state 1. Test noises are independent given both states. Each test has positive likelihood 9/10 in state 1 and 1/5 in state 0. Item A tests positive and item B tests negative. What is the posterior probability their true states differ?",
+      "probability": true,
+      "gold_fraction": "37/52",
+      "witness_expression": "((((2/5)*(1-(2/5)))*(((9/10)*(1-(1/5)))+((1/5)*(1-(9/10)))))/((((2/5)*(9/10))+((1-(2/5))*(1/5)))*(((2/5)*(1-(9/10)))+((1-(2/5))*(1-(1/5))))))",
+      "reference_expression": "((((2/5)*(1-(2/5)))*(((9/10)*(1-(1/5)))+((1/5)*(1-(9/10)))))/((((2/5)*(9/10))+((1-(2/5))*(1/5)))*(((2/5)*(1-(9/10)))+((1-(2/5))*(1-(1/5))))))",
+      "parameters": {
+        "prior_y1": "2/5",
+        "sensitivity": "9/10",
+        "false_positive": "1/5"
+      },
+      "generator_params": {
+        "prior_y1": "2/5",
+        "sensitivity": "9/10",
+        "false_positive": "1/5"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Joint posterior event for two separate hidden items",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Tests concern distinct independent items; query whether the two true states differ.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-evidence-10-01",
+      "family": "evidence",
+      "group_id": "long-v1-evidence-smoothing_initial",
+      "split": "confirmation",
+      "template_id": "smoothing_initial",
+      "variant_index": 1,
+      "prompt": "Y1 has P(Y1=1)=3/10. A binary state evolves with P(Y2=1|Y1=1)=4/5 and P(Y2=1|Y1=0)=1/5. A measures Y1 with P(A+|Y1=1)=4/5 and P(A+|Y1=0)=1/10. B measures Y2 with P(B+|Y2=1)=7/10 and P(B+|Y2=0)=1/5. Given the two states, reports are independent and each depends only on its measured state. Both reports are positive. What is P(Y1=1|A+,B+)?",
+      "probability": true,
+      "gold_fraction": "48/55",
+      "witness_expression": "((((3/10)*(4/5))*(((4/5)*(7/10))+((1-(4/5))*(1/5))))/((((3/10)*(4/5))*(((4/5)*(7/10))+((1-(4/5))*(1/5))))+(((1-(3/10))*(1/10))*(((1/5)*(7/10))+((1-(1/5))*(1/5))))))",
+      "reference_expression": "((((3/10)*(4/5))*(((4/5)*(7/10))+((1-(4/5))*(1/5))))/((((3/10)*(4/5))*(((4/5)*(7/10))+((1-(4/5))*(1/5))))+(((1-(3/10))*(1/10))*(((1/5)*(7/10))+((1-(1/5))*(1/5))))))",
+      "parameters": {
+        "prior_y1": "3/10",
+        "sensitivity": "4/5",
+        "false_positive": "1/10",
+        "transition_11": "4/5",
+        "transition_01": "1/5",
+        "sensitivity_2": "7/10",
+        "false_positive_2": "1/5"
+      },
+      "generator_params": {
+        "prior_y1": "3/10",
+        "sensitivity": "4/5",
+        "false_positive": "1/10",
+        "transition_11": "4/5",
+        "transition_01": "1/5",
+        "sensitivity_2": "7/10",
+        "false_positive_2": "1/5"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Infer a past state using a later observation",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "The temporal model is shared with earlier final-state filtering; the query is backward smoothing, explicitly a close transfer.",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-markov_state"
+      ]
+    },
+    {
+      "id": "long-v1-evidence-10-02",
+      "family": "evidence",
+      "group_id": "long-v1-evidence-smoothing_initial",
+      "split": "confirmation",
+      "template_id": "smoothing_initial",
+      "variant_index": 2,
+      "prompt": "Y1 has P(Y1=1)=2/5. A binary state evolves with P(Y2=1|Y1=1)=7/10 and P(Y2=1|Y1=0)=3/10. A measures Y1 with P(A+|Y1=1)=9/10 and P(A+|Y1=0)=1/5. B measures Y2 with P(B+|Y2=1)=4/5 and P(B+|Y2=0)=3/10. Given the two states, reports are independent and each depends only on its measured state. Both reports are positive. What is P(Y1=1|A+,B+)?",
+      "probability": true,
+      "gold_fraction": "13/16",
+      "witness_expression": "((((2/5)*(9/10))*(((7/10)*(4/5))+((1-(7/10))*(3/10))))/((((2/5)*(9/10))*(((7/10)*(4/5))+((1-(7/10))*(3/10))))+(((1-(2/5))*(1/5))*(((3/10)*(4/5))+((1-(3/10))*(3/10))))))",
+      "reference_expression": "((((2/5)*(9/10))*(((7/10)*(4/5))+((1-(7/10))*(3/10))))/((((2/5)*(9/10))*(((7/10)*(4/5))+((1-(7/10))*(3/10))))+(((1-(2/5))*(1/5))*(((3/10)*(4/5))+((1-(3/10))*(3/10))))))",
+      "parameters": {
+        "prior_y1": "2/5",
+        "sensitivity": "9/10",
+        "false_positive": "1/5",
+        "transition_11": "7/10",
+        "transition_01": "3/10",
+        "sensitivity_2": "4/5",
+        "false_positive_2": "3/10"
+      },
+      "generator_params": {
+        "prior_y1": "2/5",
+        "sensitivity": "9/10",
+        "false_positive": "1/5",
+        "transition_11": "7/10",
+        "transition_01": "3/10",
+        "sensitivity_2": "4/5",
+        "false_positive_2": "3/10"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Infer a past state using a later observation",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "The temporal model is shared with earlier final-state filtering; the query is backward smoothing, explicitly a close transfer.",
+      "related_old_group_ids": [
+        "fresh-v1-evidence-markov_state"
+      ]
+    },
+    {
+      "id": "long-v1-algebra-01-01",
+      "family": "algebra",
+      "group_id": "long-v1-algebra-reciprocal_difference_product",
+      "split": "confirmation",
+      "template_id": "reciprocal_difference_product",
+      "variant_index": 1,
+      "prompt": "Positive numbers x and y satisfy x-y=5 and 1/y-1/x=5/36. What is x*y?",
+      "probability": false,
+      "gold_fraction": "36",
+      "witness_expression": "(5/(5/36))",
+      "reference_expression": "(5/(5/36))",
+      "parameters": {
+        "difference": 5,
+        "reciprocal_difference": "5/36"
+      },
+      "generator_params": {
+        "difference": 5,
+        "reciprocal_difference": "5/36"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Product from a difference and reciprocal difference",
+      "required_operations": [
+        "division"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "A reciprocal-difference identity determines a product; this transfers earlier reciprocal constraint skills to a new requested invariant.",
+      "related_old_group_ids": [
+        "fresh-v1-algebra-product_reciprocal_sum"
+      ]
+    },
+    {
+      "id": "long-v1-algebra-01-02",
+      "family": "algebra",
+      "group_id": "long-v1-algebra-reciprocal_difference_product",
+      "split": "confirmation",
+      "template_id": "reciprocal_difference_product",
+      "variant_index": 2,
+      "prompt": "Positive numbers x and y satisfy x-y=5 and 1/y-1/x=1/10. What is x*y?",
+      "probability": false,
+      "gold_fraction": "50",
+      "witness_expression": "(5/(1/10))",
+      "reference_expression": "(5/(1/10))",
+      "parameters": {
+        "difference": 5,
+        "reciprocal_difference": "1/10"
+      },
+      "generator_params": {
+        "difference": 5,
+        "reciprocal_difference": "1/10"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Product from a difference and reciprocal difference",
+      "required_operations": [
+        "division"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "A reciprocal-difference identity determines a product; this transfers earlier reciprocal constraint skills to a new requested invariant.",
+      "related_old_group_ids": [
+        "fresh-v1-algebra-product_reciprocal_sum"
+      ]
+    },
+    {
+      "id": "long-v1-algebra-02-01",
+      "family": "algebra",
+      "group_id": "long-v1-algebra-square_sum_from_sum_product",
+      "split": "confirmation",
+      "template_id": "square_sum_from_sum_product",
+      "variant_index": 1,
+      "prompt": "Two real numbers satisfy x+y=10 and x*y=21. What is x*x+y*y?",
+      "probability": false,
+      "gold_fraction": "58",
+      "witness_expression": "((10*10)-(2*21))",
+      "reference_expression": "((10*10)-(2*21))",
+      "parameters": {
+        "sum": 10,
+        "product": 21
+      },
+      "generator_params": {
+        "sum": 10,
+        "product": 21
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Squared sum of components from symmetric constraints",
+      "required_operations": [
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "A quadratic symmetric invariant is requested from a sum and product, not either unknown itself.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-algebra-02-02",
+      "family": "algebra",
+      "group_id": "long-v1-algebra-square_sum_from_sum_product",
+      "split": "confirmation",
+      "template_id": "square_sum_from_sum_product",
+      "variant_index": 2,
+      "prompt": "Two real numbers satisfy x+y=13 and x*y=36. What is x*x+y*y?",
+      "probability": false,
+      "gold_fraction": "97",
+      "witness_expression": "((13*13)-(2*36))",
+      "reference_expression": "((13*13)-(2*36))",
+      "parameters": {
+        "sum": 13,
+        "product": 36
+      },
+      "generator_params": {
+        "sum": 13,
+        "product": 36
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Squared sum of components from symmetric constraints",
+      "required_operations": [
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "A quadratic symmetric invariant is requested from a sum and product, not either unknown itself.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-algebra-03-01",
+      "family": "algebra",
+      "group_id": "long-v1-algebra-pair_products_square",
+      "split": "confirmation",
+      "template_id": "pair_products_square",
+      "variant_index": 1,
+      "prompt": "Positive x,y,z satisfy x*y=15, x*z=21, and y*z=35. What is x*x?",
+      "probability": false,
+      "gold_fraction": "9",
+      "witness_expression": "((15*21)/35)",
+      "reference_expression": "((15*21)/35)",
+      "parameters": {
+        "xy": 15,
+        "xz": 21,
+        "yz": 35
+      },
+      "generator_params": {
+        "xy": 15,
+        "xz": 21,
+        "yz": 35
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Squared variable from three pairwise products",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Three multiplicative pair constraints replace the prior cyclic pairwise sums.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-algebra-03-02",
+      "family": "algebra",
+      "group_id": "long-v1-algebra-pair_products_square",
+      "split": "confirmation",
+      "template_id": "pair_products_square",
+      "variant_index": 2,
+      "prompt": "Positive x,y,z satisfy x*y=24, x*z=36, and y*z=54. What is x*x?",
+      "probability": false,
+      "gold_fraction": "16",
+      "witness_expression": "((24*36)/54)",
+      "reference_expression": "((24*36)/54)",
+      "parameters": {
+        "xy": 24,
+        "xz": 36,
+        "yz": 54
+      },
+      "generator_params": {
+        "xy": 24,
+        "xz": 36,
+        "yz": 54
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Squared variable from three pairwise products",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Three multiplicative pair constraints replace the prior cyclic pairwise sums.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-algebra-04-01",
+      "family": "algebra",
+      "group_id": "long-v1-algebra-inverse_second_order_recurrence",
+      "split": "confirmation",
+      "template_id": "inverse_second_order_recurrence",
+      "variant_index": 1,
+      "prompt": "A sequence obeys a_(n+2)=2*a_(n+1)+3*a_n. Its third term is 26 and fourth term is 73. Both initial terms are unknown. What is its first term?",
+      "probability": false,
+      "gold_fraction": "4",
+      "witness_expression": "((26-(2*((73-(2*26))/3)))/3)",
+      "reference_expression": "((26-(2*((73-(2*26))/3)))/3)",
+      "parameters": {
+        "recurrence_p": 2,
+        "recurrence_q": 3,
+        "third_term": 26,
+        "fourth_term": 73
+      },
+      "generator_params": {
+        "recurrence_p": 2,
+        "recurrence_q": 3,
+        "third_term": 26,
+        "fourth_term": 73
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Recover two latent initial terms from two later recurrence values",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "A second-order recurrence constrains two unknown initial values, so reverse inference must recover both rather than repeat a known affine step.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-algebra-04-02",
+      "family": "algebra",
+      "group_id": "long-v1-algebra-inverse_second_order_recurrence",
+      "split": "confirmation",
+      "template_id": "inverse_second_order_recurrence",
+      "variant_index": 2,
+      "prompt": "A sequence obeys a_(n+2)=3*a_(n+1)+4*a_n. Its third term is 44 and fourth term is 164. Both initial terms are unknown. What is its first term?",
+      "probability": false,
+      "gold_fraction": "5",
+      "witness_expression": "((44-(3*((164-(3*44))/4)))/4)",
+      "reference_expression": "((44-(3*((164-(3*44))/4)))/4)",
+      "parameters": {
+        "recurrence_p": 3,
+        "recurrence_q": 4,
+        "third_term": 44,
+        "fourth_term": 164
+      },
+      "generator_params": {
+        "recurrence_p": 3,
+        "recurrence_q": 4,
+        "third_term": 44,
+        "fourth_term": 164
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Recover two latent initial terms from two later recurrence values",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "A second-order recurrence constrains two unknown initial values, so reverse inference must recover both rather than repeat a known affine step.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-algebra-05-01",
+      "family": "algebra",
+      "group_id": "long-v1-algebra-general_two_by_two",
+      "split": "confirmation",
+      "template_id": "general_two_by_two",
+      "variant_index": 1,
+      "prompt": "Solve the simultaneous equations 2*x+3*y=16 and 4*x+1*y=22. What is x?",
+      "probability": false,
+      "gold_fraction": "5",
+      "witness_expression": "(((16*1)-(3*22))/((2*1)-(3*4)))",
+      "reference_expression": "(((16*1)-(3*22))/((2*1)-(3*4)))",
+      "parameters": {
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 1,
+        "u": 16,
+        "v": 22
+      },
+      "generator_params": {
+        "a": 2,
+        "b": 3,
+        "c": 4,
+        "d": 1,
+        "u": 16,
+        "v": 22
+      },
+      "difficulty": "hard",
+      "structural_signature": "Recover a component from a general two-by-two system",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "Both equations have two arbitrary coefficients; this extends the earlier ticket-count/affine systems and is labeled close.",
+      "related_old_group_ids": [
+        "full-v1-algebra-ticket_mix",
+        "fresh-v1-algebra-line_interpolation"
+      ]
+    },
+    {
+      "id": "long-v1-algebra-05-02",
+      "family": "algebra",
+      "group_id": "long-v1-algebra-general_two_by_two",
+      "split": "confirmation",
+      "template_id": "general_two_by_two",
+      "variant_index": 2,
+      "prompt": "Solve the simultaneous equations 3*x+3*y=27 and 4*x+2*y=30. What is x?",
+      "probability": false,
+      "gold_fraction": "6",
+      "witness_expression": "(((27*2)-(3*30))/((3*2)-(3*4)))",
+      "reference_expression": "(((27*2)-(3*30))/((3*2)-(3*4)))",
+      "parameters": {
+        "a": 3,
+        "b": 3,
+        "c": 4,
+        "d": 2,
+        "u": 27,
+        "v": 30
+      },
+      "generator_params": {
+        "a": 3,
+        "b": 3,
+        "c": 4,
+        "d": 2,
+        "u": 27,
+        "v": 30
+      },
+      "difficulty": "hard",
+      "structural_signature": "Recover a component from a general two-by-two system",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "Both equations have two arbitrary coefficients; this extends the earlier ticket-count/affine systems and is labeled close.",
+      "related_old_group_ids": [
+        "full-v1-algebra-ticket_mix",
+        "fresh-v1-algebra-line_interpolation"
+      ]
+    },
+    {
+      "id": "long-v1-algebra-06-01",
+      "family": "algebra",
+      "group_id": "long-v1-algebra-infinite_geometric_ratio",
+      "split": "confirmation",
+      "template_id": "infinite_geometric_ratio",
+      "variant_index": 1,
+      "prompt": "An infinite geometric series has first term 3, sum 12, and ratio r with 0<r<1. What is r?",
+      "probability": false,
+      "gold_fraction": "3/4",
+      "witness_expression": "(1-(3/12))",
+      "reference_expression": "(1-(3/12))",
+      "parameters": {
+        "first_term": 3,
+        "infinite_sum": 12
+      },
+      "generator_params": {
+        "first_term": 3,
+        "infinite_sum": 12
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Recover the ratio from an infinite sum",
+      "required_operations": [
+        "division",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "An infinite-series limit and convergence constraint replace the prior finite three-term sum.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-algebra-06-02",
+      "family": "algebra",
+      "group_id": "long-v1-algebra-infinite_geometric_ratio",
+      "split": "confirmation",
+      "template_id": "infinite_geometric_ratio",
+      "variant_index": 2,
+      "prompt": "An infinite geometric series has first term 4, sum 20, and ratio r with 0<r<1. What is r?",
+      "probability": false,
+      "gold_fraction": "4/5",
+      "witness_expression": "(1-(4/20))",
+      "reference_expression": "(1-(4/20))",
+      "parameters": {
+        "first_term": 4,
+        "infinite_sum": 20
+      },
+      "generator_params": {
+        "first_term": 4,
+        "infinite_sum": 20
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Recover the ratio from an infinite sum",
+      "required_operations": [
+        "division",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "An infinite-series limit and convergence constraint replace the prior finite three-term sum.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-algebra-07-01",
+      "family": "algebra",
+      "group_id": "long-v1-algebra-mobius_composition_inverse",
+      "split": "confirmation",
+      "template_id": "mobius_composition_inverse",
+      "variant_index": 1,
+      "prompt": "Define f(t)=(2*t+3)/(1*t+4). A positive number x satisfies f(f(x))=53/49. Find x.",
+      "probability": false,
+      "gold_fraction": "5",
+      "witness_expression": "((3-(4*((3-(4*(53/49)))/((1*(53/49))-2))))/((1*((3-(4*(53/49)))/((1*(53/49))-2)))-2))",
+      "reference_expression": "((3-(4*((3-(4*(53/49)))/((1*(53/49))-2))))/((1*((3-(4*(53/49)))/((1*(53/49))-2)))-2))",
+      "parameters": {
+        "a": 2,
+        "b": 3,
+        "c": 1,
+        "d": 4,
+        "composed_value": "53/49"
+      },
+      "generator_params": {
+        "a": 2,
+        "b": 3,
+        "c": 1,
+        "d": 4,
+        "composed_value": "53/49"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Invert a composed linear-fractional map",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "Apply the inverse twice to a composed rational map; the earlier one-step inverse is a close predecessor.",
+      "related_old_group_ids": [
+        "fresh-v1-algebra-mobius_inverse"
+      ]
+    },
+    {
+      "id": "long-v1-algebra-07-02",
+      "family": "algebra",
+      "group_id": "long-v1-algebra-mobius_composition_inverse",
+      "split": "confirmation",
+      "template_id": "mobius_composition_inverse",
+      "variant_index": 2,
+      "prompt": "Define f(t)=(3*t+4)/(1*t+5). A positive number x satisfies f(f(x))=10/7. Find x.",
+      "probability": false,
+      "gold_fraction": "6",
+      "witness_expression": "((4-(5*((4-(5*(10/7)))/((1*(10/7))-3))))/((1*((4-(5*(10/7)))/((1*(10/7))-3)))-3))",
+      "reference_expression": "((4-(5*((4-(5*(10/7)))/((1*(10/7))-3))))/((1*((4-(5*(10/7)))/((1*(10/7))-3)))-3))",
+      "parameters": {
+        "a": 3,
+        "b": 4,
+        "c": 1,
+        "d": 5,
+        "composed_value": "10/7"
+      },
+      "generator_params": {
+        "a": 3,
+        "b": 4,
+        "c": 1,
+        "d": 5,
+        "composed_value": "10/7"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Invert a composed linear-fractional map",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "Apply the inverse twice to a composed rational map; the earlier one-step inverse is a close predecessor.",
+      "related_old_group_ids": [
+        "fresh-v1-algebra-mobius_inverse"
+      ]
+    },
+    {
+      "id": "long-v1-algebra-08-01",
+      "family": "algebra",
+      "group_id": "long-v1-algebra-quadratic_interpolation",
+      "split": "confirmation",
+      "template_id": "quadratic_interpolation",
+      "variant_index": 1,
+      "prompt": "A polynomial of degree at most two satisfies p(0)=2, p(1)=6, p(2)=12. What is p(3)?",
+      "probability": false,
+      "gold_fraction": "20",
+      "witness_expression": "((2-(3*6))+(3*12))",
+      "reference_expression": "((2-(3*6))+(3*12))",
+      "parameters": {
+        "value_0": 2,
+        "value_1": 6,
+        "value_2": 12
+      },
+      "generator_params": {
+        "value_0": 2,
+        "value_1": 6,
+        "value_2": 12
+      },
+      "difficulty": "hard",
+      "structural_signature": "Predict a quadratic from three values",
+      "required_operations": [
+        "addition",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "A curvature term and three constraints replace the earlier two-point straight-line interpolation.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-algebra-08-02",
+      "family": "algebra",
+      "group_id": "long-v1-algebra-quadratic_interpolation",
+      "split": "confirmation",
+      "template_id": "quadratic_interpolation",
+      "variant_index": 2,
+      "prompt": "A polynomial of degree at most two satisfies p(0)=3, p(1)=9, p(2)=19. What is p(3)?",
+      "probability": false,
+      "gold_fraction": "33",
+      "witness_expression": "((3-(3*9))+(3*19))",
+      "reference_expression": "((3-(3*9))+(3*19))",
+      "parameters": {
+        "value_0": 3,
+        "value_1": 9,
+        "value_2": 19
+      },
+      "generator_params": {
+        "value_0": 3,
+        "value_1": 9,
+        "value_2": 19
+      },
+      "difficulty": "hard",
+      "structural_signature": "Predict a quadratic from three values",
+      "required_operations": [
+        "addition",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "A curvature term and three constraints replace the earlier two-point straight-line interpolation.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-algebra-09-01",
+      "family": "algebra",
+      "group_id": "long-v1-algebra-sum_cubes_product",
+      "split": "confirmation",
+      "template_id": "sum_cubes_product",
+      "variant_index": 1,
+      "prompt": "Two real numbers satisfy x+y=9 and x*x*x+y*y*y=243. What is x*y?",
+      "probability": false,
+      "gold_fraction": "18",
+      "witness_expression": "((((9*9)*9)-243)/(3*9))",
+      "reference_expression": "((((9*9)*9)-243)/(3*9))",
+      "parameters": {
+        "sum": 9,
+        "cube_sum": 243
+      },
+      "generator_params": {
+        "sum": 9,
+        "cube_sum": 243
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Product from a sum and sum of cubes",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "A cubic symmetric identity determines the product without finding roots.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-algebra-09-02",
+      "family": "algebra",
+      "group_id": "long-v1-algebra-sum_cubes_product",
+      "split": "confirmation",
+      "template_id": "sum_cubes_product",
+      "variant_index": 2,
+      "prompt": "Two real numbers satisfy x+y=12 and x*x*x+y*y*y=576. What is x*y?",
+      "probability": false,
+      "gold_fraction": "32",
+      "witness_expression": "((((12*12)*12)-576)/(3*12))",
+      "reference_expression": "((((12*12)*12)-576)/(3*12))",
+      "parameters": {
+        "sum": 12,
+        "cube_sum": 576
+      },
+      "generator_params": {
+        "sum": 12,
+        "cube_sum": 576
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Product from a sum and sum of cubes",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "A cubic symmetric identity determines the product without finding roots.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-algebra-10-01",
+      "family": "algebra",
+      "group_id": "long-v1-algebra-absolute_roots_positive_sum",
+      "split": "confirmation",
+      "template_id": "absolute_roots_positive_sum",
+      "variant_index": 1,
+      "prompt": "Find all real solutions of |x-3|=5, where | | denotes absolute value. What is the sum of only the strictly positive solutions?",
+      "probability": false,
+      "gold_fraction": "8",
+      "witness_expression": "(3+5)",
+      "reference_expression": "(3+5)",
+      "parameters": {
+        "center": 3,
+        "radius": 5
+      },
+      "generator_params": {
+        "center": 3,
+        "radius": 5
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Sum of positive solutions of an absolute-value equation",
+      "required_operations": [
+        "addition"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "A piecewise sign constraint controls which members of a two-root solution set enter the answer.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-algebra-10-02",
+      "family": "algebra",
+      "group_id": "long-v1-algebra-absolute_roots_positive_sum",
+      "split": "confirmation",
+      "template_id": "absolute_roots_positive_sum",
+      "variant_index": 2,
+      "prompt": "Find all real solutions of |x-7|=2, where | | denotes absolute value. What is the sum of only the strictly positive solutions?",
+      "probability": false,
+      "gold_fraction": "14",
+      "witness_expression": "(2*7)",
+      "reference_expression": "(2*7)",
+      "parameters": {
+        "center": 7,
+        "radius": 2
+      },
+      "generator_params": {
+        "center": 7,
+        "radius": 2
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Sum of positive solutions of an absolute-value equation",
+      "required_operations": [
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "A piecewise sign constraint controls which members of a two-root solution set enter the answer.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-units-01-01",
+      "family": "units",
+      "group_id": "long-v1-units-series_parallel_network",
+      "split": "confirmation",
+      "template_id": "series_parallel_network",
+      "variant_index": 1,
+      "prompt": "A 2-ohm resistor is in series with a parallel pair of 6 and 3 ohms. Series resistances add; the parallel pair has reciprocal resistance 1/6+1/3. What is the total resistance in ohms?",
+      "probability": false,
+      "gold_fraction": "4",
+      "witness_expression": "(2+(1/((1/6)+(1/3))))",
+      "reference_expression": "(2+(1/((1/6)+(1/3))))",
+      "parameters": {
+        "series_ohms": 2,
+        "parallel_1_ohms": 6,
+        "parallel_2_ohms": 3
+      },
+      "generator_params": {
+        "series_ohms": 2,
+        "parallel_1_ohms": 6,
+        "parallel_2_ohms": 3
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Series-plus-parallel resistance topology",
+      "required_operations": [
+        "addition",
+        "division"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "A series element is composed with a parallel pair; the prior two-resistor law is an explicit close predecessor.",
+      "related_old_group_ids": [
+        "fresh-v1-units-parallel_resistance"
+      ]
+    },
+    {
+      "id": "long-v1-units-01-02",
+      "family": "units",
+      "group_id": "long-v1-units-series_parallel_network",
+      "split": "confirmation",
+      "template_id": "series_parallel_network",
+      "variant_index": 2,
+      "prompt": "A 3-ohm resistor is in series with a parallel pair of 9 and 6 ohms. Series resistances add; the parallel pair has reciprocal resistance 1/9+1/6. What is the total resistance in ohms?",
+      "probability": false,
+      "gold_fraction": "33/5",
+      "witness_expression": "(3+(1/((1/9)+(1/6))))",
+      "reference_expression": "(3+(1/((1/9)+(1/6))))",
+      "parameters": {
+        "series_ohms": 3,
+        "parallel_1_ohms": 9,
+        "parallel_2_ohms": 6
+      },
+      "generator_params": {
+        "series_ohms": 3,
+        "parallel_1_ohms": 9,
+        "parallel_2_ohms": 6
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Series-plus-parallel resistance topology",
+      "required_operations": [
+        "addition",
+        "division"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "A series element is composed with a parallel pair; the prior two-resistor law is an explicit close predecessor.",
+      "related_old_group_ids": [
+        "fresh-v1-units-parallel_resistance"
+      ]
+    },
+    {
+      "id": "long-v1-units-02-01",
+      "family": "units",
+      "group_id": "long-v1-units-gauge_compression",
+      "split": "confirmation",
+      "template_id": "gauge_compression",
+      "variant_index": 1,
+      "prompt": "A sealed gas initially has gauge pressure 50 kPa and volume 6 litres. Atmospheric pressure is 100 kPa; absolute pressure equals gauge plus atmospheric pressure. It is compressed isothermally to 3 litres, with absolute pressure times volume constant. What is the final gauge pressure in kPa?",
+      "probability": false,
+      "gold_fraction": "200",
+      "witness_expression": "((((50+100)*6)/3)-100)",
+      "reference_expression": "((((50+100)*6)/3)-100)",
+      "parameters": {
+        "gauge_pressure_kpa": 50,
+        "atmospheric_kpa": 100,
+        "initial_litres": 6,
+        "final_litres": 3
+      },
+      "generator_params": {
+        "gauge_pressure_kpa": 50,
+        "atmospheric_kpa": 100,
+        "initial_litres": 6,
+        "final_litres": 3
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Gauge pressure after an isothermal compression",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "Gauge-to-absolute offsets enter both ends of the gas relation; this is a close extension of the earlier absolute gas-state relation.",
+      "related_old_group_ids": [
+        "fresh-v1-units-gas_state"
+      ]
+    },
+    {
+      "id": "long-v1-units-02-02",
+      "family": "units",
+      "group_id": "long-v1-units-gauge_compression",
+      "split": "confirmation",
+      "template_id": "gauge_compression",
+      "variant_index": 2,
+      "prompt": "A sealed gas initially has gauge pressure 60 kPa and volume 8 litres. Atmospheric pressure is 100 kPa; absolute pressure equals gauge plus atmospheric pressure. It is compressed isothermally to 4 litres, with absolute pressure times volume constant. What is the final gauge pressure in kPa?",
+      "probability": false,
+      "gold_fraction": "220",
+      "witness_expression": "((((60+100)*8)/4)-100)",
+      "reference_expression": "((((60+100)*8)/4)-100)",
+      "parameters": {
+        "gauge_pressure_kpa": 60,
+        "atmospheric_kpa": 100,
+        "initial_litres": 8,
+        "final_litres": 4
+      },
+      "generator_params": {
+        "gauge_pressure_kpa": 60,
+        "atmospheric_kpa": 100,
+        "initial_litres": 8,
+        "final_litres": 4
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Gauge pressure after an isothermal compression",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "Gauge-to-absolute offsets enter both ends of the gas relation; this is a close extension of the earlier absolute gas-state relation.",
+      "related_old_group_ids": [
+        "fresh-v1-units-gas_state"
+      ]
+    },
+    {
+      "id": "long-v1-units-03-01",
+      "family": "units",
+      "group_id": "long-v1-units-charge_interval",
+      "split": "confirmation",
+      "template_id": "charge_interval",
+      "variant_index": 1,
+      "prompt": "A battery stores 600 Wh when full. It starts at fraction 1/10 full and is charged to fraction 4/5. The charger draws constant 120 W and fraction 4/5 of this input becomes stored energy. There are no other losses. How many minutes does charging take? Use energy in Wh=power in W times hours.",
+      "probability": false,
+      "gold_fraction": "525/2",
+      "witness_expression": "(((600*((4/5)-(1/10)))/(120*(4/5)))*60)",
+      "reference_expression": "(((600*((4/5)-(1/10)))/(120*(4/5)))*60)",
+      "parameters": {
+        "capacity_wh": 600,
+        "start_fraction": "1/10",
+        "end_fraction": "4/5",
+        "input_watts": 120,
+        "efficiency": "4/5"
+      },
+      "generator_params": {
+        "capacity_wh": 600,
+        "start_fraction": "1/10",
+        "end_fraction": "4/5",
+        "input_watts": 120,
+        "efficiency": "4/5"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Charging time between two state-of-charge fractions",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Infer duration from an energy-state difference, power and input efficiency.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-units-03-02",
+      "family": "units",
+      "group_id": "long-v1-units-charge_interval",
+      "split": "confirmation",
+      "template_id": "charge_interval",
+      "variant_index": 2,
+      "prompt": "A battery stores 800 Wh when full. It starts at fraction 1/5 full and is charged to fraction 4/5. The charger draws constant 160 W and fraction 9/10 of this input becomes stored energy. There are no other losses. How many minutes does charging take? Use energy in Wh=power in W times hours.",
+      "probability": false,
+      "gold_fraction": "200",
+      "witness_expression": "(((800*((4/5)-(1/5)))/(160*(9/10)))*60)",
+      "reference_expression": "(((800*((4/5)-(1/5)))/(160*(9/10)))*60)",
+      "parameters": {
+        "capacity_wh": 800,
+        "start_fraction": "1/5",
+        "end_fraction": "4/5",
+        "input_watts": 160,
+        "efficiency": "9/10"
+      },
+      "generator_params": {
+        "capacity_wh": 800,
+        "start_fraction": "1/5",
+        "end_fraction": "4/5",
+        "input_watts": 160,
+        "efficiency": "9/10"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Charging time between two state-of-charge fractions",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Infer duration from an energy-state difference, power and input efficiency.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-units-04-01",
+      "family": "units",
+      "group_id": "long-v1-units-successive_drain_refill",
+      "split": "confirmation",
+      "template_id": "successive_drain_refill",
+      "variant_index": 1,
+      "prompt": "A tank holds 20 litres of a homogeneous solution with solute volume fraction 3/10. Drain 4 litres and replace it with pure water to restore the volume; mix completely. Then drain 5 litres and replace it with pure water; mix again. Assuming volumes add and no solute is created or lost except through draining, what is the final solute fraction?",
+      "probability": false,
+      "gold_fraction": "9/50",
+      "witness_expression": "(((3/10)*(1-(4/20)))*(1-(5/20)))",
+      "reference_expression": "(((3/10)*(1-(4/20)))*(1-(5/20)))",
+      "parameters": {
+        "volume_litres": 20,
+        "initial_concentration": "3/10",
+        "drain_1_litres": 4,
+        "drain_2_litres": 5
+      },
+      "generator_params": {
+        "volume_litres": 20,
+        "initial_concentration": "3/10",
+        "drain_1_litres": 4,
+        "drain_2_litres": 5
+      },
+      "difficulty": "hard",
+      "structural_signature": "Concentration after two homogeneous removal/refill cycles",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "Each removal also removes solute before clean refill, unlike earlier addition-only dilution; related concentration skills remain close.",
+      "related_old_group_ids": [
+        "full-v1-units-dilution",
+        "full-v1-algebra-mixture"
+      ]
+    },
+    {
+      "id": "long-v1-units-04-02",
+      "family": "units",
+      "group_id": "long-v1-units-successive_drain_refill",
+      "split": "confirmation",
+      "template_id": "successive_drain_refill",
+      "variant_index": 2,
+      "prompt": "A tank holds 30 litres of a homogeneous solution with solute volume fraction 2/5. Drain 6 litres and replace it with pure water to restore the volume; mix completely. Then drain 10 litres and replace it with pure water; mix again. Assuming volumes add and no solute is created or lost except through draining, what is the final solute fraction?",
+      "probability": false,
+      "gold_fraction": "16/75",
+      "witness_expression": "(((2/5)*(1-(6/30)))*(1-(10/30)))",
+      "reference_expression": "(((2/5)*(1-(6/30)))*(1-(10/30)))",
+      "parameters": {
+        "volume_litres": 30,
+        "initial_concentration": "2/5",
+        "drain_1_litres": 6,
+        "drain_2_litres": 10
+      },
+      "generator_params": {
+        "volume_litres": 30,
+        "initial_concentration": "2/5",
+        "drain_1_litres": 6,
+        "drain_2_litres": 10
+      },
+      "difficulty": "hard",
+      "structural_signature": "Concentration after two homogeneous removal/refill cycles",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "Each removal also removes solute before clean refill, unlike earlier addition-only dilution; related concentration skills remain close.",
+      "related_old_group_ids": [
+        "full-v1-units-dilution",
+        "full-v1-algebra-mixture"
+      ]
+    },
+    {
+      "id": "long-v1-units-05-01",
+      "family": "units",
+      "group_id": "long-v1-units-accelerated_motion",
+      "split": "confirmation",
+      "template_id": "accelerated_motion",
+      "variant_index": 1,
+      "prompt": "An object starts at 4 m/s and accelerates constantly at 2 m/s per second for 10 seconds. Its distance in metres is initial speed times time plus half acceleration times time times time. What distance does it travel in kilometres? Use 1000 metres=1 kilometre.",
+      "probability": false,
+      "gold_fraction": "7/50",
+      "witness_expression": "(((4*10)+(((2*10)*10)/2))/1000)",
+      "reference_expression": "(((4*10)+(((2*10)*10)/2))/1000)",
+      "parameters": {
+        "initial_mps": 4,
+        "acceleration_mps2": 2,
+        "seconds": 10
+      },
+      "generator_params": {
+        "initial_mps": 4,
+        "acceleration_mps2": 2,
+        "seconds": 10
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Distance under constant acceleration",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Velocity changes continuously and distance has a quadratic time contribution, unlike constant-speed tasks.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-units-05-02",
+      "family": "units",
+      "group_id": "long-v1-units-accelerated_motion",
+      "split": "confirmation",
+      "template_id": "accelerated_motion",
+      "variant_index": 2,
+      "prompt": "An object starts at 5 m/s and accelerates constantly at 3 m/s per second for 15 seconds. Its distance in metres is initial speed times time plus half acceleration times time times time. What distance does it travel in kilometres? Use 1000 metres=1 kilometre.",
+      "probability": false,
+      "gold_fraction": "33/80",
+      "witness_expression": "(((5*15)+(((3*15)*15)/2))/1000)",
+      "reference_expression": "(((5*15)+(((3*15)*15)/2))/1000)",
+      "parameters": {
+        "initial_mps": 5,
+        "acceleration_mps2": 3,
+        "seconds": 15
+      },
+      "generator_params": {
+        "initial_mps": 5,
+        "acceleration_mps2": 3,
+        "seconds": 15
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Distance under constant acceleration",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Velocity changes continuously and distance has a quadratic time contribution, unlike constant-speed tasks.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-units-06-01",
+      "family": "units",
+      "group_id": "long-v1-units-lifting_turns",
+      "split": "confirmation",
+      "template_id": "lifting_turns",
+      "variant_index": 1,
+      "prompt": "A lifting mechanism raises 12 kg through 5 metres. Gravitational energy required is mass times g times height, with g=10 m/s per second. Each input turn supplies 100 joules, of which fraction 3/5 reaches the load. Treat turns as a continuous quantity. How many turns supply the required energy?",
+      "probability": false,
+      "gold_fraction": "10",
+      "witness_expression": "(((12*10)*5)/(100*(3/5)))",
+      "reference_expression": "(((12*10)*5)/(100*(3/5)))",
+      "parameters": {
+        "mass_kg": 12,
+        "height_m": 5,
+        "gravity_mps2": 10,
+        "input_j_per_turn": 100,
+        "efficiency": "3/5"
+      },
+      "generator_params": {
+        "mass_kg": 12,
+        "height_m": 5,
+        "gravity_mps2": 10,
+        "input_j_per_turn": 100,
+        "efficiency": "3/5"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Input turns needed for a lossy lifting mechanism",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Energy efficiency and per-turn input determine work required for gravitational lifting; governing laws are supplied.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-units-06-02",
+      "family": "units",
+      "group_id": "long-v1-units-lifting_turns",
+      "split": "confirmation",
+      "template_id": "lifting_turns",
+      "variant_index": 2,
+      "prompt": "A lifting mechanism raises 15 kg through 6 metres. Gravitational energy required is mass times g times height, with g=10 m/s per second. Each input turn supplies 120 joules, of which fraction 4/5 reaches the load. Treat turns as a continuous quantity. How many turns supply the required energy?",
+      "probability": false,
+      "gold_fraction": "75/8",
+      "witness_expression": "(((15*10)*6)/(120*(4/5)))",
+      "reference_expression": "(((15*10)*6)/(120*(4/5)))",
+      "parameters": {
+        "mass_kg": 15,
+        "height_m": 6,
+        "gravity_mps2": 10,
+        "input_j_per_turn": 120,
+        "efficiency": "4/5"
+      },
+      "generator_params": {
+        "mass_kg": 15,
+        "height_m": 6,
+        "gravity_mps2": 10,
+        "input_j_per_turn": 120,
+        "efficiency": "4/5"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Input turns needed for a lossy lifting mechanism",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Energy efficiency and per-turn input determine work required for gravitational lifting; governing laws are supplied.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-units-07-01",
+      "family": "units",
+      "group_id": "long-v1-units-compound_gears",
+      "split": "confirmation",
+      "template_id": "compound_gears",
+      "variant_index": 1,
+      "prompt": "Gear 1 with 12 teeth turns at 120 rpm and drives gear 2 with 36 teeth. Gear 3 with 18 teeth shares gear 2's shaft and drives gear 4 with 30 teeth. Gears on one shaft have equal speed; engaged gears have speeds inversely proportional to tooth counts. What is gear 4's speed magnitude in rpm?",
+      "probability": false,
+      "gold_fraction": "24",
+      "witness_expression": "((((120*12)/36)*18)/30)",
+      "reference_expression": "((((120*12)/36)*18)/30)",
+      "parameters": {
+        "teeth_1": 12,
+        "teeth_2": 36,
+        "teeth_3": 18,
+        "teeth_4": 30,
+        "input_rpm": 120
+      },
+      "generator_params": {
+        "teeth_1": 12,
+        "teeth_2": 36,
+        "teeth_3": 18,
+        "teeth_4": 30,
+        "input_rpm": 120
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Rotation rate through two gear engagements",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Two coupled inverse tooth-count ratios are linked through a shared shaft.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-units-07-02",
+      "family": "units",
+      "group_id": "long-v1-units-compound_gears",
+      "split": "confirmation",
+      "template_id": "compound_gears",
+      "variant_index": 2,
+      "prompt": "Gear 1 with 15 teeth turns at 150 rpm and drives gear 2 with 42 teeth. Gear 3 with 21 teeth shares gear 2's shaft and drives gear 4 with 35 teeth. Gears on one shaft have equal speed; engaged gears have speeds inversely proportional to tooth counts. What is gear 4's speed magnitude in rpm?",
+      "probability": false,
+      "gold_fraction": "225/7",
+      "witness_expression": "((((150*15)/42)*21)/35)",
+      "reference_expression": "((((150*15)/42)*21)/35)",
+      "parameters": {
+        "teeth_1": 15,
+        "teeth_2": 42,
+        "teeth_3": 21,
+        "teeth_4": 35,
+        "input_rpm": 150
+      },
+      "generator_params": {
+        "teeth_1": 15,
+        "teeth_2": 42,
+        "teeth_3": 21,
+        "teeth_4": 35,
+        "input_rpm": 150
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Rotation rate through two gear engagements",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Two coupled inverse tooth-count ratios are linked through a shared shaft.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-units-08-01",
+      "family": "units",
+      "group_id": "long-v1-units-layered_echo",
+      "split": "confirmation",
+      "template_id": "layered_echo",
+      "variant_index": 1,
+      "prompt": "A sound pulse crosses a first layer 100 metres thick at 1000 m/s, then a second layer of unknown thickness at 1500 m/s, reflects, and returns along the same path. Ignore reflection delays. The total round-trip time is 2/5 seconds. What is the second layer's thickness in metres?",
+      "probability": false,
+      "gold_fraction": "150",
+      "witness_expression": "((((2/5)/2)-(100/1000))*1500)",
+      "reference_expression": "((((2/5)/2)-(100/1000))*1500)",
+      "parameters": {
+        "first_layer_m": 100,
+        "first_speed_mps": 1000,
+        "second_speed_mps": 1500,
+        "roundtrip_seconds": "2/5"
+      },
+      "generator_params": {
+        "first_layer_m": 100,
+        "first_speed_mps": 1000,
+        "second_speed_mps": 1500,
+        "roundtrip_seconds": "2/5"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Infer a second layer's thickness from a round-trip echo",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Subtract known travel time in one medium before inverting the remaining round-trip propagation time.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-units-08-02",
+      "family": "units",
+      "group_id": "long-v1-units-layered_echo",
+      "split": "confirmation",
+      "template_id": "layered_echo",
+      "variant_index": 2,
+      "prompt": "A sound pulse crosses a first layer 120 metres thick at 1200 m/s, then a second layer of unknown thickness at 1800 m/s, reflects, and returns along the same path. Ignore reflection delays. The total round-trip time is 2/5 seconds. What is the second layer's thickness in metres?",
+      "probability": false,
+      "gold_fraction": "180",
+      "witness_expression": "((((2/5)/2)-(120/1200))*1800)",
+      "reference_expression": "((((2/5)/2)-(120/1200))*1800)",
+      "parameters": {
+        "first_layer_m": 120,
+        "first_speed_mps": 1200,
+        "second_speed_mps": 1800,
+        "roundtrip_seconds": "2/5"
+      },
+      "generator_params": {
+        "first_layer_m": 120,
+        "first_speed_mps": 1200,
+        "second_speed_mps": 1800,
+        "roundtrip_seconds": "2/5"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Infer a second layer's thickness from a round-trip echo",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Subtract known travel time in one medium before inverting the remaining round-trip propagation time.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-units-09-01",
+      "family": "units",
+      "group_id": "long-v1-units-duty_cycle_energy",
+      "split": "confirmation",
+      "template_id": "duty_cycle_energy",
+      "variant_index": 1,
+      "prompt": "A device repeats a cycle of 20 seconds active at 120 W followed by 40 seconds idle at 30 W. It completes exactly 30 whole cycles. How much energy in Wh is used? Use energy in Wh=watts times seconds divided by 3600.",
+      "probability": false,
+      "gold_fraction": "30",
+      "witness_expression": "((((20*120)+(40*30))*30)/3600)",
+      "reference_expression": "((((20*120)+(40*30))*30)/3600)",
+      "parameters": {
+        "active_seconds": 20,
+        "idle_seconds": 40,
+        "active_watts": 120,
+        "idle_watts": 30,
+        "cycles": 30
+      },
+      "generator_params": {
+        "active_seconds": 20,
+        "idle_seconds": 40,
+        "active_watts": 120,
+        "idle_watts": 30,
+        "cycles": 30
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Energy from periodic active and idle power",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "A repeating duty cycle weights two powers before energy integration, a close transfer of energy and alternating-rate models.",
+      "related_old_group_ids": [
+        "full-v1-units-electricity_cost",
+        "fresh-v1-units-alternating_rate_cycle"
+      ]
+    },
+    {
+      "id": "long-v1-units-09-02",
+      "family": "units",
+      "group_id": "long-v1-units-duty_cycle_energy",
+      "split": "confirmation",
+      "template_id": "duty_cycle_energy",
+      "variant_index": 2,
+      "prompt": "A device repeats a cycle of 30 seconds active at 150 W followed by 50 seconds idle at 40 W. It completes exactly 40 whole cycles. How much energy in Wh is used? Use energy in Wh=watts times seconds divided by 3600.",
+      "probability": false,
+      "gold_fraction": "650/9",
+      "witness_expression": "((((30*150)+(50*40))*40)/3600)",
+      "reference_expression": "((((30*150)+(50*40))*40)/3600)",
+      "parameters": {
+        "active_seconds": 30,
+        "idle_seconds": 50,
+        "active_watts": 150,
+        "idle_watts": 40,
+        "cycles": 40
+      },
+      "generator_params": {
+        "active_seconds": 30,
+        "idle_seconds": 50,
+        "active_watts": 150,
+        "idle_watts": 40,
+        "cycles": 40
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Energy from periodic active and idle power",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty_rationale": "A repeating duty cycle weights two powers before energy integration, a close transfer of energy and alternating-rate models.",
+      "related_old_group_ids": [
+        "full-v1-units-electricity_cost",
+        "fresh-v1-units-alternating_rate_cycle"
+      ]
+    },
+    {
+      "id": "long-v1-units-10-01",
+      "family": "units",
+      "group_id": "long-v1-units-cubic_drag_power",
+      "split": "confirmation",
+      "template_id": "cubic_drag_power",
+      "variant_index": 1,
+      "prompt": "A vehicle's drag force obeys F=k*v*v with one constant k. At 4 m/s the drag is 40 N. The mechanical power needed to overcome drag is force times speed. What power in W is needed at 6 m/s?",
+      "probability": false,
+      "gold_fraction": "540",
+      "witness_expression": "(((40*(6/4))*(6/4))*6)",
+      "reference_expression": "(((40*(6/4))*(6/4))*6)",
+      "parameters": {
+        "calibration_force_n": 40,
+        "calibration_speed_mps": 4,
+        "target_speed_mps": 6
+      },
+      "generator_params": {
+        "calibration_force_n": 40,
+        "calibration_speed_mps": 4,
+        "target_speed_mps": 6
+      },
+      "difficulty": "hard",
+      "structural_signature": "Power after changing speed under quadratic drag",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Calibrate an unknown drag coefficient then combine force scaling with power, yielding cubic speed dependence.",
+      "related_old_group_ids": []
+    },
+    {
+      "id": "long-v1-units-10-02",
+      "family": "units",
+      "group_id": "long-v1-units-cubic_drag_power",
+      "split": "confirmation",
+      "template_id": "cubic_drag_power",
+      "variant_index": 2,
+      "prompt": "A vehicle's drag force obeys F=k*v*v with one constant k. At 5 m/s the drag is 50 N. The mechanical power needed to overcome drag is force times speed. What power in W is needed at 8 m/s?",
+      "probability": false,
+      "gold_fraction": "1024",
+      "witness_expression": "(((50*(8/5))*(8/5))*8)",
+      "reference_expression": "(((50*(8/5))*(8/5))*8)",
+      "parameters": {
+        "calibration_force_n": 50,
+        "calibration_speed_mps": 5,
+        "target_speed_mps": 8
+      },
+      "generator_params": {
+        "calibration_force_n": 50,
+        "calibration_speed_mps": 5,
+        "target_speed_mps": 8
+      },
+      "difficulty": "hard",
+      "structural_signature": "Power after changing speed under quadratic drag",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty_rationale": "Calibrate an unknown drag coefficient then combine force scaling with power, yielding cubic speed dependence.",
+      "related_old_group_ids": []
+    }
+  ]
+}

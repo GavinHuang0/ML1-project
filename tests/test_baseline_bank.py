@@ -203,7 +203,15 @@ class ActiveSeparationTests(unittest.TestCase):
                           "format_followup.json", "format_followup_tasks.json", "communication_pilot.json",
                           "communication_recovery.json", "offline_policy_comparison.json",
                           "confirmation_pilot.json", "confirmation_environment.json",
-                          "five_agent_pilot.json", "sparse_peer_pilot.json", "full_study_v2.json"})
+                          "five_agent_pilot.json", "sparse_peer_pilot.json", "full_study_v2.json",
+                          "expression_fidelity_pilot.json", "fault_identification_pilot.json",
+                          "fault_os_continuation.json", "token_budget_pilot.json",
+                          "token_budget_environment.json", "token_budget_replication.json",
+                          "token_budget_replication_environment.json", "fresh_structure_study.json",
+                          "fresh_structure_questions.json", "fresh_structure_environment.json",
+                          "fresh_structure_unicode_continuation.json", "long_horizon_study.json",
+                          "long_horizon_questions.json", "long_horizon_environment.json",
+                          "long_horizon_reset_resume.json"})
 
     def test_active_modules_do_not_import_archived_or_retired_approaches(self):
         active_paths = [*ROOT.glob("*.py"), *(ROOT / "experiments").rglob("*.py"),

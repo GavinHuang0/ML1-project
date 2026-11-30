@@ -1,0 +1,78 @@
+{
+  "continuation_id": "fresh-structure-surrogate-escape-v1",
+  "status": "complete",
+  "panels": {
+    "panel-01": {
+      "calls_imported": 3313,
+      "total_durable_calls": 3313,
+      "additional_durable_calls": 0
+    },
+    "panel-02": {
+      "calls_imported": 3175,
+      "total_durable_calls": 3277,
+      "additional_durable_calls": 102
+    }
+  },
+  "imported_calls_are_not_new_inference": true,
+  "parent_unchanged": true,
+  "transport_escaped_calls": [
+    {
+      "panel_id": "panel-02",
+      "call_index": 3175,
+      "question_id": "fresh-v1-units-09-02",
+      "arm": "communication",
+      "round": 1,
+      "agent_id": 0,
+      "surrogate_code_units_escaped": 2
+    },
+    {
+      "panel_id": "panel-02",
+      "call_index": 3177,
+      "question_id": "fresh-v1-units-09-02",
+      "arm": "communication",
+      "round": 1,
+      "agent_id": 1,
+      "surrogate_code_units_escaped": 2
+    },
+    {
+      "panel_id": "panel-02",
+      "call_index": 3182,
+      "question_id": "fresh-v1-units-09-02",
+      "arm": "communication",
+      "round": 1,
+      "agent_id": 2,
+      "surrogate_code_units_escaped": 2
+    },
+    {
+      "panel_id": "panel-02",
+      "call_index": 3184,
+      "question_id": "fresh-v1-units-09-02",
+      "arm": "communication",
+      "round": 1,
+      "agent_id": 3,
+      "surrogate_code_units_escaped": 2
+    },
+    {
+      "panel_id": "panel-02",
+      "call_index": 3185,
+      "question_id": "fresh-v1-units-09-02",
+      "arm": "self_revision",
+      "round": 1,
+      "agent_id": 3,
+      "surrogate_code_units_escaped": 2
+    },
+    {
+      "panel_id": "panel-02",
+      "call_index": 3186,
+      "question_id": "fresh-v1-units-09-02",
+      "arm": "communication",
+      "round": 1,
+      "agent_id": 4,
+      "surrogate_code_units_escaped": 2
+    }
+  ],
+  "scoring_changed": false,
+  "model_runtime_changed": false,
+  "initial_failure_occurred_before_dispatch": true,
+  "note": "Only otherwise unencodable surrogate code units become visible JSON escapes in outgoing messages; valid Unicode is identical. Actual returned token counts remain charged. Copied calls count once."
+}

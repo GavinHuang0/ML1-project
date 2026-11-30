@@ -1,0 +1,3309 @@
+{
+  "schema_version": 1,
+  "manifest_id": "fresh-structure-question-bank-v1",
+  "source": {
+    "generator": "experiments/fresh_structure_study/bank.py",
+    "generator_version": "fresh-structure-question-bank-v1",
+    "seed": 20261122,
+    "kind": "prospectively_declared_synthetic_confirmation_no_model_feedback",
+    "variants_per_group": 2,
+    "families": [
+      "reasoning",
+      "evidence",
+      "algebra",
+      "units"
+    ],
+    "structural_groups": 40,
+    "novelty_class_group_counts": {
+      "distinct_dependency": 36,
+      "close_transfer": 4
+    },
+    "reference_policy": "exact_Fraction_construction_plus_independent_parameter_audit_and_unchanged_calculator_check",
+    "novelty_policy": "New declared dependency, assumption or query templates relative to the 52 inspected full-bank groups and legacy banks; shared core mathematics and close transfers are explicitly acknowledged. No claim of absence from pretraining or mathematical non-isomorphism.",
+    "inference_policy": "No model inference during bank construction or audit; all80questions belong to one confirmation cohort.",
+    "template_inventory": [
+      {
+        "group_id": "fresh-v1-reasoning-replacement_count",
+        "family": "reasoning",
+        "template_id": "replacement_count",
+        "structural_signature": "Exactly two red in four draws with replacement",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "division",
+          "multiplication"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "Independent replacement trials replace the old depletion mechanism; fixed-count event in four trials.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-reasoning-same_reinforcement",
+        "family": "reasoning",
+        "template_id": "same_reinforcement",
+        "structural_signature": "Same-color reinforcement after the first draw",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "division",
+          "multiplication"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "The first sampled color changes the next urn by adding same-color balls, unlike fixed urns.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-reasoning-opposite_reinforcement",
+        "family": "reasoning",
+        "template_id": "opposite_reinforcement",
+        "structural_signature": "Opposite-color reinforcement after the first draw",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "division",
+          "multiplication"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "The observed color adds balls of the other color before the next draw; negative reinforcement.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-reasoning-random_transfer",
+        "family": "reasoning",
+        "template_id": "random_transfer",
+        "structural_signature": "Unobserved transfer between two urns",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division",
+          "multiplication"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "Marginalize the unobserved transferred color before sampling a second urn.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-reasoning-hidden_urn_posterior",
+        "family": "reasoning",
+        "template_id": "hidden_urn_posterior",
+        "structural_signature": "Infer a latent chosen urn from two replacement observations",
+        "planned_difficulty": "hard",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division",
+          "multiplication",
+          "subtraction"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "A hidden urn-selection variable is inferred from repeated observations, not a fixed-urn color event.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-reasoning-capped_first_red_expectation",
+        "family": "reasoning",
+        "template_id": "capped_first_red_expectation",
+        "structural_signature": "Expected stopping time with a three-draw cap",
+        "planned_difficulty": "hard",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division",
+          "multiplication"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "Query an expectation over stopping times rather than a fixed sample's event probability.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-reasoning-truncated_geometric",
+        "family": "reasoning",
+        "template_id": "truncated_geometric",
+        "structural_signature": "First-red index conditioned on occurring by draw four",
+        "planned_difficulty": "hard",
+        "variants": 2,
+        "required_operations": [
+          "division",
+          "multiplication",
+          "subtraction"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "Replacement sampling plus a stopping-time conditioning event differs from fixed-draw depletion.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-reasoning-expected_distinct_colors",
+        "family": "reasoning",
+        "template_id": "expected_distinct_colors",
+        "structural_signature": "Expected number of represented colors",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division",
+          "multiplication",
+          "subtraction"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "Query the expected support size, not the probability of exactly one of each color.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-reasoning-selective_return",
+        "family": "reasoning",
+        "template_id": "selective_return",
+        "structural_signature": "Color-dependent return after a two-ball sample",
+        "planned_difficulty": "hard",
+        "variants": 2,
+        "required_operations": [
+          "division",
+          "multiplication",
+          "subtraction"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "Only one sampled ball is returned under a color-dependent rule before a third draw.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-reasoning-weighted_without_replacement",
+        "family": "reasoning",
+        "template_id": "weighted_without_replacement",
+        "structural_signature": "Nonuniform weighted sampling without replacement",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division",
+          "multiplication"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "Per-ball unequal selection weights replace the old uniform-draw assumption.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-evidence-asymmetric_positive",
+        "family": "evidence",
+        "template_id": "asymmetric_positive",
+        "structural_signature": "Posterior from unequal sensitivity and false-positive rate",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division",
+          "multiplication",
+          "subtraction"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "The old single reliability forced symmetric errors; two independent error parameters change that likelihood model.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-evidence-stratified_population",
+        "family": "evidence",
+        "template_id": "stratified_population",
+        "structural_signature": "Marginalize an unobserved risk stratum before a test",
+        "planned_difficulty": "hard",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division",
+          "multiplication",
+          "subtraction"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "An unobserved population stratum changes the prior; it must be marginalized before observation.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-evidence-dependent_pair",
+        "family": "evidence",
+        "template_id": "dependent_pair",
+        "structural_signature": "Posterior from supplied dependent joint likelihoods",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division",
+          "multiplication",
+          "subtraction"
+        ],
+        "novelty_class": "close_transfer",
+        "related_old_group_ids": [
+          "full-v1-evidence-two_positive",
+          "full-v1-evidence-two_conflict"
+        ],
+        "novelty_rationale": "Conditional independence is removed; joint event likelihoods must be used directly.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-evidence-at_least_one_positive",
+        "family": "evidence",
+        "template_id": "at_least_one_positive",
+        "structural_signature": "Coarsened OR report from two asymmetric tests",
+        "planned_difficulty": "hard",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division",
+          "multiplication",
+          "subtraction"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "Only the union event is reported, rather than a list of individual sensor readings.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-evidence-exactly_one_positive",
+        "family": "evidence",
+        "template_id": "exactly_one_positive",
+        "structural_signature": "Coarsened XOR report from two asymmetric tests",
+        "planned_difficulty": "hard",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division",
+          "multiplication",
+          "subtraction"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "The observer reports exactly one positive without identifying its source, requiring disjoint-event summation.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-evidence-noisy_channel",
+        "family": "evidence",
+        "template_id": "noisy_channel",
+        "structural_signature": "A test report is flipped by a transmission channel",
+        "planned_difficulty": "hard",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division",
+          "multiplication",
+          "subtraction"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "A second latent observation/channel layer must be marginalized, not counted as another independent test.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-evidence-latent_sensor_type",
+        "family": "evidence",
+        "template_id": "latent_sensor_type",
+        "structural_signature": "Infer state with an unobserved sensor type",
+        "planned_difficulty": "hard",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division",
+          "multiplication",
+          "subtraction"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "Sensor identity is a latent mixture variable with type-specific asymmetric errors.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-evidence-three_state",
+        "family": "evidence",
+        "template_id": "three_state",
+        "structural_signature": "Three-hypothesis posterior",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division",
+          "multiplication"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "Three mutually exclusive hidden states replace the old binary-state model.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-evidence-posterior_predictive",
+        "family": "evidence",
+        "template_id": "posterior_predictive",
+        "structural_signature": "Predict a future test after a first positive",
+        "planned_difficulty": "hard",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division",
+          "multiplication",
+          "subtraction"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "The query is a future observation probability, not the posterior probability of the hidden state.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-evidence-markov_state",
+        "family": "evidence",
+        "template_id": "markov_state",
+        "structural_signature": "Infer the final state after a hidden transition",
+        "planned_difficulty": "hard",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division",
+          "multiplication",
+          "subtraction"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "The hidden state changes between readings with a specified transition kernel.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-algebra-ratio_transfer",
+        "family": "algebra",
+        "template_id": "ratio_transfer",
+        "structural_signature": "Two balances constrained before and after transfer",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "division",
+          "multiplication",
+          "subtraction"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "Two unknown amounts obey ratios at two times; the transfer changes both, unlike the old ticket-count system.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-algebra-reciprocal_sum_ratio",
+        "family": "algebra",
+        "template_id": "reciprocal_sum_ratio",
+        "structural_signature": "Reciprocal-sum and ratio constraints",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "Unknowns appear reciprocally and are linked by a ratio, rather than the old affine unknown.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-algebra-geometric_three_sum",
+        "family": "algebra",
+        "template_id": "geometric_three_sum",
+        "structural_signature": "Recover a geometric sequence's first term",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division",
+          "multiplication"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "A multiplicative recurrence and total replace the old consecutive-integer additive recurrence.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-algebra-line_interpolation",
+        "family": "algebra",
+        "template_id": "line_interpolation",
+        "structural_signature": "Infer a line from two points and evaluate it elsewhere",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division",
+          "multiplication",
+          "subtraction"
+        ],
+        "novelty_class": "close_transfer",
+        "related_old_group_ids": [
+          "full-v1-algebra-affine",
+          "full-v1-algebra-both_sides"
+        ],
+        "novelty_rationale": "Infer both slope and intercept from observations; shares affine arithmetic but not the old supplied-equation template.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-algebra-mobius_inverse",
+        "family": "algebra",
+        "template_id": "mobius_inverse",
+        "structural_signature": "Unknown in both numerator and denominator",
+        "planned_difficulty": "hard",
+        "variants": 2,
+        "required_operations": [
+          "division",
+          "multiplication",
+          "subtraction"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "Invert a linear-fractional relation with the unknown in both parts, unlike old denominator-only mixture constraints.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-algebra-harmonic_mean_inverse",
+        "family": "algebra",
+        "template_id": "harmonic_mean_inverse",
+        "structural_signature": "Recover a value from a harmonic mean",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "division",
+          "multiplication",
+          "subtraction"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "Invert a reciprocal mean with one component known; this is a different constraint/query from reciprocal-sum plus ratio.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-algebra-rectangle_area_perimeter_diagonal",
+        "family": "algebra",
+        "template_id": "rectangle_area_perimeter_diagonal",
+        "structural_signature": "Area from perimeter and diagonal",
+        "planned_difficulty": "hard",
+        "variants": 2,
+        "required_operations": [
+          "division",
+          "multiplication",
+          "subtraction"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "Two geometric constraints include squared lengths and query area, unlike the old perimeter plus affine-side relation.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-algebra-difference_of_squares_sum",
+        "family": "algebra",
+        "template_id": "difference_of_squares_sum",
+        "structural_signature": "Sum from difference and difference of squares",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "division"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "A nonlinear identity determines the requested sum without separately solving a linear x-equation.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-algebra-product_reciprocal_sum",
+        "family": "algebra",
+        "template_id": "product_reciprocal_sum",
+        "structural_signature": "Sum from product and reciprocal sum",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "division",
+          "multiplication"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "A nonlinear product and reciprocal constraint determine a symmetric quantity without recovering either root.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-algebra-three_pairwise_sums",
+        "family": "algebra",
+        "template_id": "three_pairwise_sums",
+        "structural_signature": "Recover one quantity from three pairwise sums",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division",
+          "subtraction"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "Three unknowns and cyclic pairwise observations replace the earlier one/two-unknown templates.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-units-river_current_inference",
+        "family": "units",
+        "template_id": "river_current_inference",
+        "structural_signature": "Infer latent current from two travel times",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "division",
+          "multiplication",
+          "subtraction"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "Infer an unknown current by decomposing two observed velocities, rather than evaluating time from supplied net rates.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-units-delayed_overtake",
+        "family": "units",
+        "template_id": "delayed_overtake",
+        "structural_signature": "Catch-up time after a delayed departure",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "division",
+          "multiplication",
+          "subtraction"
+        ],
+        "novelty_class": "close_transfer",
+        "related_old_group_ids": [
+          "full-v1-units-staged_pump",
+          "full-v1-units-two_inflows_and_drain"
+        ],
+        "novelty_rationale": "A head-start distance and relative velocity jointly determine a time measured from the later start.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-units-train_bridge",
+        "family": "units",
+        "template_id": "train_bridge",
+        "structural_signature": "Complete bridge clearance of an extended object",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division",
+          "multiplication"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "Two lengths determine full clearance, unlike point-object distance from a given duration.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-units-alternating_rate_cycle",
+        "family": "units",
+        "template_id": "alternating_rate_cycle",
+        "structural_signature": "Threshold time under repeating alternating pumps",
+        "planned_difficulty": "hard",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division",
+          "multiplication",
+          "subtraction"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "A repeating rate schedule and partial final cycle replace a single rate or one fixed stage change.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-units-two_stage_bottleneck",
+        "family": "units",
+        "template_id": "two_stage_bottleneck",
+        "structural_signature": "Steady-state bottleneck and final yield",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "division",
+          "multiplication"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "Serial stage capacities constrain flow by the bottleneck, not addition of parallel inflows/workers.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-units-parallel_resistance",
+        "family": "units",
+        "template_id": "parallel_resistance",
+        "structural_signature": "Equivalent resistance of parallel paths",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "Reciprocal physical capacities combine, unlike additive pump or worker rates; governing law is supplied.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-units-divided_application",
+        "family": "units",
+        "template_id": "divided_application",
+        "structural_signature": "Mass-normalized daily additive split across applications",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "division",
+          "multiplication"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "A mass-normalized rate, daily split and stock concentration require a new dimensional composition.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-units-rain_collection",
+        "family": "units",
+        "template_id": "rain_collection",
+        "structural_signature": "Collected volume from area, depth and efficiency",
+        "planned_difficulty": "moderate",
+        "variants": 2,
+        "required_operations": [
+          "division",
+          "multiplication"
+        ],
+        "novelty_class": "close_transfer",
+        "related_old_group_ids": [
+          "full-v1-units-area_cm_to_m",
+          "full-v1-units-density_mass"
+        ],
+        "novelty_rationale": "Area times rainfall depth yields captured volume; old tasks did not combine geometry with volume/yield.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-units-heat_equilibrium",
+        "family": "units",
+        "template_id": "heat_equilibrium",
+        "structural_signature": "Equilibrium temperature with unequal heat capacities",
+        "planned_difficulty": "hard",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division",
+          "multiplication"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "Energy conservation uses mass times material-specific heat capacities, unlike equal-component concentration mixtures.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      },
+      {
+        "group_id": "fresh-v1-units-gas_state",
+        "family": "units",
+        "template_id": "gas_state",
+        "structural_signature": "State change with absolute-temperature conversion",
+        "planned_difficulty": "hard",
+        "variants": 2,
+        "required_operations": [
+          "addition",
+          "division",
+          "multiplication"
+        ],
+        "novelty_class": "distinct_dependency",
+        "related_old_group_ids": [],
+        "novelty_rationale": "A pressure-volume-temperature invariant requires absolute temperatures, a new physical dependency.",
+        "novelty_scope": "new_declared_template_not_mathematical_nonisomorphism"
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "fresh-v1-reasoning-01-01",
+      "family": "reasoning",
+      "split": "confirmation",
+      "group_id": "fresh-v1-reasoning-replacement_count",
+      "template_id": "replacement_count",
+      "template_index": 1,
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 4 blue balls. Draw four times, replacing the selected ball and mixing after every draw. What is the probability of exactly two red draws?",
+      "probability": true,
+      "gold_fraction": "864/2401",
+      "reference_expression": "((((6*(3/7))*(3/7))*(4/7))*(4/7))",
+      "generator_params": {
+        "red": 3,
+        "blue": 4,
+        "draws": 4,
+        "requested_red": 2
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Exactly two red in four draws with replacement",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Independent replacement trials replace the old depletion mechanism; fixed-count event in four trials.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-reasoning-01-02",
+      "family": "reasoning",
+      "split": "confirmation",
+      "group_id": "fresh-v1-reasoning-replacement_count",
+      "template_id": "replacement_count",
+      "template_index": 1,
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 6 blue balls. Draw four times, replacing the selected ball and mixing after every draw. What is the probability of exactly two red draws?",
+      "probability": true,
+      "gold_fraction": "216/625",
+      "reference_expression": "((((6*(4/10))*(4/10))*(6/10))*(6/10))",
+      "generator_params": {
+        "red": 4,
+        "blue": 6,
+        "draws": 4,
+        "requested_red": 2
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Exactly two red in four draws with replacement",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Independent replacement trials replace the old depletion mechanism; fixed-count event in four trials.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-reasoning-02-01",
+      "family": "reasoning",
+      "split": "confirmation",
+      "group_id": "fresh-v1-reasoning-same_reinforcement",
+      "template_id": "same_reinforcement",
+      "template_index": 2,
+      "variant_index": 1,
+      "prompt": "An urn starts with 3 red and 4 blue balls. Draw one ball uniformly, return it, and add 1 new balls of the same color as the drawn ball. Mix and draw again uniformly. What is the probability that both draws are red?",
+      "probability": true,
+      "gold_fraction": "3/14",
+      "reference_expression": "((3/7)*(4/8))",
+      "generator_params": {
+        "red": 3,
+        "blue": 4,
+        "added_balls": 1
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Same-color reinforcement after the first draw",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "The first sampled color changes the next urn by adding same-color balls, unlike fixed urns.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-reasoning-02-02",
+      "family": "reasoning",
+      "split": "confirmation",
+      "group_id": "fresh-v1-reasoning-same_reinforcement",
+      "template_id": "same_reinforcement",
+      "template_index": 2,
+      "variant_index": 2,
+      "prompt": "An urn starts with 4 red and 6 blue balls. Draw one ball uniformly, return it, and add 2 new balls of the same color as the drawn ball. Mix and draw again uniformly. What is the probability that both draws are red?",
+      "probability": true,
+      "gold_fraction": "1/5",
+      "reference_expression": "((4/10)*(6/12))",
+      "generator_params": {
+        "red": 4,
+        "blue": 6,
+        "added_balls": 2
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Same-color reinforcement after the first draw",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "The first sampled color changes the next urn by adding same-color balls, unlike fixed urns.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-reasoning-03-01",
+      "family": "reasoning",
+      "split": "confirmation",
+      "group_id": "fresh-v1-reasoning-opposite_reinforcement",
+      "template_id": "opposite_reinforcement",
+      "template_index": 3,
+      "variant_index": 1,
+      "prompt": "An urn starts with 3 red and 4 blue balls. Draw one ball uniformly, return it, and add 1 new balls of the opposite color to the drawn ball. Mix and draw again uniformly. What is the probability that both draws are red?",
+      "probability": true,
+      "gold_fraction": "9/56",
+      "reference_expression": "((3/7)*(3/8))",
+      "generator_params": {
+        "red": 3,
+        "blue": 4,
+        "added_balls": 1
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Opposite-color reinforcement after the first draw",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "The observed color adds balls of the other color before the next draw; negative reinforcement.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-reasoning-03-02",
+      "family": "reasoning",
+      "split": "confirmation",
+      "group_id": "fresh-v1-reasoning-opposite_reinforcement",
+      "template_id": "opposite_reinforcement",
+      "template_index": 3,
+      "variant_index": 2,
+      "prompt": "An urn starts with 4 red and 6 blue balls. Draw one ball uniformly, return it, and add 2 new balls of the opposite color to the drawn ball. Mix and draw again uniformly. What is the probability that both draws are red?",
+      "probability": true,
+      "gold_fraction": "2/15",
+      "reference_expression": "((4/10)*(4/12))",
+      "generator_params": {
+        "red": 4,
+        "blue": 6,
+        "added_balls": 2
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Opposite-color reinforcement after the first draw",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "The observed color adds balls of the other color before the next draw; negative reinforcement.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-reasoning-04-01",
+      "family": "reasoning",
+      "split": "confirmation",
+      "group_id": "fresh-v1-reasoning-random_transfer",
+      "template_id": "random_transfer",
+      "template_index": 4,
+      "variant_index": 1,
+      "prompt": "Urn A has 4 red and 2 blue balls; urn B has 2 red and 5 blue balls. Move one uniformly chosen ball from A into B without observing its color, mix B, then draw uniformly from B. What is the probability of a red draw from B?",
+      "probability": true,
+      "gold_fraction": "1/3",
+      "reference_expression": "(((4/6)*((2+1)/8))+((2/6)*(2/8)))",
+      "generator_params": {
+        "red_a": 4,
+        "blue_a": 2,
+        "red_b": 2,
+        "blue_b": 5
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Unobserved transfer between two urns",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Marginalize the unobserved transferred color before sampling a second urn.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-reasoning-04-02",
+      "family": "reasoning",
+      "split": "confirmation",
+      "group_id": "fresh-v1-reasoning-random_transfer",
+      "template_id": "random_transfer",
+      "template_index": 4,
+      "variant_index": 2,
+      "prompt": "Urn A has 5 red and 3 blue balls; urn B has 3 red and 6 blue balls. Move one uniformly chosen ball from A into B without observing its color, mix B, then draw uniformly from B. What is the probability of a red draw from B?",
+      "probability": true,
+      "gold_fraction": "29/80",
+      "reference_expression": "(((5/8)*((3+1)/10))+((3/8)*(3/10)))",
+      "generator_params": {
+        "red_a": 5,
+        "blue_a": 3,
+        "red_b": 3,
+        "blue_b": 6
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Unobserved transfer between two urns",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Marginalize the unobserved transferred color before sampling a second urn.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-reasoning-05-01",
+      "family": "reasoning",
+      "split": "confirmation",
+      "group_id": "fresh-v1-reasoning-hidden_urn_posterior",
+      "template_id": "hidden_urn_posterior",
+      "template_index": 5,
+      "variant_index": 1,
+      "prompt": "Choose urn A with probability 2/5, otherwise choose urn B. A has 4 red and 2 blue balls; B has 2 red and 5 blue balls. From the chosen urn draw twice, replacing and mixing after each draw. Both observed balls are red. What is the posterior probability that urn A was chosen?",
+      "probability": true,
+      "gold_fraction": "98/125",
+      "reference_expression": "((((2/5)*(4/6))*(4/6))/((((2/5)*(4/6))*(4/6))+(((1-(2/5))*(2/7))*(2/7))))",
+      "generator_params": {
+        "red_a": 4,
+        "blue_a": 2,
+        "red_b": 2,
+        "blue_b": 5,
+        "prior_a": "2/5"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Infer a latent chosen urn from two replacement observations",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "A hidden urn-selection variable is inferred from repeated observations, not a fixed-urn color event.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-reasoning-05-02",
+      "family": "reasoning",
+      "split": "confirmation",
+      "group_id": "fresh-v1-reasoning-hidden_urn_posterior",
+      "template_id": "hidden_urn_posterior",
+      "template_index": 5,
+      "variant_index": 2,
+      "prompt": "Choose urn A with probability 3/5, otherwise choose urn B. A has 5 red and 3 blue balls; B has 3 red and 6 blue balls. From the chosen urn draw twice, replacing and mixing after each draw. Both observed balls are red. What is the posterior probability that urn A was chosen?",
+      "probability": true,
+      "gold_fraction": "675/803",
+      "reference_expression": "((((3/5)*(5/8))*(5/8))/((((3/5)*(5/8))*(5/8))+(((1-(3/5))*(3/9))*(3/9))))",
+      "generator_params": {
+        "red_a": 5,
+        "blue_a": 3,
+        "red_b": 3,
+        "blue_b": 6,
+        "prior_a": "3/5"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Infer a latent chosen urn from two replacement observations",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "A hidden urn-selection variable is inferred from repeated observations, not a fixed-urn color event.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-reasoning-06-01",
+      "family": "reasoning",
+      "split": "confirmation",
+      "group_id": "fresh-v1-reasoning-capped_first_red_expectation",
+      "template_id": "capped_first_red_expectation",
+      "template_index": 6,
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 4 blue balls. Draw uniformly without replacement, stopping as soon as a red ball appears or after three draws, whichever comes first. Let T be the number of draws actually made. What is the expected value of T?",
+      "probability": false,
+      "gold_fraction": "13/7",
+      "reference_expression": "((1+(4/7))+((4/7)*(3/6)))",
+      "generator_params": {
+        "red": 3,
+        "blue": 4,
+        "cap": 3
+      },
+      "difficulty": "hard",
+      "structural_signature": "Expected stopping time with a three-draw cap",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Query an expectation over stopping times rather than a fixed sample's event probability.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-reasoning-06-02",
+      "family": "reasoning",
+      "split": "confirmation",
+      "group_id": "fresh-v1-reasoning-capped_first_red_expectation",
+      "template_id": "capped_first_red_expectation",
+      "template_index": 6,
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 6 blue balls. Draw uniformly without replacement, stopping as soon as a red ball appears or after three draws, whichever comes first. Let T be the number of draws actually made. What is the expected value of T?",
+      "probability": false,
+      "gold_fraction": "29/15",
+      "reference_expression": "((1+(6/10))+((6/10)*(5/9)))",
+      "generator_params": {
+        "red": 4,
+        "blue": 6,
+        "cap": 3
+      },
+      "difficulty": "hard",
+      "structural_signature": "Expected stopping time with a three-draw cap",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Query an expectation over stopping times rather than a fixed sample's event probability.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-reasoning-07-01",
+      "family": "reasoning",
+      "split": "confirmation",
+      "group_id": "fresh-v1-reasoning-truncated_geometric",
+      "template_id": "truncated_geometric",
+      "template_index": 7,
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 4 blue balls. Draw repeatedly with replacement, mixing each time. T is the draw index of the first red ball, counting the first draw as 1. Given T is at most 4, what is the probability T equals 3?",
+      "probability": true,
+      "gold_fraction": "112/715",
+      "reference_expression": "((((4/7)*(4/7))*(3/7))/(1-((((4/7)*(4/7))*(4/7))*(4/7))))",
+      "generator_params": {
+        "red": 3,
+        "blue": 4,
+        "queried_first_red_index": 3,
+        "conditioning_max_index": 4
+      },
+      "difficulty": "hard",
+      "structural_signature": "First-red index conditioned on occurring by draw four",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Replacement sampling plus a stopping-time conditioning event differs from fixed-draw depletion.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-reasoning-07-02",
+      "family": "reasoning",
+      "split": "confirmation",
+      "group_id": "fresh-v1-reasoning-truncated_geometric",
+      "template_id": "truncated_geometric",
+      "template_index": 7,
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 6 blue balls. Draw repeatedly with replacement, mixing each time. T is the draw index of the first red ball, counting the first draw as 1. Given T is at most 4, what is the probability T equals 3?",
+      "probability": true,
+      "gold_fraction": "45/272",
+      "reference_expression": "((((6/10)*(6/10))*(4/10))/(1-((((6/10)*(6/10))*(6/10))*(6/10))))",
+      "generator_params": {
+        "red": 4,
+        "blue": 6,
+        "queried_first_red_index": 3,
+        "conditioning_max_index": 4
+      },
+      "difficulty": "hard",
+      "structural_signature": "First-red index conditioned on occurring by draw four",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Replacement sampling plus a stopping-time conditioning event differs from fixed-draw depletion.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-reasoning-08-01",
+      "family": "reasoning",
+      "split": "confirmation",
+      "group_id": "fresh-v1-reasoning-expected_distinct_colors",
+      "template_id": "expected_distinct_colors",
+      "template_index": 8,
+      "variant_index": 1,
+      "prompt": "An urn has 3 red, 4 blue and 2 green balls. Draw two uniformly without replacement. Let D be the number of different colors represented among the two balls. What is the expected value of D?",
+      "probability": false,
+      "gold_fraction": "31/18",
+      "reference_expression": "(3-((((6*5)+(5*4))+(7*6))/(9*8)))",
+      "generator_params": {
+        "red": 3,
+        "blue": 4,
+        "green": 2,
+        "draws": 2
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Expected number of represented colors",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Query the expected support size, not the probability of exactly one of each color.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-reasoning-08-02",
+      "family": "reasoning",
+      "split": "confirmation",
+      "group_id": "fresh-v1-reasoning-expected_distinct_colors",
+      "template_id": "expected_distinct_colors",
+      "template_index": 8,
+      "variant_index": 2,
+      "prompt": "An urn has 4 red, 6 blue and 3 green balls. Draw two uniformly without replacement. Let D be the number of different colors represented among the two balls. What is the expected value of D?",
+      "probability": false,
+      "gold_fraction": "22/13",
+      "reference_expression": "(3-((((9*8)+(7*6))+(10*9))/(13*12)))",
+      "generator_params": {
+        "red": 4,
+        "blue": 6,
+        "green": 3,
+        "draws": 2
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Expected number of represented colors",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Query the expected support size, not the probability of exactly one of each color.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-reasoning-09-01",
+      "family": "reasoning",
+      "split": "confirmation",
+      "group_id": "fresh-v1-reasoning-selective_return",
+      "template_id": "selective_return",
+      "template_index": 9,
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 4 blue balls. Draw two uniformly without replacement. If the sample contains any red ball, return exactly one sampled red ball; otherwise return exactly one sampled blue ball. The other sampled ball stays out of the urn. Mix and draw once more uniformly. What is the probability this final draw is red?",
+      "probability": true,
+      "gold_fraction": "10/21",
+      "reference_expression": "((3-((3/7)*(2/6)))/6)",
+      "generator_params": {
+        "red": 3,
+        "blue": 4
+      },
+      "difficulty": "hard",
+      "structural_signature": "Color-dependent return after a two-ball sample",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Only one sampled ball is returned under a color-dependent rule before a third draw.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-reasoning-09-02",
+      "family": "reasoning",
+      "split": "confirmation",
+      "group_id": "fresh-v1-reasoning-selective_return",
+      "template_id": "selective_return",
+      "template_index": 9,
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 6 blue balls. Draw two uniformly without replacement. If the sample contains any red ball, return exactly one sampled red ball; otherwise return exactly one sampled blue ball. The other sampled ball stays out of the urn. Mix and draw once more uniformly. What is the probability this final draw is red?",
+      "probability": true,
+      "gold_fraction": "58/135",
+      "reference_expression": "((4-((4/10)*(3/9)))/9)",
+      "generator_params": {
+        "red": 4,
+        "blue": 6
+      },
+      "difficulty": "hard",
+      "structural_signature": "Color-dependent return after a two-ball sample",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Only one sampled ball is returned under a color-dependent rule before a third draw.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-reasoning-10-01",
+      "family": "reasoning",
+      "split": "confirmation",
+      "group_id": "fresh-v1-reasoning-weighted_without_replacement",
+      "template_id": "weighted_without_replacement",
+      "template_index": 10,
+      "variant_index": 1,
+      "prompt": "An urn has 3 red and 4 blue balls. Each red ball has selection weight 2; each blue ball has weight 1. At each draw, an individual remaining ball is chosen with probability equal to its weight divided by the total remaining weight. Make two draws without replacement. What is the probability both are red?",
+      "probability": true,
+      "gold_fraction": "3/10",
+      "reference_expression": "(((3*2)/((3*2)+4))*((2*2)/((2*2)+4)))",
+      "generator_params": {
+        "red": 3,
+        "blue": 4,
+        "red_weight": 2,
+        "blue_weight": 1
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Nonuniform weighted sampling without replacement",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Per-ball unequal selection weights replace the old uniform-draw assumption.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-reasoning-10-02",
+      "family": "reasoning",
+      "split": "confirmation",
+      "group_id": "fresh-v1-reasoning-weighted_without_replacement",
+      "template_id": "weighted_without_replacement",
+      "template_index": 10,
+      "variant_index": 2,
+      "prompt": "An urn has 4 red and 6 blue balls. Each red ball has selection weight 3; each blue ball has weight 1. At each draw, an individual remaining ball is chosen with probability equal to its weight divided by the total remaining weight. Make two draws without replacement. What is the probability both are red?",
+      "probability": true,
+      "gold_fraction": "2/5",
+      "reference_expression": "(((4*3)/((4*3)+6))*((3*3)/((3*3)+6)))",
+      "generator_params": {
+        "red": 4,
+        "blue": 6,
+        "red_weight": 3,
+        "blue_weight": 1
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Nonuniform weighted sampling without replacement",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Per-ball unequal selection weights replace the old uniform-draw assumption.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-evidence-01-01",
+      "family": "evidence",
+      "split": "confirmation",
+      "group_id": "fresh-v1-evidence-asymmetric_positive",
+      "template_id": "asymmetric_positive",
+      "template_index": 1,
+      "variant_index": 1,
+      "prompt": "A hidden state Y is 0 or 1, with P(Y=1)=1/5. A test has P(+|Y=1)=4/5 and P(+|Y=0)=1/10. The result is positive. What is P(Y=1|+)?",
+      "probability": true,
+      "gold_fraction": "2/3",
+      "reference_expression": "(((1/5)*(4/5))/(((1/5)*(4/5))+((1-(1/5))*(1/10))))",
+      "generator_params": {
+        "prior_y1": "1/5",
+        "sensitivity_1": "4/5",
+        "false_positive_1": "1/10"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Posterior from unequal sensitivity and false-positive rate",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "The old single reliability forced symmetric errors; two independent error parameters change that likelihood model.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-evidence-01-02",
+      "family": "evidence",
+      "split": "confirmation",
+      "group_id": "fresh-v1-evidence-asymmetric_positive",
+      "template_id": "asymmetric_positive",
+      "template_index": 1,
+      "variant_index": 2,
+      "prompt": "A hidden state Y is 0 or 1, with P(Y=1)=3/10. A test has P(+|Y=1)=9/10 and P(+|Y=0)=1/5. The result is positive. What is P(Y=1|+)?",
+      "probability": true,
+      "gold_fraction": "27/41",
+      "reference_expression": "(((3/10)*(9/10))/(((3/10)*(9/10))+((1-(3/10))*(1/5))))",
+      "generator_params": {
+        "prior_y1": "3/10",
+        "sensitivity_1": "9/10",
+        "false_positive_1": "1/5"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Posterior from unequal sensitivity and false-positive rate",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "The old single reliability forced symmetric errors; two independent error parameters change that likelihood model.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-evidence-02-01",
+      "family": "evidence",
+      "split": "confirmation",
+      "group_id": "fresh-v1-evidence-stratified_population",
+      "template_id": "stratified_population",
+      "template_index": 2,
+      "variant_index": 1,
+      "prompt": "A randomly selected item belongs to stratum A with probability 2/5, otherwise B. P(Y=1|A)=1/10 and P(Y=1|B)=3/5. The test's positive likelihoods are 4/5 if Y=1 and 1/10 if Y=0, the same in both strata. An item of unknown stratum tests positive. What is P(Y=1|+)?",
+      "probability": true,
+      "gold_fraction": "16/19",
+      "reference_expression": "(((((2/5)*(1/10))+((1-(2/5))*(3/5)))*(4/5))/(((((2/5)*(1/10))+((1-(2/5))*(3/5)))*(4/5))+((1-(((2/5)*(1/10))+((1-(2/5))*(3/5))))*(1/10))))",
+      "generator_params": {
+        "stratum_a_weight": "2/5",
+        "prior_y1_a": "1/10",
+        "prior_y1_b": "3/5",
+        "sensitivity_1": "4/5",
+        "false_positive_1": "1/10"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Marginalize an unobserved risk stratum before a test",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "An unobserved population stratum changes the prior; it must be marginalized before observation.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-evidence-02-02",
+      "family": "evidence",
+      "split": "confirmation",
+      "group_id": "fresh-v1-evidence-stratified_population",
+      "template_id": "stratified_population",
+      "template_index": 2,
+      "variant_index": 2,
+      "prompt": "A randomly selected item belongs to stratum A with probability 3/5, otherwise B. P(Y=1|A)=1/5 and P(Y=1|B)=7/10. The test's positive likelihoods are 9/10 if Y=1 and 1/5 if Y=0, the same in both strata. An item of unknown stratum tests positive. What is P(Y=1|+)?",
+      "probability": true,
+      "gold_fraction": "3/4",
+      "reference_expression": "(((((3/5)*(1/5))+((1-(3/5))*(7/10)))*(9/10))/(((((3/5)*(1/5))+((1-(3/5))*(7/10)))*(9/10))+((1-(((3/5)*(1/5))+((1-(3/5))*(7/10))))*(1/5))))",
+      "generator_params": {
+        "stratum_a_weight": "3/5",
+        "prior_y1_a": "1/5",
+        "prior_y1_b": "7/10",
+        "sensitivity_1": "9/10",
+        "false_positive_1": "1/5"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Marginalize an unobserved risk stratum before a test",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "An unobserved population stratum changes the prior; it must be marginalized before observation.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-evidence-03-01",
+      "family": "evidence",
+      "split": "confirmation",
+      "group_id": "fresh-v1-evidence-dependent_pair",
+      "template_id": "dependent_pair",
+      "template_index": 3,
+      "variant_index": 1,
+      "prompt": "A hidden state Y is 0 or 1, with P(Y=1)=1/5. Tests A and B may be dependent even given Y. Their supplied joint likelihoods are P(A+,B+|Y=1)=3/5 and P(A+,B+|Y=0)=1/10. Both are positive. What is P(Y=1|A+,B+)? Do not assume conditional independence.",
+      "probability": true,
+      "gold_fraction": "3/5",
+      "reference_expression": "(((1/5)*(3/5))/(((1/5)*(3/5))+((1-(1/5))*(1/10))))",
+      "generator_params": {
+        "prior_y1": "1/5",
+        "joint_positive_y1": "3/5",
+        "joint_positive_y0": "1/10"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Posterior from supplied dependent joint likelihoods",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty": {
+        "rationale": "Conditional independence is removed; joint event likelihoods must be used directly.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": [
+          "full-v1-evidence-two_positive",
+          "full-v1-evidence-two_conflict"
+        ]
+      }
+    },
+    {
+      "id": "fresh-v1-evidence-03-02",
+      "family": "evidence",
+      "split": "confirmation",
+      "group_id": "fresh-v1-evidence-dependent_pair",
+      "template_id": "dependent_pair",
+      "template_index": 3,
+      "variant_index": 2,
+      "prompt": "A hidden state Y is 0 or 1, with P(Y=1)=3/10. Tests A and B may be dependent even given Y. Their supplied joint likelihoods are P(A+,B+|Y=1)=7/10 and P(A+,B+|Y=0)=3/20. Both are positive. What is P(Y=1|A+,B+)? Do not assume conditional independence.",
+      "probability": true,
+      "gold_fraction": "2/3",
+      "reference_expression": "(((3/10)*(7/10))/(((3/10)*(7/10))+((1-(3/10))*(3/20))))",
+      "generator_params": {
+        "prior_y1": "3/10",
+        "joint_positive_y1": "7/10",
+        "joint_positive_y0": "3/20"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Posterior from supplied dependent joint likelihoods",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty": {
+        "rationale": "Conditional independence is removed; joint event likelihoods must be used directly.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": [
+          "full-v1-evidence-two_positive",
+          "full-v1-evidence-two_conflict"
+        ]
+      }
+    },
+    {
+      "id": "fresh-v1-evidence-04-01",
+      "family": "evidence",
+      "split": "confirmation",
+      "group_id": "fresh-v1-evidence-at_least_one_positive",
+      "template_id": "at_least_one_positive",
+      "template_index": 4,
+      "variant_index": 1,
+      "prompt": "A hidden state Y is 0 or 1, with P(Y=1)=1/5. Tests A and B are independent given Y. A's positive likelihoods for states 1 and 0 are 4/5 and 1/10; B's are 3/5 and 1/5. You are told only that at least one of A and B is positive, without being told which. What is the posterior probability Y=1?",
+      "probability": true,
+      "gold_fraction": "23/51",
+      "reference_expression": "(((1/5)*(1-((1-(4/5))*(1-(3/5)))))/(((1/5)*(1-((1-(4/5))*(1-(3/5)))))+((1-(1/5))*(1-((1-(1/10))*(1-(1/5)))))))",
+      "generator_params": {
+        "prior_y1": "1/5",
+        "sensitivity_1": "4/5",
+        "false_positive_1": "1/10",
+        "sensitivity_2": "3/5",
+        "false_positive_2": "1/5"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Coarsened OR report from two asymmetric tests",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Only the union event is reported, rather than a list of individual sensor readings.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-evidence-04-02",
+      "family": "evidence",
+      "split": "confirmation",
+      "group_id": "fresh-v1-evidence-at_least_one_positive",
+      "template_id": "at_least_one_positive",
+      "template_index": 4,
+      "variant_index": 2,
+      "prompt": "A hidden state Y is 0 or 1, with P(Y=1)=3/10. Tests A and B are independent given Y. A's positive likelihoods for states 1 and 0 are 9/10 and 1/5; B's are 7/10 and 3/10. You are told only that at least one of A and B is positive, without being told which. What is the posterior probability Y=1?",
+      "probability": true,
+      "gold_fraction": "291/599",
+      "reference_expression": "(((3/10)*(1-((1-(9/10))*(1-(7/10)))))/(((3/10)*(1-((1-(9/10))*(1-(7/10)))))+((1-(3/10))*(1-((1-(1/5))*(1-(3/10)))))))",
+      "generator_params": {
+        "prior_y1": "3/10",
+        "sensitivity_1": "9/10",
+        "false_positive_1": "1/5",
+        "sensitivity_2": "7/10",
+        "false_positive_2": "3/10"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Coarsened OR report from two asymmetric tests",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Only the union event is reported, rather than a list of individual sensor readings.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-evidence-05-01",
+      "family": "evidence",
+      "split": "confirmation",
+      "group_id": "fresh-v1-evidence-exactly_one_positive",
+      "template_id": "exactly_one_positive",
+      "template_index": 5,
+      "variant_index": 1,
+      "prompt": "A hidden state Y is 0 or 1, with P(Y=1)=1/5. Tests A and B are independent given Y. A's positive likelihoods for states 1 and 0 are 4/5 and 1/10; B's are 3/5 and 1/5. You are told only that exactly one of A and B is positive, without being told which. What is the posterior probability Y=1?",
+      "probability": true,
+      "gold_fraction": "11/37",
+      "reference_expression": "(((1/5)*(((4/5)*(1-(3/5)))+((1-(4/5))*(3/5))))/(((1/5)*(((4/5)*(1-(3/5)))+((1-(4/5))*(3/5))))+((1-(1/5))*(((1/10)*(1-(1/5)))+((1-(1/10))*(1/5))))))",
+      "generator_params": {
+        "prior_y1": "1/5",
+        "sensitivity_1": "4/5",
+        "false_positive_1": "1/10",
+        "sensitivity_2": "3/5",
+        "false_positive_2": "1/5"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Coarsened XOR report from two asymmetric tests",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "The observer reports exactly one positive without identifying its source, requiring disjoint-event summation.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-evidence-05-02",
+      "family": "evidence",
+      "split": "confirmation",
+      "group_id": "fresh-v1-evidence-exactly_one_positive",
+      "template_id": "exactly_one_positive",
+      "template_index": 5,
+      "variant_index": 2,
+      "prompt": "A hidden state Y is 0 or 1, with P(Y=1)=3/10. Tests A and B are independent given Y. A's positive likelihoods for states 1 and 0 are 9/10 and 1/5; B's are 7/10 and 3/10. You are told only that exactly one of A and B is positive, without being told which. What is the posterior probability Y=1?",
+      "probability": true,
+      "gold_fraction": "51/184",
+      "reference_expression": "(((3/10)*(((9/10)*(1-(7/10)))+((1-(9/10))*(7/10))))/(((3/10)*(((9/10)*(1-(7/10)))+((1-(9/10))*(7/10))))+((1-(3/10))*(((1/5)*(1-(3/10)))+((1-(1/5))*(3/10))))))",
+      "generator_params": {
+        "prior_y1": "3/10",
+        "sensitivity_1": "9/10",
+        "false_positive_1": "1/5",
+        "sensitivity_2": "7/10",
+        "false_positive_2": "3/10"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Coarsened XOR report from two asymmetric tests",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "The observer reports exactly one positive without identifying its source, requiring disjoint-event summation.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-evidence-06-01",
+      "family": "evidence",
+      "split": "confirmation",
+      "group_id": "fresh-v1-evidence-noisy_channel",
+      "template_id": "noisy_channel",
+      "template_index": 6,
+      "variant_index": 1,
+      "prompt": "A hidden state Y is 0 or 1, with P(Y=1)=1/5. A sensor has positive likelihoods 4/5 for state 1 and 1/10 for state 0. Its binary report passes through a channel that independently flips the report with probability 1/20. You receive a positive report. What is the posterior probability Y=1?",
+      "probability": true,
+      "gold_fraction": "11/19",
+      "reference_expression": "(((1/5)*(((4/5)*(1-(1/20)))+((1-(4/5))*(1/20))))/(((1/5)*(((4/5)*(1-(1/20)))+((1-(4/5))*(1/20))))+((1-(1/5))*(((1/10)*(1-(1/20)))+((1-(1/10))*(1/20))))))",
+      "generator_params": {
+        "prior_y1": "1/5",
+        "sensitivity_1": "4/5",
+        "false_positive_1": "1/10",
+        "channel_flip_probability": "1/20"
+      },
+      "difficulty": "hard",
+      "structural_signature": "A test report is flipped by a transmission channel",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "A second latent observation/channel layer must be marginalized, not counted as another independent test.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-evidence-06-02",
+      "family": "evidence",
+      "split": "confirmation",
+      "group_id": "fresh-v1-evidence-noisy_channel",
+      "template_id": "noisy_channel",
+      "template_index": 6,
+      "variant_index": 2,
+      "prompt": "A hidden state Y is 0 or 1, with P(Y=1)=3/10. A sensor has positive likelihoods 9/10 for state 1 and 1/5 for state 0. Its binary report passes through a channel that independently flips the report with probability 1/10. You receive a positive report. What is the posterior probability Y=1?",
+      "probability": true,
+      "gold_fraction": "123/214",
+      "reference_expression": "(((3/10)*(((9/10)*(1-(1/10)))+((1-(9/10))*(1/10))))/(((3/10)*(((9/10)*(1-(1/10)))+((1-(9/10))*(1/10))))+((1-(3/10))*(((1/5)*(1-(1/10)))+((1-(1/5))*(1/10))))))",
+      "generator_params": {
+        "prior_y1": "3/10",
+        "sensitivity_1": "9/10",
+        "false_positive_1": "1/5",
+        "channel_flip_probability": "1/10"
+      },
+      "difficulty": "hard",
+      "structural_signature": "A test report is flipped by a transmission channel",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "A second latent observation/channel layer must be marginalized, not counted as another independent test.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-evidence-07-01",
+      "family": "evidence",
+      "split": "confirmation",
+      "group_id": "fresh-v1-evidence-latent_sensor_type",
+      "template_id": "latent_sensor_type",
+      "template_index": 7,
+      "variant_index": 1,
+      "prompt": "A hidden state Y is 0 or 1, with P(Y=1)=1/5. Independently of Y, choose sensor type A with probability 2/5, otherwise type B. A's positive likelihoods for states 1 and 0 are 4/5 and 1/10; B's are 3/5 and 1/5. The chosen sensor is positive, but its type is unknown. What is P(Y=1|positive)?",
+      "probability": true,
+      "gold_fraction": "17/33",
+      "reference_expression": "(((1/5)*(((2/5)*(4/5))+((1-(2/5))*(3/5))))/(((1/5)*(((2/5)*(4/5))+((1-(2/5))*(3/5))))+((1-(1/5))*(((2/5)*(1/10))+((1-(2/5))*(1/5))))))",
+      "generator_params": {
+        "prior_y1": "1/5",
+        "sensitivity_1": "4/5",
+        "false_positive_1": "1/10",
+        "type_a_probability": "2/5",
+        "sensitivity_2": "3/5",
+        "false_positive_2": "1/5"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Infer state with an unobserved sensor type",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Sensor identity is a latent mixture variable with type-specific asymmetric errors.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-evidence-07-02",
+      "family": "evidence",
+      "split": "confirmation",
+      "group_id": "fresh-v1-evidence-latent_sensor_type",
+      "template_id": "latent_sensor_type",
+      "template_index": 7,
+      "variant_index": 2,
+      "prompt": "A hidden state Y is 0 or 1, with P(Y=1)=3/10. Independently of Y, choose sensor type A with probability 3/5, otherwise type B. A's positive likelihoods for states 1 and 0 are 9/10 and 1/5; B's are 7/10 and 3/10. The chosen sensor is positive, but its type is unknown. What is P(Y=1|positive)?",
+      "probability": true,
+      "gold_fraction": "41/69",
+      "reference_expression": "(((3/10)*(((3/5)*(9/10))+((1-(3/5))*(7/10))))/(((3/10)*(((3/5)*(9/10))+((1-(3/5))*(7/10))))+((1-(3/10))*(((3/5)*(1/5))+((1-(3/5))*(3/10))))))",
+      "generator_params": {
+        "prior_y1": "3/10",
+        "sensitivity_1": "9/10",
+        "false_positive_1": "1/5",
+        "type_a_probability": "3/5",
+        "sensitivity_2": "7/10",
+        "false_positive_2": "3/10"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Infer state with an unobserved sensor type",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Sensor identity is a latent mixture variable with type-specific asymmetric errors.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-evidence-08-01",
+      "family": "evidence",
+      "split": "confirmation",
+      "group_id": "fresh-v1-evidence-three_state",
+      "template_id": "three_state",
+      "template_index": 8,
+      "variant_index": 1,
+      "prompt": "A hidden state Y is 0, 1 or 2, with prior probabilities 1/5, 3/10 and 1/2 respectively. A positive report has likelihoods 1/10, 2/5 and 4/5 in those states respectively. The report is positive. What is P(Y=2|positive)?",
+      "probability": true,
+      "gold_fraction": "20/27",
+      "reference_expression": "(((1/2)*(4/5))/((((1/5)*(1/10))+((3/10)*(2/5)))+((1/2)*(4/5))))",
+      "generator_params": {
+        "priors": [
+          "1/5",
+          "3/10",
+          "1/2"
+        ],
+        "positive_likelihoods": [
+          "1/10",
+          "2/5",
+          "4/5"
+        ],
+        "query_state": 2
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Three-hypothesis posterior",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Three mutually exclusive hidden states replace the old binary-state model.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-evidence-08-02",
+      "family": "evidence",
+      "split": "confirmation",
+      "group_id": "fresh-v1-evidence-three_state",
+      "template_id": "three_state",
+      "template_index": 8,
+      "variant_index": 2,
+      "prompt": "A hidden state Y is 0, 1 or 2, with prior probabilities 1/5, 2/5 and 2/5 respectively. A positive report has likelihoods 1/5, 1/2 and 7/10 in those states respectively. The report is positive. What is P(Y=2|positive)?",
+      "probability": true,
+      "gold_fraction": "7/13",
+      "reference_expression": "(((2/5)*(7/10))/((((1/5)*(1/5))+((2/5)*(1/2)))+((2/5)*(7/10))))",
+      "generator_params": {
+        "priors": [
+          "1/5",
+          "2/5",
+          "2/5"
+        ],
+        "positive_likelihoods": [
+          "1/5",
+          "1/2",
+          "7/10"
+        ],
+        "query_state": 2
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Three-hypothesis posterior",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Three mutually exclusive hidden states replace the old binary-state model.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-evidence-09-01",
+      "family": "evidence",
+      "split": "confirmation",
+      "group_id": "fresh-v1-evidence-posterior_predictive",
+      "template_id": "posterior_predictive",
+      "template_index": 9,
+      "variant_index": 1,
+      "prompt": "A hidden state Y is 0 or 1, with P(Y=1)=1/5. Tests A and B are independent given Y. Their positive likelihoods for states 1 and 0 are A: 4/5, 1/10; B: 3/5, 1/5. A is positive and B has not yet been observed. What is the probability that B will be positive given A is positive?",
+      "probability": true,
+      "gold_fraction": "7/15",
+      "reference_expression": "(((((1/5)*(4/5))*(3/5))+(((1-(1/5))*(1/10))*(1/5)))/(((1/5)*(4/5))+((1-(1/5))*(1/10))))",
+      "generator_params": {
+        "prior_y1": "1/5",
+        "sensitivity_1": "4/5",
+        "false_positive_1": "1/10",
+        "sensitivity_2": "3/5",
+        "false_positive_2": "1/5"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Predict a future test after a first positive",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "The query is a future observation probability, not the posterior probability of the hidden state.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-evidence-09-02",
+      "family": "evidence",
+      "split": "confirmation",
+      "group_id": "fresh-v1-evidence-posterior_predictive",
+      "template_id": "posterior_predictive",
+      "template_index": 9,
+      "variant_index": 2,
+      "prompt": "A hidden state Y is 0 or 1, with P(Y=1)=3/10. Tests A and B are independent given Y. Their positive likelihoods for states 1 and 0 are A: 9/10, 1/5; B: 7/10, 3/10. A is positive and B has not yet been observed. What is the probability that B will be positive given A is positive?",
+      "probability": true,
+      "gold_fraction": "231/410",
+      "reference_expression": "(((((3/10)*(9/10))*(7/10))+(((1-(3/10))*(1/5))*(3/10)))/(((3/10)*(9/10))+((1-(3/10))*(1/5))))",
+      "generator_params": {
+        "prior_y1": "3/10",
+        "sensitivity_1": "9/10",
+        "false_positive_1": "1/5",
+        "sensitivity_2": "7/10",
+        "false_positive_2": "3/10"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Predict a future test after a first positive",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "The query is a future observation probability, not the posterior probability of the hidden state.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-evidence-10-01",
+      "family": "evidence",
+      "split": "confirmation",
+      "group_id": "fresh-v1-evidence-markov_state",
+      "template_id": "markov_state",
+      "template_index": 10,
+      "variant_index": 1,
+      "prompt": "Y1 is binary with P(Y1=1)=1/5. The binary state then changes: P(Y2=1|Y1=1)=4/5, P(Y2=1|Y1=0)=1/5. Test A measures Y1 with positive likelihoods 4/5 for state 1 and 1/10 for state 0. Test B measures Y2 with positive likelihoods 3/5 and 1/5. Given the states, the two test noises and transition noise are independent. Both tests are positive. What is P(Y2=1|A+,B+)?",
+      "probability": true,
+      "gold_fraction": "9/11",
+      "reference_expression": "((((((1/5)*(4/5))*(4/5))+(((1-(1/5))*(1/10))*(1/5)))*(3/5))/((((((1/5)*(4/5))*(4/5))+(((1-(1/5))*(1/10))*(1/5)))*(3/5))+(((((1/5)*(4/5))*(1-(4/5)))+(((1-(1/5))*(1/10))*(1-(1/5))))*(1/5))))",
+      "generator_params": {
+        "prior_y1": "1/5",
+        "sensitivity_1": "4/5",
+        "false_positive_1": "1/10",
+        "sensitivity_2": "3/5",
+        "false_positive_2": "1/5",
+        "transition_11": "4/5",
+        "transition_01": "1/5"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Infer the final state after a hidden transition",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "The hidden state changes between readings with a specified transition kernel.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-evidence-10-02",
+      "family": "evidence",
+      "split": "confirmation",
+      "group_id": "fresh-v1-evidence-markov_state",
+      "template_id": "markov_state",
+      "template_index": 10,
+      "variant_index": 2,
+      "prompt": "Y1 is binary with P(Y1=1)=3/10. The binary state then changes: P(Y2=1|Y1=1)=7/10, P(Y2=1|Y1=0)=3/10. Test A measures Y1 with positive likelihoods 9/10 for state 1 and 1/5 for state 0. Test B measures Y2 with positive likelihoods 7/10 and 3/10. Given the states, the two test noises and transition noise are independent. Both tests are positive. What is P(Y2=1|A+,B+)?",
+      "probability": true,
+      "gold_fraction": "539/718",
+      "reference_expression": "((((((3/10)*(9/10))*(7/10))+(((1-(3/10))*(1/5))*(3/10)))*(7/10))/((((((3/10)*(9/10))*(7/10))+(((1-(3/10))*(1/5))*(3/10)))*(7/10))+(((((3/10)*(9/10))*(1-(7/10)))+(((1-(3/10))*(1/5))*(1-(3/10))))*(3/10))))",
+      "generator_params": {
+        "prior_y1": "3/10",
+        "sensitivity_1": "9/10",
+        "false_positive_1": "1/5",
+        "sensitivity_2": "7/10",
+        "false_positive_2": "3/10",
+        "transition_11": "7/10",
+        "transition_01": "3/10"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Infer the final state after a hidden transition",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "The hidden state changes between readings with a specified transition kernel.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-algebra-01-01",
+      "family": "algebra",
+      "split": "confirmation",
+      "group_id": "fresh-v1-algebra-ratio_transfer",
+      "template_id": "ratio_transfer",
+      "template_index": 1,
+      "variant_index": 1,
+      "prompt": "Two containers initially hold amounts in the ratio A:B=3:1. Transfer 4 litres from A to B, after which their amounts are in the ratio 1:1. No liquid is lost. How many litres were initially in A?",
+      "probability": false,
+      "gold_fraction": "12",
+      "reference_expression": "(((3*4)*2)/((3*1)-(1*1)))",
+      "generator_params": {
+        "initial_ratio_a": 3,
+        "initial_ratio_b": 1,
+        "final_ratio_a": 1,
+        "final_ratio_b": 1,
+        "transfer": 4
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Two balances constrained before and after transfer",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Two unknown amounts obey ratios at two times; the transfer changes both, unlike the old ticket-count system.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-algebra-01-02",
+      "family": "algebra",
+      "split": "confirmation",
+      "group_id": "fresh-v1-algebra-ratio_transfer",
+      "template_id": "ratio_transfer",
+      "template_index": 1,
+      "variant_index": 2,
+      "prompt": "Two containers initially hold amounts in the ratio A:B=4:2. Transfer 6 litres from A to B, after which their amounts are in the ratio 1:1. No liquid is lost. How many litres were initially in A?",
+      "probability": false,
+      "gold_fraction": "24",
+      "reference_expression": "(((4*6)*2)/((4*1)-(1*2)))",
+      "generator_params": {
+        "initial_ratio_a": 4,
+        "initial_ratio_b": 2,
+        "final_ratio_a": 1,
+        "final_ratio_b": 1,
+        "transfer": 6
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Two balances constrained before and after transfer",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Two unknown amounts obey ratios at two times; the transfer changes both, unlike the old ticket-count system.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-algebra-02-01",
+      "family": "algebra",
+      "split": "confirmation",
+      "group_id": "fresh-v1-algebra-reciprocal_sum_ratio",
+      "template_id": "reciprocal_sum_ratio",
+      "template_index": 2,
+      "variant_index": 1,
+      "prompt": "Positive numbers x and y satisfy 1/x + 1/y = 1/2 and x/y = 2. Find x.",
+      "probability": false,
+      "gold_fraction": "6",
+      "reference_expression": "((2+1)/(1/2))",
+      "generator_params": {
+        "reciprocal_sum": "1/2",
+        "ratio_x_to_y": 2
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Reciprocal-sum and ratio constraints",
+      "required_operations": [
+        "addition",
+        "division"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Unknowns appear reciprocally and are linked by a ratio, rather than the old affine unknown.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-algebra-02-02",
+      "family": "algebra",
+      "split": "confirmation",
+      "group_id": "fresh-v1-algebra-reciprocal_sum_ratio",
+      "template_id": "reciprocal_sum_ratio",
+      "template_index": 2,
+      "variant_index": 2,
+      "prompt": "Positive numbers x and y satisfy 1/x + 1/y = 1/3 and x/y = 3. Find x.",
+      "probability": false,
+      "gold_fraction": "12",
+      "reference_expression": "((3+1)/(1/3))",
+      "generator_params": {
+        "reciprocal_sum": "1/3",
+        "ratio_x_to_y": 3
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Reciprocal-sum and ratio constraints",
+      "required_operations": [
+        "addition",
+        "division"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Unknowns appear reciprocally and are linked by a ratio, rather than the old affine unknown.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-algebra-03-01",
+      "family": "algebra",
+      "split": "confirmation",
+      "group_id": "fresh-v1-algebra-geometric_three_sum",
+      "template_id": "geometric_three_sum",
+      "template_index": 3,
+      "variant_index": 1,
+      "prompt": "Three successive terms of a geometric sequence have common ratio 2 and sum 21. What is the first term?",
+      "probability": false,
+      "gold_fraction": "3",
+      "reference_expression": "(21/((1+2)+(2*2)))",
+      "generator_params": {
+        "ratio": 2,
+        "sum": 21
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Recover a geometric sequence's first term",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "A multiplicative recurrence and total replace the old consecutive-integer additive recurrence.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-algebra-03-02",
+      "family": "algebra",
+      "split": "confirmation",
+      "group_id": "fresh-v1-algebra-geometric_three_sum",
+      "template_id": "geometric_three_sum",
+      "template_index": 3,
+      "variant_index": 2,
+      "prompt": "Three successive terms of a geometric sequence have common ratio 3 and sum 52. What is the first term?",
+      "probability": false,
+      "gold_fraction": "4",
+      "reference_expression": "(52/((1+3)+(3*3)))",
+      "generator_params": {
+        "ratio": 3,
+        "sum": 52
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Recover a geometric sequence's first term",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "A multiplicative recurrence and total replace the old consecutive-integer additive recurrence.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-algebra-04-01",
+      "family": "algebra",
+      "split": "confirmation",
+      "group_id": "fresh-v1-algebra-line_interpolation",
+      "template_id": "line_interpolation",
+      "template_index": 4,
+      "variant_index": 1,
+      "prompt": "A straight line passes through (1,3) and (5,11). What is its y-coordinate at x=3?",
+      "probability": false,
+      "gold_fraction": "7",
+      "reference_expression": "(3+(((11-3)*(3-1))/(5-1)))",
+      "generator_params": {
+        "x1": 1,
+        "y1": 3,
+        "x2": 5,
+        "y2": 11,
+        "target_x": 3
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Infer a line from two points and evaluate it elsewhere",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty": {
+        "rationale": "Infer both slope and intercept from observations; shares affine arithmetic but not the old supplied-equation template.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": [
+          "full-v1-algebra-affine",
+          "full-v1-algebra-both_sides"
+        ]
+      }
+    },
+    {
+      "id": "fresh-v1-algebra-04-02",
+      "family": "algebra",
+      "split": "confirmation",
+      "group_id": "fresh-v1-algebra-line_interpolation",
+      "template_id": "line_interpolation",
+      "template_index": 4,
+      "variant_index": 2,
+      "prompt": "A straight line passes through (2,4) and (6,14). What is its y-coordinate at x=5?",
+      "probability": false,
+      "gold_fraction": "23/2",
+      "reference_expression": "(4+(((14-4)*(5-2))/(6-2)))",
+      "generator_params": {
+        "x1": 2,
+        "y1": 4,
+        "x2": 6,
+        "y2": 14,
+        "target_x": 5
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Infer a line from two points and evaluate it elsewhere",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty": {
+        "rationale": "Infer both slope and intercept from observations; shares affine arithmetic but not the old supplied-equation template.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": [
+          "full-v1-algebra-affine",
+          "full-v1-algebra-both_sides"
+        ]
+      }
+    },
+    {
+      "id": "fresh-v1-algebra-05-01",
+      "family": "algebra",
+      "split": "confirmation",
+      "group_id": "fresh-v1-algebra-mobius_inverse",
+      "template_id": "mobius_inverse",
+      "template_index": 5,
+      "variant_index": 1,
+      "prompt": "A positive number x satisfies (2*x+3)/(1*x+4) = 13/9. Find x.",
+      "probability": false,
+      "gold_fraction": "5",
+      "reference_expression": "((3-(4*(13/9)))/((1*(13/9))-2))",
+      "generator_params": {
+        "a": 2,
+        "b": 3,
+        "c": 1,
+        "d": 4,
+        "y": "13/9"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Unknown in both numerator and denominator",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Invert a linear-fractional relation with the unknown in both parts, unlike old denominator-only mixture constraints.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-algebra-05-02",
+      "family": "algebra",
+      "split": "confirmation",
+      "group_id": "fresh-v1-algebra-mobius_inverse",
+      "template_id": "mobius_inverse",
+      "template_index": 5,
+      "variant_index": 2,
+      "prompt": "A positive number x satisfies (3*x+4)/(1*x+5) = 2. Find x.",
+      "probability": false,
+      "gold_fraction": "6",
+      "reference_expression": "((4-(5*2))/((1*2)-3))",
+      "generator_params": {
+        "a": 3,
+        "b": 4,
+        "c": 1,
+        "d": 5,
+        "y": "2"
+      },
+      "difficulty": "hard",
+      "structural_signature": "Unknown in both numerator and denominator",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Invert a linear-fractional relation with the unknown in both parts, unlike old denominator-only mixture constraints.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-algebra-06-01",
+      "family": "algebra",
+      "split": "confirmation",
+      "group_id": "fresh-v1-algebra-harmonic_mean_inverse",
+      "template_id": "harmonic_mean_inverse",
+      "template_index": 6,
+      "variant_index": 1,
+      "prompt": "The harmonic mean of a positive number x and 6 is 4. The harmonic mean of a and b is defined as 2/(1/a+1/b). Find x.",
+      "probability": false,
+      "gold_fraction": "3",
+      "reference_expression": "((4*6)/((2*6)-4))",
+      "generator_params": {
+        "known_value": 6,
+        "harmonic_mean": "4"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Recover a value from a harmonic mean",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Invert a reciprocal mean with one component known; this is a different constraint/query from reciprocal-sum plus ratio.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-algebra-06-02",
+      "family": "algebra",
+      "split": "confirmation",
+      "group_id": "fresh-v1-algebra-harmonic_mean_inverse",
+      "template_id": "harmonic_mean_inverse",
+      "template_index": 6,
+      "variant_index": 2,
+      "prompt": "The harmonic mean of a positive number x and 8 is 48/7. The harmonic mean of a and b is defined as 2/(1/a+1/b). Find x.",
+      "probability": false,
+      "gold_fraction": "6",
+      "reference_expression": "(((48/7)*8)/((2*8)-(48/7)))",
+      "generator_params": {
+        "known_value": 8,
+        "harmonic_mean": "48/7"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Recover a value from a harmonic mean",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Invert a reciprocal mean with one component known; this is a different constraint/query from reciprocal-sum plus ratio.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-algebra-07-01",
+      "family": "algebra",
+      "split": "confirmation",
+      "group_id": "fresh-v1-algebra-rectangle_area_perimeter_diagonal",
+      "template_id": "rectangle_area_perimeter_diagonal",
+      "template_index": 7,
+      "variant_index": 1,
+      "prompt": "A rectangle has perimeter 14 centimetres and diagonal length 5 centimetres. What is its area in square centimetres?",
+      "probability": false,
+      "gold_fraction": "12",
+      "reference_expression": "((((14/2)*(14/2))-(5*5))/2)",
+      "generator_params": {
+        "perimeter": 14,
+        "diagonal": 5
+      },
+      "difficulty": "hard",
+      "structural_signature": "Area from perimeter and diagonal",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Two geometric constraints include squared lengths and query area, unlike the old perimeter plus affine-side relation.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-algebra-07-02",
+      "family": "algebra",
+      "split": "confirmation",
+      "group_id": "fresh-v1-algebra-rectangle_area_perimeter_diagonal",
+      "template_id": "rectangle_area_perimeter_diagonal",
+      "template_index": 7,
+      "variant_index": 2,
+      "prompt": "A rectangle has perimeter 34 centimetres and diagonal length 13 centimetres. What is its area in square centimetres?",
+      "probability": false,
+      "gold_fraction": "60",
+      "reference_expression": "((((34/2)*(34/2))-(13*13))/2)",
+      "generator_params": {
+        "perimeter": 34,
+        "diagonal": 13
+      },
+      "difficulty": "hard",
+      "structural_signature": "Area from perimeter and diagonal",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Two geometric constraints include squared lengths and query area, unlike the old perimeter plus affine-side relation.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-algebra-08-01",
+      "family": "algebra",
+      "split": "confirmation",
+      "group_id": "fresh-v1-algebra-difference_of_squares_sum",
+      "template_id": "difference_of_squares_sum",
+      "template_index": 8,
+      "variant_index": 1,
+      "prompt": "Two real numbers satisfy x-y=5 and x*x-y*y=65. What is x+y?",
+      "probability": false,
+      "gold_fraction": "13",
+      "reference_expression": "(65/5)",
+      "generator_params": {
+        "difference": 5,
+        "difference_of_squares": 65
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Sum from difference and difference of squares",
+      "required_operations": [
+        "division"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "A nonlinear identity determines the requested sum without separately solving a linear x-equation.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-algebra-08-02",
+      "family": "algebra",
+      "split": "confirmation",
+      "group_id": "fresh-v1-algebra-difference_of_squares_sum",
+      "template_id": "difference_of_squares_sum",
+      "template_index": 8,
+      "variant_index": 2,
+      "prompt": "Two real numbers satisfy x-y=4 and x*x-y*y=64. What is x+y?",
+      "probability": false,
+      "gold_fraction": "16",
+      "reference_expression": "(64/4)",
+      "generator_params": {
+        "difference": 4,
+        "difference_of_squares": 64
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Sum from difference and difference of squares",
+      "required_operations": [
+        "division"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "A nonlinear identity determines the requested sum without separately solving a linear x-equation.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-algebra-09-01",
+      "family": "algebra",
+      "split": "confirmation",
+      "group_id": "fresh-v1-algebra-product_reciprocal_sum",
+      "template_id": "product_reciprocal_sum",
+      "template_index": 9,
+      "variant_index": 1,
+      "prompt": "Two positive numbers satisfy x*y=28 and 1/x+1/y=11/28. What is x+y?",
+      "probability": false,
+      "gold_fraction": "11",
+      "reference_expression": "(28*(11/28))",
+      "generator_params": {
+        "product": 28,
+        "reciprocal_sum": "11/28"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Sum from product and reciprocal sum",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "A nonlinear product and reciprocal constraint determine a symmetric quantity without recovering either root.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-algebra-09-02",
+      "family": "algebra",
+      "split": "confirmation",
+      "group_id": "fresh-v1-algebra-product_reciprocal_sum",
+      "template_id": "product_reciprocal_sum",
+      "template_index": 9,
+      "variant_index": 2,
+      "prompt": "Two positive numbers satisfy x*y=45 and 1/x+1/y=14/45. What is x+y?",
+      "probability": false,
+      "gold_fraction": "14",
+      "reference_expression": "(45*(14/45))",
+      "generator_params": {
+        "product": 45,
+        "reciprocal_sum": "14/45"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Sum from product and reciprocal sum",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "A nonlinear product and reciprocal constraint determine a symmetric quantity without recovering either root.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-algebra-10-01",
+      "family": "algebra",
+      "split": "confirmation",
+      "group_id": "fresh-v1-algebra-three_pairwise_sums",
+      "template_id": "three_pairwise_sums",
+      "template_index": 10,
+      "variant_index": 1,
+      "prompt": "Three numbers satisfy x+y=10, y+z=15, and z+x=13. Find x.",
+      "probability": false,
+      "gold_fraction": "4",
+      "reference_expression": "(((10+13)-15)/2)",
+      "generator_params": {
+        "sum_xy": 10,
+        "sum_yz": 15,
+        "sum_zx": 13
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Recover one quantity from three pairwise sums",
+      "required_operations": [
+        "addition",
+        "division",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Three unknowns and cyclic pairwise observations replace the earlier one/two-unknown templates.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-algebra-10-02",
+      "family": "algebra",
+      "split": "confirmation",
+      "group_id": "fresh-v1-algebra-three_pairwise_sums",
+      "template_id": "three_pairwise_sums",
+      "template_index": 10,
+      "variant_index": 2,
+      "prompt": "Three numbers satisfy x+y=12, y+z=18, and z+x=16. Find x.",
+      "probability": false,
+      "gold_fraction": "5",
+      "reference_expression": "(((12+16)-18)/2)",
+      "generator_params": {
+        "sum_xy": 12,
+        "sum_yz": 18,
+        "sum_zx": 16
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Recover one quantity from three pairwise sums",
+      "required_operations": [
+        "addition",
+        "division",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Three unknowns and cyclic pairwise observations replace the earlier one/two-unknown templates.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-units-01-01",
+      "family": "units",
+      "split": "confirmation",
+      "group_id": "fresh-v1-units-river_current_inference",
+      "template_id": "river_current_inference",
+      "template_index": 1,
+      "variant_index": 1,
+      "prompt": "A boat travels 12 kilometres downstream in 30 minutes, then the same distance upstream in 60 minutes. Its speed in still water and the river current are both unknown but constant. Downstream speed is still-water speed plus current; upstream speed is still-water speed minus current. What is the current in metres/second? Use 1000 metres=1 kilometre and 3600 seconds=1 hour.",
+      "probability": false,
+      "gold_fraction": "5/3",
+      "reference_expression": "(((((12/(30/60))-(12/(60/60)))/2)*1000)/3600)",
+      "generator_params": {
+        "distance_km": 12,
+        "downstream_minutes": 30,
+        "upstream_minutes": 60
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Infer latent current from two travel times",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Infer an unknown current by decomposing two observed velocities, rather than evaluating time from supplied net rates.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-units-01-02",
+      "family": "units",
+      "split": "confirmation",
+      "group_id": "fresh-v1-units-river_current_inference",
+      "template_id": "river_current_inference",
+      "template_index": 1,
+      "variant_index": 2,
+      "prompt": "A boat travels 15 kilometres downstream in 36 minutes, then the same distance upstream in 72 minutes. Its speed in still water and the river current are both unknown but constant. Downstream speed is still-water speed plus current; upstream speed is still-water speed minus current. What is the current in metres/second? Use 1000 metres=1 kilometre and 3600 seconds=1 hour.",
+      "probability": false,
+      "gold_fraction": "125/72",
+      "reference_expression": "(((((15/(36/60))-(15/(72/60)))/2)*1000)/3600)",
+      "generator_params": {
+        "distance_km": 15,
+        "downstream_minutes": 36,
+        "upstream_minutes": 72
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Infer latent current from two travel times",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Infer an unknown current by decomposing two observed velocities, rather than evaluating time from supplied net rates.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-units-02-01",
+      "family": "units",
+      "split": "confirmation",
+      "group_id": "fresh-v1-units-delayed_overtake",
+      "template_id": "delayed_overtake",
+      "template_index": 2,
+      "variant_index": 1,
+      "prompt": "A cyclist leaves a point at 24 km/h. Another leaves the same point 10 minutes later, travelling in the same direction at 36 km/h. Speeds remain constant. How many minutes after the second cyclist starts will the second catch the first?",
+      "probability": false,
+      "gold_fraction": "20",
+      "reference_expression": "((((24*10)/60)/(36-24))*60)",
+      "generator_params": {
+        "slow_kmh": 24,
+        "fast_kmh": 36,
+        "headstart_minutes": 10
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Catch-up time after a delayed departure",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty": {
+        "rationale": "A head-start distance and relative velocity jointly determine a time measured from the later start.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": [
+          "full-v1-units-staged_pump",
+          "full-v1-units-two_inflows_and_drain"
+        ]
+      }
+    },
+    {
+      "id": "fresh-v1-units-02-02",
+      "family": "units",
+      "split": "confirmation",
+      "group_id": "fresh-v1-units-delayed_overtake",
+      "template_id": "delayed_overtake",
+      "template_index": 2,
+      "variant_index": 2,
+      "prompt": "A cyclist leaves a point at 30 km/h. Another leaves the same point 15 minutes later, travelling in the same direction at 48 km/h. Speeds remain constant. How many minutes after the second cyclist starts will the second catch the first?",
+      "probability": false,
+      "gold_fraction": "25",
+      "reference_expression": "((((30*15)/60)/(48-30))*60)",
+      "generator_params": {
+        "slow_kmh": 30,
+        "fast_kmh": 48,
+        "headstart_minutes": 15
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Catch-up time after a delayed departure",
+      "required_operations": [
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty": {
+        "rationale": "A head-start distance and relative velocity jointly determine a time measured from the later start.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": [
+          "full-v1-units-staged_pump",
+          "full-v1-units-two_inflows_and_drain"
+        ]
+      }
+    },
+    {
+      "id": "fresh-v1-units-03-01",
+      "family": "units",
+      "split": "confirmation",
+      "group_id": "fresh-v1-units-train_bridge",
+      "template_id": "train_bridge",
+      "template_index": 3,
+      "variant_index": 1,
+      "prompt": "A 120-metre train travels at a constant 54 km/h across a 180-metre bridge. From the instant its front reaches the near end, how many seconds until its rear clears the far end? Use 1000 metres=1 kilometre and 3600 seconds=1 hour.",
+      "probability": false,
+      "gold_fraction": "20",
+      "reference_expression": "((120+180)/((54*1000)/3600))",
+      "generator_params": {
+        "train_metres": 120,
+        "bridge_metres": 180,
+        "speed_kmh": 54
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Complete bridge clearance of an extended object",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Two lengths determine full clearance, unlike point-object distance from a given duration.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-units-03-02",
+      "family": "units",
+      "split": "confirmation",
+      "group_id": "fresh-v1-units-train_bridge",
+      "template_id": "train_bridge",
+      "template_index": 3,
+      "variant_index": 2,
+      "prompt": "A 150-metre train travels at a constant 72 km/h across a 240-metre bridge. From the instant its front reaches the near end, how many seconds until its rear clears the far end? Use 1000 metres=1 kilometre and 3600 seconds=1 hour.",
+      "probability": false,
+      "gold_fraction": "39/2",
+      "reference_expression": "((150+240)/((72*1000)/3600))",
+      "generator_params": {
+        "train_metres": 150,
+        "bridge_metres": 240,
+        "speed_kmh": 72
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Complete bridge clearance of an extended object",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Two lengths determine full clearance, unlike point-object distance from a given duration.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-units-04-01",
+      "family": "units",
+      "split": "confirmation",
+      "group_id": "fresh-v1-units-alternating_rate_cycle",
+      "template_id": "alternating_rate_cycle",
+      "template_index": 4,
+      "variant_index": 1,
+      "prompt": "An empty tank is filled by alternating pumps: A runs alone for one minute, then B alone for one minute, repeating this order without gaps. A delivers 10 millilitres/second and B delivers 1 litres/minute. Starting with A, how many minutes until the tank first contains 7/2 litres? There is no drain. Use 1000 millilitres=1 litre.",
+      "probability": false,
+      "gold_fraction": "9/2",
+      "reference_expression": "(4+(((7/2)-(2*(((10*60)/1000)+1)))/((10*60)/1000)))",
+      "generator_params": {
+        "pump_a_ml_per_second": 10,
+        "pump_b_litres_per_minute": 1,
+        "target_litres": "7/2",
+        "switch_minutes": 1
+      },
+      "difficulty": "hard",
+      "structural_signature": "Threshold time under repeating alternating pumps",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "A repeating rate schedule and partial final cycle replace a single rate or one fixed stage change.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-units-04-02",
+      "family": "units",
+      "split": "confirmation",
+      "group_id": "fresh-v1-units-alternating_rate_cycle",
+      "template_id": "alternating_rate_cycle",
+      "template_index": 4,
+      "variant_index": 2,
+      "prompt": "An empty tank is filled by alternating pumps: A runs alone for one minute, then B alone for one minute, repeating this order without gaps. A delivers 15 millilitres/second and B delivers 2 litres/minute. Starting with A, how many minutes until the tank first contains 32/5 litres? There is no drain. Use 1000 millilitres=1 litre.",
+      "probability": false,
+      "gold_fraction": "14/3",
+      "reference_expression": "(4+(((32/5)-(2*(((15*60)/1000)+2)))/((15*60)/1000)))",
+      "generator_params": {
+        "pump_a_ml_per_second": 15,
+        "pump_b_litres_per_minute": 2,
+        "target_litres": "32/5",
+        "switch_minutes": 1
+      },
+      "difficulty": "hard",
+      "structural_signature": "Threshold time under repeating alternating pumps",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication",
+        "subtraction"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "A repeating rate schedule and partial final cycle replace a single rate or one fixed stage change.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-units-05-01",
+      "family": "units",
+      "split": "confirmation",
+      "group_id": "fresh-v1-units-two_stage_bottleneck",
+      "template_id": "two_stage_bottleneck",
+      "template_index": 5,
+      "variant_index": 1,
+      "prompt": "A continuous two-stage production line is already in steady state with sufficient work in progress; ignore start-up and end delays. Every item passes through A then B. A can process 90 items/hour; B can process 2 items/minute. Throughput is limited by the slower stage. After both stages, fraction 4/5 pass final inspection. How many passing items are produced in 20 minutes?",
+      "probability": false,
+      "gold_fraction": "24",
+      "reference_expression": "(((90/60)*20)*(4/5))",
+      "generator_params": {
+        "stage_a_items_per_hour": 90,
+        "stage_b_items_per_minute": 2,
+        "duration_minutes": 20,
+        "final_yield": "4/5"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Steady-state bottleneck and final yield",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Serial stage capacities constrain flow by the bottleneck, not addition of parallel inflows/workers.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-units-05-02",
+      "family": "units",
+      "split": "confirmation",
+      "group_id": "fresh-v1-units-two_stage_bottleneck",
+      "template_id": "two_stage_bottleneck",
+      "template_index": 5,
+      "variant_index": 2,
+      "prompt": "A continuous two-stage production line is already in steady state with sufficient work in progress; ignore start-up and end delays. Every item passes through A then B. A can process 240 items/hour; B can process 3 items/minute. Throughput is limited by the slower stage. After both stages, fraction 9/10 pass final inspection. How many passing items are produced in 30 minutes?",
+      "probability": false,
+      "gold_fraction": "81",
+      "reference_expression": "((3*30)*(9/10))",
+      "generator_params": {
+        "stage_a_items_per_hour": 240,
+        "stage_b_items_per_minute": 3,
+        "duration_minutes": 30,
+        "final_yield": "9/10"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Steady-state bottleneck and final yield",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Serial stage capacities constrain flow by the bottleneck, not addition of parallel inflows/workers.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-units-06-01",
+      "family": "units",
+      "split": "confirmation",
+      "group_id": "fresh-v1-units-parallel_resistance",
+      "template_id": "parallel_resistance",
+      "template_index": 6,
+      "variant_index": 1,
+      "prompt": "Two resistors of 6 ohms and 3 ohms are connected in parallel. Their equivalent resistance R is defined by 1/R=1/6+1/3. What is R in ohms?",
+      "probability": false,
+      "gold_fraction": "2",
+      "reference_expression": "(1/((1/6)+(1/3)))",
+      "generator_params": {
+        "resistance_1_ohms": 6,
+        "resistance_2_ohms": 3
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Equivalent resistance of parallel paths",
+      "required_operations": [
+        "addition",
+        "division"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Reciprocal physical capacities combine, unlike additive pump or worker rates; governing law is supplied.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-units-06-02",
+      "family": "units",
+      "split": "confirmation",
+      "group_id": "fresh-v1-units-parallel_resistance",
+      "template_id": "parallel_resistance",
+      "template_index": 6,
+      "variant_index": 2,
+      "prompt": "Two resistors of 9 ohms and 6 ohms are connected in parallel. Their equivalent resistance R is defined by 1/R=1/9+1/6. What is R in ohms?",
+      "probability": false,
+      "gold_fraction": "18/5",
+      "reference_expression": "(1/((1/9)+(1/6)))",
+      "generator_params": {
+        "resistance_1_ohms": 9,
+        "resistance_2_ohms": 6
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Equivalent resistance of parallel paths",
+      "required_operations": [
+        "addition",
+        "division"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Reciprocal physical capacities combine, unlike additive pump or worker rates; governing law is supplied.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-units-07-01",
+      "family": "units",
+      "split": "confirmation",
+      "group_id": "fresh-v1-units-divided_application",
+      "template_id": "divided_application",
+      "template_index": 7,
+      "variant_index": 1,
+      "prompt": "A coating protocol applies 12 milligrams of additive per kilogram of substrate per day, split equally into 3 applications. There are 24000 grams of substrate. The stock contains 6 milligrams of additive per millilitre. How many millilitres of stock are needed for one application? Use 1000 grams=1 kilogram.",
+      "probability": false,
+      "gold_fraction": "16",
+      "reference_expression": "((((24000/1000)*12)/3)/6)",
+      "generator_params": {
+        "substrate_grams": 24000,
+        "additive_mg_per_kg_per_day": 12,
+        "applications_per_day": 3,
+        "stock_mg_per_ml": 6
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Mass-normalized daily additive split across applications",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "A mass-normalized rate, daily split and stock concentration require a new dimensional composition.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-units-07-02",
+      "family": "units",
+      "split": "confirmation",
+      "group_id": "fresh-v1-units-divided_application",
+      "template_id": "divided_application",
+      "template_index": 7,
+      "variant_index": 2,
+      "prompt": "A coating protocol applies 18 milligrams of additive per kilogram of substrate per day, split equally into 4 applications. There are 30000 grams of substrate. The stock contains 9 milligrams of additive per millilitre. How many millilitres of stock are needed for one application? Use 1000 grams=1 kilogram.",
+      "probability": false,
+      "gold_fraction": "15",
+      "reference_expression": "((((30000/1000)*18)/4)/9)",
+      "generator_params": {
+        "substrate_grams": 30000,
+        "additive_mg_per_kg_per_day": 18,
+        "applications_per_day": 4,
+        "stock_mg_per_ml": 9
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Mass-normalized daily additive split across applications",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "A mass-normalized rate, daily split and stock concentration require a new dimensional composition.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-units-08-01",
+      "family": "units",
+      "split": "confirmation",
+      "group_id": "fresh-v1-units-rain_collection",
+      "template_id": "rain_collection",
+      "template_index": 8,
+      "variant_index": 1,
+      "prompt": "A horizontal rectangular roof is 8 metres wide and 12 metres long. Rainfall is 5 millimetres deep. A system captures fraction 4/5 of the rain landing on the roof, with no other loss. How many litres are collected? Use 1000 millimetres=1 metre and 1000 litres=1 cubic metre.",
+      "probability": false,
+      "gold_fraction": "384",
+      "reference_expression": "((((8*12)*(5/1000))*1000)*(4/5))",
+      "generator_params": {
+        "width_metres": 8,
+        "length_metres": 12,
+        "rain_millimetres": 5,
+        "capture_fraction": "4/5"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Collected volume from area, depth and efficiency",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty": {
+        "rationale": "Area times rainfall depth yields captured volume; old tasks did not combine geometry with volume/yield.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": [
+          "full-v1-units-area_cm_to_m",
+          "full-v1-units-density_mass"
+        ]
+      }
+    },
+    {
+      "id": "fresh-v1-units-08-02",
+      "family": "units",
+      "split": "confirmation",
+      "group_id": "fresh-v1-units-rain_collection",
+      "template_id": "rain_collection",
+      "template_index": 8,
+      "variant_index": 2,
+      "prompt": "A horizontal rectangular roof is 10 metres wide and 15 metres long. Rainfall is 7 millimetres deep. A system captures fraction 9/10 of the rain landing on the roof, with no other loss. How many litres are collected? Use 1000 millimetres=1 metre and 1000 litres=1 cubic metre.",
+      "probability": false,
+      "gold_fraction": "945",
+      "reference_expression": "((((10*15)*(7/1000))*1000)*(9/10))",
+      "generator_params": {
+        "width_metres": 10,
+        "length_metres": 15,
+        "rain_millimetres": 7,
+        "capture_fraction": "9/10"
+      },
+      "difficulty": "moderate",
+      "structural_signature": "Collected volume from area, depth and efficiency",
+      "required_operations": [
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "close_transfer",
+      "novelty": {
+        "rationale": "Area times rainfall depth yields captured volume; old tasks did not combine geometry with volume/yield.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": [
+          "full-v1-units-area_cm_to_m",
+          "full-v1-units-density_mass"
+        ]
+      }
+    },
+    {
+      "id": "fresh-v1-units-09-01",
+      "family": "units",
+      "split": "confirmation",
+      "group_id": "fresh-v1-units-heat_equilibrium",
+      "template_id": "heat_equilibrium",
+      "template_index": 9,
+      "variant_index": 1,
+      "prompt": "Two materials of masses 2 kg and 3 kg start at 80 C and 20 C. Their specific heat capacities are 2 and 4 kJ/(kg*C). They reach a common temperature with no heat loss or phase change. Heat for a temperature change is mass times specific heat capacity times temperature change. What is the final temperature in C?",
+      "probability": false,
+      "gold_fraction": "35",
+      "reference_expression": "((((2*2)*80)+((3*4)*20))/((2*2)+(3*4)))",
+      "generator_params": {
+        "mass_1_kg": 2,
+        "mass_2_kg": 3,
+        "heat_capacity_1": 2,
+        "heat_capacity_2": 4,
+        "temperature_1_c": 80,
+        "temperature_2_c": 20
+      },
+      "difficulty": "hard",
+      "structural_signature": "Equilibrium temperature with unequal heat capacities",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Energy conservation uses mass times material-specific heat capacities, unlike equal-component concentration mixtures.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-units-09-02",
+      "family": "units",
+      "split": "confirmation",
+      "group_id": "fresh-v1-units-heat_equilibrium",
+      "template_id": "heat_equilibrium",
+      "template_index": 9,
+      "variant_index": 2,
+      "prompt": "Two materials of masses 3 kg and 4 kg start at 70 C and 25 C. Their specific heat capacities are 3 and 3 kJ/(kg*C). They reach a common temperature with no heat loss or phase change. Heat for a temperature change is mass times specific heat capacity times temperature change. What is the final temperature in C?",
+      "probability": false,
+      "gold_fraction": "310/7",
+      "reference_expression": "((((3*3)*70)+((4*3)*25))/((3*3)+(4*3)))",
+      "generator_params": {
+        "mass_1_kg": 3,
+        "mass_2_kg": 4,
+        "heat_capacity_1": 3,
+        "heat_capacity_2": 3,
+        "temperature_1_c": 70,
+        "temperature_2_c": 25
+      },
+      "difficulty": "hard",
+      "structural_signature": "Equilibrium temperature with unequal heat capacities",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "Energy conservation uses mass times material-specific heat capacities, unlike equal-component concentration mixtures.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-units-10-01",
+      "family": "units",
+      "split": "confirmation",
+      "group_id": "fresh-v1-units-gas_state",
+      "template_id": "gas_state",
+      "template_index": 10,
+      "variant_index": 1,
+      "prompt": "A fixed amount of ideal gas has pressure 100 kPa, volume 3 litres and temperature 20 C. Its final volume is 2 litres and temperature 50 C. For this process pressure times volume divided by absolute temperature is constant; absolute temperature in kelvin is C+273.15. What is the final pressure in kPa?",
+      "probability": false,
+      "gold_fraction": "969450/5863",
+      "reference_expression": "(((100*3)*(50+(5463/20)))/(2*(20+(5463/20))))",
+      "generator_params": {
+        "initial_pressure_kpa": 100,
+        "initial_volume_litres": 3,
+        "initial_temperature_c": 20,
+        "final_volume_litres": 2,
+        "final_temperature_c": 50,
+        "kelvin_offset": "5463/20"
+      },
+      "difficulty": "hard",
+      "structural_signature": "State change with absolute-temperature conversion",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "A pressure-volume-temperature invariant requires absolute temperatures, a new physical dependency.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    },
+    {
+      "id": "fresh-v1-units-10-02",
+      "family": "units",
+      "split": "confirmation",
+      "group_id": "fresh-v1-units-gas_state",
+      "template_id": "gas_state",
+      "template_index": 10,
+      "variant_index": 2,
+      "prompt": "A fixed amount of ideal gas has pressure 120 kPa, volume 4 litres and temperature 25 C. Its final volume is 3 litres and temperature 60 C. For this process pressure times volume divided by absolute temperature is constant; absolute temperature in kelvin is C+273.15. What is the final pressure in kPa?",
+      "probability": false,
+      "gold_fraction": "1066080/5963",
+      "reference_expression": "(((120*4)*(60+(5463/20)))/(3*(25+(5463/20))))",
+      "generator_params": {
+        "initial_pressure_kpa": 120,
+        "initial_volume_litres": 4,
+        "initial_temperature_c": 25,
+        "final_volume_litres": 3,
+        "final_temperature_c": 60,
+        "kelvin_offset": "5463/20"
+      },
+      "difficulty": "hard",
+      "structural_signature": "State change with absolute-temperature conversion",
+      "required_operations": [
+        "addition",
+        "division",
+        "multiplication"
+      ],
+      "novelty_class": "distinct_dependency",
+      "novelty": {
+        "rationale": "A pressure-volume-temperature invariant requires absolute temperatures, a new physical dependency.",
+        "scope": "new_declared_template_relative_to_inspected_repository_bank",
+        "related_old_group_ids": []
+      }
+    }
+  ]
+}

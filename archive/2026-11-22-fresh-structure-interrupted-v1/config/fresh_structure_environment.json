@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "environment_id": "fresh-structure-windows26300-ollama0.40.17-v1",
+  "model": "llama3.2:3b",
+  "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+  "ollama_version": "0.40.17",
+  "hardware_snapshot": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "architecture": "AMD64",
+    "cpu_count": 16,
+    "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "memory_bytes": 33514393600,
+    "hostname_sha256": "05923234c2ba44a773036d74cefb6f4b01c6daa0186e82d6d0403796207c232d",
+    "nvidia_gpu_and_driver": "NVIDIA GeForce RTX 4070 SUPER, 12282 MiB, 621.24"
+  },
+  "baseline_environment_path": "config/token_budget_replication_environment.json",
+  "baseline_environment_sha256": "38f7c71b75179dd49aa33956eee28a617eb3501a572d72e86a8e88a65c8d6ea3",
+  "scope": "prospectively pinned fresh-template study adopting the completed replication runtime; no new model/runtime/hardware change",
+  "reference": "archive/2026-11-21-token-budget-replication-v1/results/token-budget-replication/windows-v1/panel-02/run-manifest.json"
+}

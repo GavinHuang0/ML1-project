@@ -1,0 +1,2904 @@
+{
+  "R8_accumulated_boundary_check": {
+    "exact_count_bootstrap_metric": {
+      "draws": 2000,
+      "estimate": -0.06875,
+      "estimate_fraction": "-11/160",
+      "interval_95": [
+        -0.1375,
+        0.0
+      ],
+      "interval_95_fractions": [
+        "-11/80",
+        "0"
+      ],
+      "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+      "interval_strictly_negative": false,
+      "interval_strictly_positive": false
+    },
+    "frozen_float_metric": {
+      "estimate": -0.06874999999999998,
+      "interval_95": [
+        -0.1375,
+        -2.7755575615628914e-17
+      ],
+      "total_bootstrap_draws": 2000,
+      "valid_bootstrap_draws": 2000
+    },
+    "interpretation": "An interval endpoint equal to zero is not strict superiority; binary-float residue must not turn this secondary result into a positive significance claim."
+  },
+  "R8_exact_endpoint_verification": [
+    {
+      "contrast": "communication_minus_self_revision",
+      "exact_count_bootstrap_metric": {
+        "draws": 2000,
+        "estimate": -0.0125,
+        "estimate_fraction": "-1/80",
+        "interval_95": [
+          -0.06875,
+          0.0375
+        ],
+        "interval_95_fractions": [
+          "-11/160",
+          "3/80"
+        ],
+        "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+        "interval_strictly_negative": false,
+        "interval_strictly_positive": false
+      },
+      "frozen_float_metric": {
+        "estimate": -0.012499999999999983,
+        "interval_95": [
+          -0.06874999999999999,
+          0.037500000000000006
+        ],
+        "total_bootstrap_draws": 2000,
+        "valid_bootstrap_draws": 2000
+      },
+      "role": "exact_arithmetic_verification_of_saved_endpoint_not_new_primary",
+      "round": 8,
+      "voter": "current_round"
+    },
+    {
+      "contrast": "communication_minus_self_revision",
+      "exact_count_bootstrap_metric": {
+        "draws": 2000,
+        "estimate": -0.06875,
+        "estimate_fraction": "-11/160",
+        "interval_95": [
+          -0.1375,
+          0.0
+        ],
+        "interval_95_fractions": [
+          "-11/80",
+          "0"
+        ],
+        "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+        "interval_strictly_negative": false,
+        "interval_strictly_positive": false
+      },
+      "frozen_float_metric": {
+        "estimate": -0.06874999999999998,
+        "interval_95": [
+          -0.1375,
+          -2.7755575615628914e-17
+        ],
+        "total_bootstrap_draws": 2000,
+        "valid_bootstrap_draws": 2000
+      },
+      "role": "exact_arithmetic_verification_of_saved_endpoint_not_new_primary",
+      "round": 8,
+      "voter": "accumulated"
+    }
+  ],
+  "aggregation_interactions": [
+    {
+      "contrast": "communication_minus_self_accumulated_minus_current",
+      "metric": {
+        "draws": 2000,
+        "estimate": -0.00625,
+        "estimate_fraction": "-1/160",
+        "interval_95": [
+          -0.03125,
+          0.01875
+        ],
+        "interval_95_fractions": [
+          "-1/32",
+          "3/160"
+        ],
+        "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+        "interval_strictly_negative": false,
+        "interval_strictly_positive": false
+      },
+      "role": "posthoc_secondary_aggregation_interaction",
+      "round": 1
+    },
+    {
+      "contrast": "communication_minus_self_accumulated_minus_current",
+      "metric": {
+        "draws": 2000,
+        "estimate": -0.03125,
+        "estimate_fraction": "-1/32",
+        "interval_95": [
+          -0.06875,
+          0.0
+        ],
+        "interval_95_fractions": [
+          "-11/160",
+          "0"
+        ],
+        "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+        "interval_strictly_negative": false,
+        "interval_strictly_positive": false
+      },
+      "role": "posthoc_secondary_aggregation_interaction",
+      "round": 2
+    },
+    {
+      "contrast": "communication_minus_self_accumulated_minus_current",
+      "metric": {
+        "draws": 2000,
+        "estimate": -0.00625,
+        "estimate_fraction": "-1/160",
+        "interval_95": [
+          -0.05,
+          0.0375
+        ],
+        "interval_95_fractions": [
+          "-1/20",
+          "3/80"
+        ],
+        "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+        "interval_strictly_negative": false,
+        "interval_strictly_positive": false
+      },
+      "role": "posthoc_secondary_aggregation_interaction",
+      "round": 3
+    },
+    {
+      "contrast": "communication_minus_self_accumulated_minus_current",
+      "metric": {
+        "draws": 2000,
+        "estimate": -0.01875,
+        "estimate_fraction": "-3/160",
+        "interval_95": [
+          -0.05625,
+          0.01875
+        ],
+        "interval_95_fractions": [
+          "-9/160",
+          "3/160"
+        ],
+        "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+        "interval_strictly_negative": false,
+        "interval_strictly_positive": false
+      },
+      "role": "posthoc_secondary_aggregation_interaction",
+      "round": 4
+    },
+    {
+      "contrast": "communication_minus_self_accumulated_minus_current",
+      "metric": {
+        "draws": 2000,
+        "estimate": -0.01875,
+        "estimate_fraction": "-3/160",
+        "interval_95": [
+          -0.06875,
+          0.03125
+        ],
+        "interval_95_fractions": [
+          "-11/160",
+          "1/32"
+        ],
+        "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+        "interval_strictly_negative": false,
+        "interval_strictly_positive": false
+      },
+      "role": "posthoc_secondary_aggregation_interaction",
+      "round": 5
+    },
+    {
+      "contrast": "communication_minus_self_accumulated_minus_current",
+      "metric": {
+        "draws": 2000,
+        "estimate": -0.0375,
+        "estimate_fraction": "-3/80",
+        "interval_95": [
+          -0.1,
+          0.01875
+        ],
+        "interval_95_fractions": [
+          "-1/10",
+          "3/160"
+        ],
+        "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+        "interval_strictly_negative": false,
+        "interval_strictly_positive": false
+      },
+      "role": "posthoc_secondary_aggregation_interaction",
+      "round": 6
+    },
+    {
+      "contrast": "communication_minus_self_accumulated_minus_current",
+      "metric": {
+        "draws": 2000,
+        "estimate": -0.025,
+        "estimate_fraction": "-1/40",
+        "interval_95": [
+          -0.0875,
+          0.03125
+        ],
+        "interval_95_fractions": [
+          "-7/80",
+          "1/32"
+        ],
+        "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+        "interval_strictly_negative": false,
+        "interval_strictly_positive": false
+      },
+      "role": "posthoc_secondary_aggregation_interaction",
+      "round": 7
+    },
+    {
+      "contrast": "communication_minus_self_accumulated_minus_current",
+      "metric": {
+        "draws": 2000,
+        "estimate": -0.05625,
+        "estimate_fraction": "-9/160",
+        "interval_95": [
+          -0.125,
+          0.0125
+        ],
+        "interval_95_fractions": [
+          "-1/8",
+          "1/80"
+        ],
+        "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+        "interval_strictly_negative": false,
+        "interval_strictly_positive": false
+      },
+      "role": "posthoc_secondary_aggregation_interaction",
+      "round": 8
+    }
+  ],
+  "confirmation_groups": 40,
+  "confirmation_questions": 80,
+  "cost_accounting": {
+    "interpretation": "Measured returned-call costs exclude the aborted request; exact absolute token/time cost remains incomplete. The retained unknown request belongs to shared R0 and is logically charged equally to both policies, so its additive cost cancels in communication-minus-self time and equal-lambda utility contrasts under the declared common-initialization convention; this does not recover absolute totals.",
+    "unknown_request_count": 1,
+    "unknown_shared_initial_request": [
+      {
+        "active_call": {
+          "agent_id": 3,
+          "arm": "shared",
+          "call_index": 18108,
+          "panel_id": "panel-02",
+          "question_id": "long-v1-algebra-07-02",
+          "round": 0
+        },
+        "cost": "unknown unreturned request may have executed; excluded from durable token/time sums",
+        "explicit_resume": true,
+        "resumed_at": "2026-11-23T23:11:32.116033+00:00"
+      }
+    ],
+    "unknown_work_is_common_initialization": true,
+    "warm_policy_cost_accounting_complete": false
+  },
+  "depth_contrasts": [
+    {
+      "arm": "communication",
+      "contrast": "R8_minus_R2",
+      "metric": {
+        "draws": 2000,
+        "estimate": -0.01875,
+        "estimate_fraction": "-3/160",
+        "interval_95": [
+          -0.075,
+          0.03125
+        ],
+        "interval_95_fractions": [
+          "-3/40",
+          "1/32"
+        ],
+        "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+        "interval_strictly_negative": false,
+        "interval_strictly_positive": false
+      },
+      "role": "posthoc_secondary_depth_contrast",
+      "voter": "current_round"
+    },
+    {
+      "arm": "communication",
+      "contrast": "R8_minus_R3",
+      "metric": {
+        "draws": 2000,
+        "estimate": 0.0,
+        "estimate_fraction": "0",
+        "interval_95": [
+          -0.05,
+          0.04375
+        ],
+        "interval_95_fractions": [
+          "-1/20",
+          "7/160"
+        ],
+        "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+        "interval_strictly_negative": false,
+        "interval_strictly_positive": false
+      },
+      "role": "posthoc_secondary_depth_contrast",
+      "voter": "current_round"
+    },
+    {
+      "arm": "communication",
+      "contrast": "R8_minus_R2",
+      "metric": {
+        "draws": 2000,
+        "estimate": 0.01875,
+        "estimate_fraction": "3/160",
+        "interval_95": [
+          -0.01875,
+          0.0625
+        ],
+        "interval_95_fractions": [
+          "-3/160",
+          "1/16"
+        ],
+        "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+        "interval_strictly_negative": false,
+        "interval_strictly_positive": false
+      },
+      "role": "posthoc_secondary_depth_contrast",
+      "voter": "accumulated"
+    },
+    {
+      "arm": "communication",
+      "contrast": "R8_minus_R3",
+      "metric": {
+        "draws": 2000,
+        "estimate": 0.0125,
+        "estimate_fraction": "1/80",
+        "interval_95": [
+          -0.01875,
+          0.05
+        ],
+        "interval_95_fractions": [
+          "-3/160",
+          "1/20"
+        ],
+        "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+        "interval_strictly_negative": false,
+        "interval_strictly_positive": false
+      },
+      "role": "posthoc_secondary_depth_contrast",
+      "voter": "accumulated"
+    },
+    {
+      "arm": "self_revision",
+      "contrast": "R8_minus_R2",
+      "metric": {
+        "draws": 2000,
+        "estimate": 0.03125,
+        "estimate_fraction": "1/32",
+        "interval_95": [
+          -0.01875,
+          0.0875
+        ],
+        "interval_95_fractions": [
+          "-3/160",
+          "7/80"
+        ],
+        "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+        "interval_strictly_negative": false,
+        "interval_strictly_positive": false
+      },
+      "role": "posthoc_secondary_depth_contrast",
+      "voter": "current_round"
+    },
+    {
+      "arm": "self_revision",
+      "contrast": "R8_minus_R3",
+      "metric": {
+        "draws": 2000,
+        "estimate": 0.0125,
+        "estimate_fraction": "1/80",
+        "interval_95": [
+          -0.0375,
+          0.06875
+        ],
+        "interval_95_fractions": [
+          "-3/80",
+          "11/160"
+        ],
+        "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+        "interval_strictly_negative": false,
+        "interval_strictly_positive": false
+      },
+      "role": "posthoc_secondary_depth_contrast",
+      "voter": "current_round"
+    },
+    {
+      "arm": "self_revision",
+      "contrast": "R8_minus_R2",
+      "metric": {
+        "draws": 2000,
+        "estimate": 0.09375,
+        "estimate_fraction": "3/32",
+        "interval_95": [
+          0.0375,
+          0.15625
+        ],
+        "interval_95_fractions": [
+          "3/80",
+          "5/32"
+        ],
+        "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+        "interval_strictly_negative": false,
+        "interval_strictly_positive": true
+      },
+      "role": "posthoc_secondary_depth_contrast",
+      "voter": "accumulated"
+    },
+    {
+      "arm": "self_revision",
+      "contrast": "R8_minus_R3",
+      "metric": {
+        "draws": 2000,
+        "estimate": 0.075,
+        "estimate_fraction": "3/40",
+        "interval_95": [
+          0.03125,
+          0.13125
+        ],
+        "interval_95_fractions": [
+          "1/32",
+          "21/160"
+        ],
+        "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+        "interval_strictly_negative": false,
+        "interval_strictly_positive": true
+      },
+      "role": "posthoc_secondary_depth_contrast",
+      "voter": "accumulated"
+    }
+  ],
+  "frozen_sources_or_results_modified": false,
+  "lambda_zero_exact_tie_audit": [
+    {
+      "arm": "communication",
+      "confirmation_outcomes": 160,
+      "exact_tie_diagnostic": {
+        "maximum_accuracy": 0.25,
+        "maximum_accuracy_fraction": "1/4",
+        "selected_round": 5,
+        "tied_maximum_rounds": [
+          5
+        ]
+      },
+      "frozen_locked_confirmation_correct": 22,
+      "frozen_locked_round": 5,
+      "frozen_locked_validation_accuracy_float": 0.25,
+      "penalty_pp_per_extra_second": 0,
+      "posthoc_exact_tie_confirmation_accuracy": 0.1375,
+      "posthoc_exact_tie_confirmation_correct": 22,
+      "role": "posthoc_illustration_only_saved_lock_and_primary_unchanged",
+      "round_differs_from_exact_fewer_round_rule": false,
+      "validation_round_counts": [
+        {
+          "correct": 15,
+          "outcomes": 80,
+          "round": 0
+        },
+        {
+          "correct": 18,
+          "outcomes": 80,
+          "round": 1
+        },
+        {
+          "correct": 18,
+          "outcomes": 80,
+          "round": 2
+        },
+        {
+          "correct": 15,
+          "outcomes": 80,
+          "round": 3
+        },
+        {
+          "correct": 17,
+          "outcomes": 80,
+          "round": 4
+        },
+        {
+          "correct": 20,
+          "outcomes": 80,
+          "round": 5
+        },
+        {
+          "correct": 17,
+          "outcomes": 80,
+          "round": 6
+        },
+        {
+          "correct": 17,
+          "outcomes": 80,
+          "round": 7
+        },
+        {
+          "correct": 19,
+          "outcomes": 80,
+          "round": 8
+        }
+      ],
+      "voter": "current_round"
+    },
+    {
+      "arm": "communication",
+      "confirmation_outcomes": 160,
+      "exact_tie_diagnostic": {
+        "maximum_accuracy": 0.2625,
+        "maximum_accuracy_fraction": "21/80",
+        "selected_round": 3,
+        "tied_maximum_rounds": [
+          3
+        ]
+      },
+      "frozen_locked_confirmation_correct": 26,
+      "frozen_locked_round": 3,
+      "frozen_locked_validation_accuracy_float": 0.2625,
+      "penalty_pp_per_extra_second": 0,
+      "posthoc_exact_tie_confirmation_accuracy": 0.1625,
+      "posthoc_exact_tie_confirmation_correct": 26,
+      "role": "posthoc_illustration_only_saved_lock_and_primary_unchanged",
+      "round_differs_from_exact_fewer_round_rule": false,
+      "validation_round_counts": [
+        {
+          "correct": 15,
+          "outcomes": 80,
+          "round": 0
+        },
+        {
+          "correct": 19,
+          "outcomes": 80,
+          "round": 1
+        },
+        {
+          "correct": 19,
+          "outcomes": 80,
+          "round": 2
+        },
+        {
+          "correct": 21,
+          "outcomes": 80,
+          "round": 3
+        },
+        {
+          "correct": 19,
+          "outcomes": 80,
+          "round": 4
+        },
+        {
+          "correct": 19,
+          "outcomes": 80,
+          "round": 5
+        },
+        {
+          "correct": 20,
+          "outcomes": 80,
+          "round": 6
+        },
+        {
+          "correct": 20,
+          "outcomes": 80,
+          "round": 7
+        },
+        {
+          "correct": 20,
+          "outcomes": 80,
+          "round": 8
+        }
+      ],
+      "voter": "accumulated"
+    },
+    {
+      "arm": "self_revision",
+      "confirmation_outcomes": 160,
+      "exact_tie_diagnostic": {
+        "maximum_accuracy": 0.2125,
+        "maximum_accuracy_fraction": "17/80",
+        "selected_round": 1,
+        "tied_maximum_rounds": [
+          1,
+          4,
+          6,
+          7
+        ]
+      },
+      "frozen_locked_confirmation_correct": 30,
+      "frozen_locked_round": 7,
+      "frozen_locked_validation_accuracy_float": 0.21250000000000002,
+      "penalty_pp_per_extra_second": 0,
+      "posthoc_exact_tie_confirmation_accuracy": 0.13125,
+      "posthoc_exact_tie_confirmation_correct": 21,
+      "role": "posthoc_illustration_only_saved_lock_and_primary_unchanged",
+      "round_differs_from_exact_fewer_round_rule": true,
+      "validation_round_counts": [
+        {
+          "correct": 15,
+          "outcomes": 80,
+          "round": 0
+        },
+        {
+          "correct": 17,
+          "outcomes": 80,
+          "round": 1
+        },
+        {
+          "correct": 16,
+          "outcomes": 80,
+          "round": 2
+        },
+        {
+          "correct": 14,
+          "outcomes": 80,
+          "round": 3
+        },
+        {
+          "correct": 17,
+          "outcomes": 80,
+          "round": 4
+        },
+        {
+          "correct": 16,
+          "outcomes": 80,
+          "round": 5
+        },
+        {
+          "correct": 17,
+          "outcomes": 80,
+          "round": 6
+        },
+        {
+          "correct": 17,
+          "outcomes": 80,
+          "round": 7
+        },
+        {
+          "correct": 14,
+          "outcomes": 80,
+          "round": 8
+        }
+      ],
+      "voter": "current_round"
+    },
+    {
+      "arm": "self_revision",
+      "confirmation_outcomes": 160,
+      "exact_tie_diagnostic": {
+        "maximum_accuracy": 0.3125,
+        "maximum_accuracy_fraction": "5/16",
+        "selected_round": 7,
+        "tied_maximum_rounds": [
+          7
+        ]
+      },
+      "frozen_locked_confirmation_correct": 36,
+      "frozen_locked_round": 7,
+      "frozen_locked_validation_accuracy_float": 0.3125,
+      "penalty_pp_per_extra_second": 0,
+      "posthoc_exact_tie_confirmation_accuracy": 0.225,
+      "posthoc_exact_tie_confirmation_correct": 36,
+      "role": "posthoc_illustration_only_saved_lock_and_primary_unchanged",
+      "round_differs_from_exact_fewer_round_rule": false,
+      "validation_round_counts": [
+        {
+          "correct": 15,
+          "outcomes": 80,
+          "round": 0
+        },
+        {
+          "correct": 19,
+          "outcomes": 80,
+          "round": 1
+        },
+        {
+          "correct": 18,
+          "outcomes": 80,
+          "round": 2
+        },
+        {
+          "correct": 19,
+          "outcomes": 80,
+          "round": 3
+        },
+        {
+          "correct": 22,
+          "outcomes": 80,
+          "round": 4
+        },
+        {
+          "correct": 22,
+          "outcomes": 80,
+          "round": 5
+        },
+        {
+          "correct": 22,
+          "outcomes": 80,
+          "round": 6
+        },
+        {
+          "correct": 25,
+          "outcomes": 80,
+          "round": 7
+        },
+        {
+          "correct": 24,
+          "outcomes": 80,
+          "round": 8
+        }
+      ],
+      "voter": "accumulated"
+    }
+  ],
+  "limitations": [
+    "The exact tie illustration is posthoc and does not replace saved locked policies or the current-round R8 primary.",
+    "R8-versus-early-round and aggregation interactions are additional exploratory contrasts with no multiplicity-adjusted confirmatory claim.",
+    "Novelty labels compare declared repository dependency structures, not unknown model pretraining exposure.",
+    "Group-bootstrap uncertainty is conditional on two observed seed panels and does not independently resample rounds or seeds."
+  ],
+  "model_calls": 0,
+  "novelty_strata": [
+    {
+      "R8_contrasts": [
+        {
+          "contrast": "communication_minus_self_revision",
+          "metric": {
+            "draws": 2000,
+            "estimate": -0.046875,
+            "estimate_fraction": "-3/64",
+            "interval_95": [
+              -0.11979166666666667,
+              0.026041666666666668
+            ],
+            "interval_95_fractions": [
+              "-23/192",
+              "5/192"
+            ],
+            "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+            "interval_strictly_negative": false,
+            "interval_strictly_positive": false
+          },
+          "round": 8,
+          "voter": "current_round"
+        },
+        {
+          "contrast": "communication_minus_self_revision",
+          "metric": {
+            "draws": 2000,
+            "estimate": -0.09375,
+            "estimate_fraction": "-3/32",
+            "interval_95": [
+              -0.234375,
+              0.03125
+            ],
+            "interval_95_fractions": [
+              "-15/64",
+              "1/32"
+            ],
+            "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+            "interval_strictly_negative": false,
+            "interval_strictly_positive": false
+          },
+          "round": 8,
+          "voter": "accumulated"
+        }
+      ],
+      "families": [
+        "algebra",
+        "evidence",
+        "reasoning",
+        "units"
+      ],
+      "groups": 14,
+      "novelty_class": "close_transfer",
+      "questions_per_panel": 28,
+      "rates": [
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 1,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 3,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 4,
+          "family_balanced_accuracy": 0.06770833333333333,
+          "family_balanced_accuracy_fraction": "13/192",
+          "outcomes": 56,
+          "raw_accuracy": 0.07142857142857142,
+          "round": 0,
+          "voter": "current_round"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 3,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 1,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 7,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 11,
+          "family_balanced_accuracy": 0.1875,
+          "family_balanced_accuracy_fraction": "3/16",
+          "outcomes": 56,
+          "raw_accuracy": 0.19642857142857142,
+          "round": 1,
+          "voter": "current_round"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 5,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 1,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 7,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 13,
+          "family_balanced_accuracy": 0.22916666666666666,
+          "family_balanced_accuracy_fraction": "11/48",
+          "outcomes": 56,
+          "raw_accuracy": 0.23214285714285715,
+          "round": 2,
+          "voter": "current_round"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 4,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 1,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 6,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 11,
+          "family_balanced_accuracy": 0.19270833333333334,
+          "family_balanced_accuracy_fraction": "37/192",
+          "outcomes": 56,
+          "raw_accuracy": 0.19642857142857142,
+          "round": 3,
+          "voter": "current_round"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 1,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 1,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 6,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 8,
+          "family_balanced_accuracy": 0.13020833333333334,
+          "family_balanced_accuracy_fraction": "25/192",
+          "outcomes": 56,
+          "raw_accuracy": 0.14285714285714285,
+          "round": 4,
+          "voter": "current_round"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 2,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 5,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 7,
+          "family_balanced_accuracy": 0.11979166666666667,
+          "family_balanced_accuracy_fraction": "23/192",
+          "outcomes": 56,
+          "raw_accuracy": 0.125,
+          "round": 5,
+          "voter": "current_round"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 3,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 1,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 6,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 10,
+          "family_balanced_accuracy": 0.171875,
+          "family_balanced_accuracy_fraction": "11/64",
+          "outcomes": 56,
+          "raw_accuracy": 0.17857142857142858,
+          "round": 6,
+          "voter": "current_round"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 3,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 1,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 6,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 10,
+          "family_balanced_accuracy": 0.171875,
+          "family_balanced_accuracy_fraction": "11/64",
+          "outcomes": 56,
+          "raw_accuracy": 0.17857142857142858,
+          "round": 7,
+          "voter": "current_round"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 2,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 1,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 6,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 9,
+          "family_balanced_accuracy": 0.15104166666666666,
+          "family_balanced_accuracy_fraction": "29/192",
+          "outcomes": 56,
+          "raw_accuracy": 0.16071428571428573,
+          "round": 8,
+          "voter": "current_round"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 1,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 3,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 4,
+          "family_balanced_accuracy": 0.06770833333333333,
+          "family_balanced_accuracy_fraction": "13/192",
+          "outcomes": 56,
+          "raw_accuracy": 0.07142857142857142,
+          "round": 0,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 3,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 1,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 7,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 11,
+          "family_balanced_accuracy": 0.1875,
+          "family_balanced_accuracy_fraction": "3/16",
+          "outcomes": 56,
+          "raw_accuracy": 0.19642857142857142,
+          "round": 1,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 4,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 1,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 7,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 12,
+          "family_balanced_accuracy": 0.20833333333333334,
+          "family_balanced_accuracy_fraction": "5/24",
+          "outcomes": 56,
+          "raw_accuracy": 0.21428571428571427,
+          "round": 2,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 3,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 1,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 7,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 11,
+          "family_balanced_accuracy": 0.1875,
+          "family_balanced_accuracy_fraction": "3/16",
+          "outcomes": 56,
+          "raw_accuracy": 0.19642857142857142,
+          "round": 3,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 3,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 1,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 6,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 10,
+          "family_balanced_accuracy": 0.171875,
+          "family_balanced_accuracy_fraction": "11/64",
+          "outcomes": 56,
+          "raw_accuracy": 0.17857142857142858,
+          "round": 4,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 4,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 1,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 6,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 11,
+          "family_balanced_accuracy": 0.19270833333333334,
+          "family_balanced_accuracy_fraction": "37/192",
+          "outcomes": 56,
+          "raw_accuracy": 0.19642857142857142,
+          "round": 5,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 4,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 6,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 10,
+          "family_balanced_accuracy": 0.17708333333333334,
+          "family_balanced_accuracy_fraction": "17/96",
+          "outcomes": 56,
+          "raw_accuracy": 0.17857142857142858,
+          "round": 6,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 4,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 6,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 10,
+          "family_balanced_accuracy": 0.17708333333333334,
+          "family_balanced_accuracy_fraction": "17/96",
+          "outcomes": 56,
+          "raw_accuracy": 0.17857142857142858,
+          "round": 7,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 4,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 1,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 6,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 11,
+          "family_balanced_accuracy": 0.19270833333333334,
+          "family_balanced_accuracy_fraction": "37/192",
+          "outcomes": 56,
+          "raw_accuracy": 0.19642857142857142,
+          "round": 8,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 1,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 3,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 4,
+          "family_balanced_accuracy": 0.06770833333333333,
+          "family_balanced_accuracy_fraction": "13/192",
+          "outcomes": 56,
+          "raw_accuracy": 0.07142857142857142,
+          "round": 0,
+          "voter": "current_round"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 2,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 4,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 6,
+          "family_balanced_accuracy": 0.10416666666666667,
+          "family_balanced_accuracy_fraction": "5/48",
+          "outcomes": 56,
+          "raw_accuracy": 0.10714285714285714,
+          "round": 1,
+          "voter": "current_round"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 3,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 5,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 8,
+          "family_balanced_accuracy": 0.140625,
+          "family_balanced_accuracy_fraction": "9/64",
+          "outcomes": 56,
+          "raw_accuracy": 0.14285714285714285,
+          "round": 2,
+          "voter": "current_round"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 4,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 6,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 10,
+          "family_balanced_accuracy": 0.17708333333333334,
+          "family_balanced_accuracy_fraction": "17/96",
+          "outcomes": 56,
+          "raw_accuracy": 0.17857142857142858,
+          "round": 3,
+          "voter": "current_round"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 3,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 6,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 9,
+          "family_balanced_accuracy": 0.15625,
+          "family_balanced_accuracy_fraction": "5/32",
+          "outcomes": 56,
+          "raw_accuracy": 0.16071428571428573,
+          "round": 4,
+          "voter": "current_round"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 3,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 7,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 10,
+          "family_balanced_accuracy": 0.171875,
+          "family_balanced_accuracy_fraction": "11/64",
+          "outcomes": 56,
+          "raw_accuracy": 0.17857142857142858,
+          "round": 5,
+          "voter": "current_round"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 5,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 6,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 11,
+          "family_balanced_accuracy": 0.19791666666666666,
+          "family_balanced_accuracy_fraction": "19/96",
+          "outcomes": 56,
+          "raw_accuracy": 0.19642857142857142,
+          "round": 6,
+          "voter": "current_round"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 5,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 7,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 12,
+          "family_balanced_accuracy": 0.21354166666666666,
+          "family_balanced_accuracy_fraction": "41/192",
+          "outcomes": 56,
+          "raw_accuracy": 0.21428571428571427,
+          "round": 7,
+          "voter": "current_round"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 5,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 6,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 11,
+          "family_balanced_accuracy": 0.19791666666666666,
+          "family_balanced_accuracy_fraction": "19/96",
+          "outcomes": 56,
+          "raw_accuracy": 0.19642857142857142,
+          "round": 8,
+          "voter": "current_round"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 1,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 3,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 4,
+          "family_balanced_accuracy": 0.06770833333333333,
+          "family_balanced_accuracy_fraction": "13/192",
+          "outcomes": 56,
+          "raw_accuracy": 0.07142857142857142,
+          "round": 0,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 3,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 4,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 7,
+          "family_balanced_accuracy": 0.125,
+          "family_balanced_accuracy_fraction": "1/8",
+          "outcomes": 56,
+          "raw_accuracy": 0.125,
+          "round": 1,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 3,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 4,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 7,
+          "family_balanced_accuracy": 0.125,
+          "family_balanced_accuracy_fraction": "1/8",
+          "outcomes": 56,
+          "raw_accuracy": 0.125,
+          "round": 2,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 4,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 6,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 10,
+          "family_balanced_accuracy": 0.17708333333333334,
+          "family_balanced_accuracy_fraction": "17/96",
+          "outcomes": 56,
+          "raw_accuracy": 0.17857142857142858,
+          "round": 3,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 4,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 7,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 11,
+          "family_balanced_accuracy": 0.19270833333333334,
+          "family_balanced_accuracy_fraction": "37/192",
+          "outcomes": 56,
+          "raw_accuracy": 0.19642857142857142,
+          "round": 4,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 5,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 7,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 12,
+          "family_balanced_accuracy": 0.21354166666666666,
+          "family_balanced_accuracy_fraction": "41/192",
+          "outcomes": 56,
+          "raw_accuracy": 0.21428571428571427,
+          "round": 5,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 4,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 8,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 12,
+          "family_balanced_accuracy": 0.20833333333333334,
+          "family_balanced_accuracy_fraction": "5/24",
+          "outcomes": 56,
+          "raw_accuracy": 0.21428571428571427,
+          "round": 6,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 6,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 9,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 15,
+          "family_balanced_accuracy": 0.265625,
+          "family_balanced_accuracy_fraction": "17/64",
+          "outcomes": 56,
+          "raw_accuracy": 0.26785714285714285,
+          "round": 7,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 7,
+              "outcomes": 12
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 12
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 16
+            },
+            "units": {
+              "correct": 9,
+              "outcomes": 16
+            }
+          },
+          "correct_outcomes": 16,
+          "family_balanced_accuracy": 0.2864583333333333,
+          "family_balanced_accuracy_fraction": "55/192",
+          "outcomes": 56,
+          "raw_accuracy": 0.2857142857142857,
+          "round": 8,
+          "voter": "accumulated"
+        }
+      ],
+      "role": "posthoc_descriptive_stratum_no_question_excluded_from_primary"
+    },
+    {
+      "R8_contrasts": [
+        {
+          "contrast": "communication_minus_self_revision",
+          "metric": {
+            "draws": 2000,
+            "estimate": 0.004464285714285714,
+            "estimate_fraction": "1/224",
+            "interval_95": [
+              -0.05952380952380952,
+              0.06696428571428571
+            ],
+            "interval_95_fractions": [
+              "-5/84",
+              "15/224"
+            ],
+            "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+            "interval_strictly_negative": false,
+            "interval_strictly_positive": false
+          },
+          "round": 8,
+          "voter": "current_round"
+        },
+        {
+          "contrast": "communication_minus_self_revision",
+          "metric": {
+            "draws": 2000,
+            "estimate": -0.05357142857142857,
+            "estimate_fraction": "-3/56",
+            "interval_95": [
+              -0.12351190476190477,
+              0.017857142857142856
+            ],
+            "interval_95_fractions": [
+              "-83/672",
+              "1/56"
+            ],
+            "interval_role": "nominal_posthoc_group_bootstrap_conditional_on_two_seed_panels",
+            "interval_strictly_negative": false,
+            "interval_strictly_positive": false
+          },
+          "round": 8,
+          "voter": "accumulated"
+        }
+      ],
+      "families": [
+        "algebra",
+        "evidence",
+        "reasoning",
+        "units"
+      ],
+      "groups": 26,
+      "novelty_class": "distinct_dependency",
+      "questions_per_panel": 52,
+      "rates": [
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 5,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 4,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 9,
+          "family_balanced_accuracy": 0.08630952380952381,
+          "family_balanced_accuracy_fraction": "29/336",
+          "outcomes": 104,
+          "raw_accuracy": 0.08653846153846154,
+          "round": 0,
+          "voter": "current_round"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 12,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 3,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 15,
+          "family_balanced_accuracy": 0.13839285714285715,
+          "family_balanced_accuracy_fraction": "31/224",
+          "outcomes": 104,
+          "raw_accuracy": 0.14423076923076922,
+          "round": 1,
+          "voter": "current_round"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 11,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 5,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 16,
+          "family_balanced_accuracy": 0.15029761904761904,
+          "family_balanced_accuracy_fraction": "101/672",
+          "outcomes": 104,
+          "raw_accuracy": 0.15384615384615385,
+          "round": 2,
+          "voter": "current_round"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 9,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 1,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 5,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 15,
+          "family_balanced_accuracy": 0.14285714285714285,
+          "family_balanced_accuracy_fraction": "1/7",
+          "outcomes": 104,
+          "raw_accuracy": 0.14423076923076922,
+          "round": 3,
+          "voter": "current_round"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 10,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 4,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 14,
+          "family_balanced_accuracy": 0.13095238095238096,
+          "family_balanced_accuracy_fraction": "11/84",
+          "outcomes": 104,
+          "raw_accuracy": 0.1346153846153846,
+          "round": 4,
+          "voter": "current_round"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 10,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 5,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 15,
+          "family_balanced_accuracy": 0.14136904761904762,
+          "family_balanced_accuracy_fraction": "95/672",
+          "outcomes": 104,
+          "raw_accuracy": 0.14423076923076922,
+          "round": 5,
+          "voter": "current_round"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 11,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 6,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 17,
+          "family_balanced_accuracy": 0.16071428571428573,
+          "family_balanced_accuracy_fraction": "9/56",
+          "outcomes": 104,
+          "raw_accuracy": 0.16346153846153846,
+          "round": 6,
+          "voter": "current_round"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 10,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 5,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 15,
+          "family_balanced_accuracy": 0.14136904761904762,
+          "family_balanced_accuracy_fraction": "95/672",
+          "outcomes": 104,
+          "raw_accuracy": 0.14423076923076922,
+          "round": 7,
+          "voter": "current_round"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 10,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 7,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 17,
+          "family_balanced_accuracy": 0.16220238095238096,
+          "family_balanced_accuracy_fraction": "109/672",
+          "outcomes": 104,
+          "raw_accuracy": 0.16346153846153846,
+          "round": 8,
+          "voter": "current_round"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 5,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 4,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 9,
+          "family_balanced_accuracy": 0.08630952380952381,
+          "family_balanced_accuracy_fraction": "29/336",
+          "outcomes": 104,
+          "raw_accuracy": 0.08653846153846154,
+          "round": 0,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 10,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 4,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 14,
+          "family_balanced_accuracy": 0.13095238095238096,
+          "family_balanced_accuracy_fraction": "11/84",
+          "outcomes": 104,
+          "raw_accuracy": 0.1346153846153846,
+          "round": 1,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 10,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 3,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 13,
+          "family_balanced_accuracy": 0.12053571428571429,
+          "family_balanced_accuracy_fraction": "27/224",
+          "outcomes": 104,
+          "raw_accuracy": 0.125,
+          "round": 2,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 12,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 3,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 15,
+          "family_balanced_accuracy": 0.13839285714285715,
+          "family_balanced_accuracy_fraction": "31/224",
+          "outcomes": 104,
+          "raw_accuracy": 0.14423076923076922,
+          "round": 3,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 10,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 3,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 13,
+          "family_balanced_accuracy": 0.12053571428571429,
+          "family_balanced_accuracy_fraction": "27/224",
+          "outcomes": 104,
+          "raw_accuracy": 0.125,
+          "round": 4,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 10,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 3,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 13,
+          "family_balanced_accuracy": 0.12053571428571429,
+          "family_balanced_accuracy_fraction": "27/224",
+          "outcomes": 104,
+          "raw_accuracy": 0.125,
+          "round": 5,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 11,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 4,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 15,
+          "family_balanced_accuracy": 0.13988095238095238,
+          "family_balanced_accuracy_fraction": "47/336",
+          "outcomes": 104,
+          "raw_accuracy": 0.14423076923076922,
+          "round": 6,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 12,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 5,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 17,
+          "family_balanced_accuracy": 0.15922619047619047,
+          "family_balanced_accuracy_fraction": "107/672",
+          "outcomes": 104,
+          "raw_accuracy": 0.16346153846153846,
+          "round": 7,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "communication",
+          "by_family": {
+            "algebra": {
+              "correct": 12,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 5,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 17,
+          "family_balanced_accuracy": 0.15922619047619047,
+          "family_balanced_accuracy_fraction": "107/672",
+          "outcomes": 104,
+          "raw_accuracy": 0.16346153846153846,
+          "round": 8,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 5,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 4,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 9,
+          "family_balanced_accuracy": 0.08630952380952381,
+          "family_balanced_accuracy_fraction": "29/336",
+          "outcomes": 104,
+          "raw_accuracy": 0.08653846153846154,
+          "round": 0,
+          "voter": "current_round"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 11,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 4,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 15,
+          "family_balanced_accuracy": 0.13988095238095238,
+          "family_balanced_accuracy_fraction": "47/336",
+          "outcomes": 104,
+          "raw_accuracy": 0.14423076923076922,
+          "round": 1,
+          "voter": "current_round"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 11,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 4,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 15,
+          "family_balanced_accuracy": 0.13988095238095238,
+          "family_balanced_accuracy_fraction": "47/336",
+          "outcomes": 104,
+          "raw_accuracy": 0.14423076923076922,
+          "round": 2,
+          "voter": "current_round"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 13,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 3,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 16,
+          "family_balanced_accuracy": 0.14732142857142858,
+          "family_balanced_accuracy_fraction": "33/224",
+          "outcomes": 104,
+          "raw_accuracy": 0.15384615384615385,
+          "round": 3,
+          "voter": "current_round"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 13,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 4,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 17,
+          "family_balanced_accuracy": 0.15773809523809523,
+          "family_balanced_accuracy_fraction": "53/336",
+          "outcomes": 104,
+          "raw_accuracy": 0.16346153846153846,
+          "round": 4,
+          "voter": "current_round"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 14,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 3,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 17,
+          "family_balanced_accuracy": 0.15625,
+          "family_balanced_accuracy_fraction": "5/32",
+          "outcomes": 104,
+          "raw_accuracy": 0.16346153846153846,
+          "round": 5,
+          "voter": "current_round"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 15,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 3,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 18,
+          "family_balanced_accuracy": 0.16517857142857142,
+          "family_balanced_accuracy_fraction": "37/224",
+          "outcomes": 104,
+          "raw_accuracy": 0.17307692307692307,
+          "round": 6,
+          "voter": "current_round"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 14,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 1,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 3,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 18,
+          "family_balanced_accuracy": 0.16666666666666666,
+          "family_balanced_accuracy_fraction": "1/6",
+          "outcomes": 104,
+          "raw_accuracy": 0.17307692307692307,
+          "round": 7,
+          "voter": "current_round"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 13,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 4,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 17,
+          "family_balanced_accuracy": 0.15773809523809523,
+          "family_balanced_accuracy_fraction": "53/336",
+          "outcomes": 104,
+          "raw_accuracy": 0.16346153846153846,
+          "round": 8,
+          "voter": "current_round"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 5,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 4,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 9,
+          "family_balanced_accuracy": 0.08630952380952381,
+          "family_balanced_accuracy_fraction": "29/336",
+          "outcomes": 104,
+          "raw_accuracy": 0.08653846153846154,
+          "round": 0,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 10,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 4,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 14,
+          "family_balanced_accuracy": 0.13095238095238096,
+          "family_balanced_accuracy_fraction": "11/84",
+          "outcomes": 104,
+          "raw_accuracy": 0.1346153846153846,
+          "round": 1,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 13,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 4,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 17,
+          "family_balanced_accuracy": 0.15773809523809523,
+          "family_balanced_accuracy_fraction": "53/336",
+          "outcomes": 104,
+          "raw_accuracy": 0.16346153846153846,
+          "round": 2,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 13,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 0,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 4,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 17,
+          "family_balanced_accuracy": 0.15773809523809523,
+          "family_balanced_accuracy_fraction": "53/336",
+          "outcomes": 104,
+          "raw_accuracy": 0.16346153846153846,
+          "round": 3,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 14,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 1,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 4,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 19,
+          "family_balanced_accuracy": 0.17708333333333334,
+          "family_balanced_accuracy_fraction": "17/96",
+          "outcomes": 104,
+          "raw_accuracy": 0.18269230769230768,
+          "round": 4,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 15,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 1,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 4,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 20,
+          "family_balanced_accuracy": 0.18601190476190477,
+          "family_balanced_accuracy_fraction": "125/672",
+          "outcomes": 104,
+          "raw_accuracy": 0.19230769230769232,
+          "round": 5,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 16,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 1,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 4,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 21,
+          "family_balanced_accuracy": 0.1949404761904762,
+          "family_balanced_accuracy_fraction": "131/672",
+          "outcomes": 104,
+          "raw_accuracy": 0.20192307692307693,
+          "round": 6,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 16,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 1,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 4,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 21,
+          "family_balanced_accuracy": 0.1949404761904762,
+          "family_balanced_accuracy_fraction": "131/672",
+          "outcomes": 104,
+          "raw_accuracy": 0.20192307692307693,
+          "round": 7,
+          "voter": "accumulated"
+        },
+        {
+          "arm": "self_revision",
+          "by_family": {
+            "algebra": {
+              "correct": 18,
+              "outcomes": 28
+            },
+            "evidence": {
+              "correct": 0,
+              "outcomes": 28
+            },
+            "reasoning": {
+              "correct": 1,
+              "outcomes": 24
+            },
+            "units": {
+              "correct": 4,
+              "outcomes": 24
+            }
+          },
+          "correct_outcomes": 23,
+          "family_balanced_accuracy": 0.21279761904761904,
+          "family_balanced_accuracy_fraction": "143/672",
+          "outcomes": 104,
+          "raw_accuracy": 0.22115384615384615,
+          "round": 8,
+          "voter": "accumulated"
+        }
+      ],
+      "role": "posthoc_descriptive_stratum_no_question_excluded_from_primary"
+    }
+  ],
+  "primary_unchanged": true,
+  "role": "posthoc_read_only_exact_tie_and_depth_audit",
+  "schema_version": 1,
+  "seed_panels": [
+    "panel-01",
+    "panel-02"
+  ],
+  "selection_lock_unchanged": true,
+  "source_sha256": {
+    "analysis/long_horizon_results/audit.py": "eafdb9413c9341422339e191c889a8f95dfef522fddd874a6cf8fc17ca28d9e3",
+    "config/long_horizon_questions.json": "f724b09bd60061242618bcec0250b37222a5ef9ff2726a5776b9b21a27ce16ef",
+    "experiments/fresh_structure_study/panel_analysis.py": "85ef64e9bbfa196dbdbc11c68a3f9165ac4e420616c3de825c451adeccc8b942",
+    "experiments/long_horizon_study/analysis.py": "eca0d76e2f2c33603458e76dbe0094687b3b27abd31de6c2e41f6c181712780f",
+    "results/long-horizon-study/windows-v1/answers.jsonl": "2a877e071d85733cf47b796f96f5d50d2d74c7eb80b894b9683205a84844e237",
+    "results/long-horizon-study/windows-v1/per_question.csv": "2d82510a63bf1e06a23f3ee5f2f8b0f41c5b3e932254e2f8de59990f7f28518f",
+    "results/long-horizon-study/windows-v1/plan.json": "8617023b634a501860acc4fd19a0ff1be5f8d01db4427f7551d710faceb3e6b0",
+    "results/long-horizon-study/windows-v1/run-manifest.json": "3575ea458065dae1636aca97ece27a944c63308071f57661fb7998a7a3bd8f96",
+    "results/long-horizon-study/windows-v1/selection.json": "c1ed77e2dd610b3b1f4c7f04e939c4798ad1d37ab45d443b461ee37abe482534",
+    "results/long-horizon-study/windows-v1/summary.json": "637b1673deff0c3cd6dfc06f3c52f9187538457e0e3e343b0c655f42b217be80"
+  }
+}

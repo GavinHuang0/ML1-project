@@ -22,8 +22,18 @@ EXPERIMENT_ARCHIVES = (
     "archive/2026-11-18-confirmation-pilot-v1",
     "archive/2026-11-18-architecture-pilots-v1",
     "archive/2026-11-19-full-study-v2",
+    "archive/2026-11-19-full-study-supplement-v1",
+    "archive/2026-11-20-expression-pilots-v1",
+    "archive/2026-11-21-expression-pilot-results-v1",
+    "archive/2026-11-21-token-budget-pilot-v1",
+    "archive/2026-11-21-token-budget-replication-v1",
+    "archive/2026-11-22-fresh-structure-interrupted-v1",
+    "archive/2026-11-23-fresh-structure-results-v1",
+    "archive/2026-11-23-long-horizon-interrupted-v1",
+    "archive/2026-11-23-long-horizon-results-v1",
 )
 MODEL_ARCHIVE = "archive/model-artifacts/llama3.2-3b-a80c4f17"
+MAX_ARCHIVE_CHUNK_BYTES = 32 * 1024 * 1024
 
 
 def sha256(path):
@@ -78,7 +88,72 @@ def check_inventory(directory):
         raise ValueError("Archive file count differs from inventory")
     if "total_bytes" in inventory and inventory["total_bytes"] != total:
         raise ValueError("Archive byte count differs from inventory")
-    return {"archive": str(directory), "files_verified": len(files), "bytes_verified": total}
+    report = {"archive": str(directory), "files_verified": len(files), "bytes_verified": total}
+    chunked = inventory.get("chunked_sources", [])
+    if not isinstance(chunked, list):
+        raise ValueError("Chunked sources must be a list")
+    members = {entry["archive_path"]: entry for entry in files}
+    logical_names, chunk_names = set(), set()
+    reconstructed_bytes = reconstructed_records = prefixes_verified = 0
+    for source in chunked:
+        logical = source["logical_archive_path"]
+        safe_member(directory, logical)
+        if logical in logical_names or logical in members:
+            raise ValueError(f"Duplicate chunked logical source: {logical}")
+        logical_names.add(logical)
+        limit, chunks = source["chunk_size_limit"], source["chunks"]
+        if (type(limit) is not int or not 1 <= limit <= MAX_ARCHIVE_CHUNK_BYTES
+                or not isinstance(chunks, list) or not chunks):
+            raise ValueError("Chunked source needs nonempty bounded ordered chunks")
+        if (source.get("record_separator") != "LF" or type(source.get("records")) is not int
+                or source["records"] < 0 or type(source.get("bytes")) is not int or source["bytes"] < 0
+                or type(source.get("terminal_newline")) is not bool):
+            raise ValueError("Chunked source needs exact LF record/byte counts and newline metadata")
+        prefix = source.get("imported_prefix")
+        if prefix is not None and (not isinstance(prefix, dict) or type(prefix.get("bytes")) is not int
+                                   or not 0 <= prefix["bytes"] <= source["bytes"]
+                                   or ("records" in prefix and (type(prefix["records"]) is not int
+                                                               or prefix["records"] < 0))):
+            raise ValueError("Imported prefix needs bounded exact byte/record counts")
+        prefix_hash, prefix_records = hashlib.sha256(), 0
+        full_hash, size, records, last = hashlib.sha256(), 0, 0, None
+        for chunk in chunks:
+            relative = chunk["archive_path"]
+            member = safe_member(directory, relative)
+            if relative in chunk_names:
+                raise ValueError(f"Reused chunked member: {relative}")
+            chunk_names.add(relative)
+            expected = members.get(relative)
+            if (expected is None or type(chunk.get("bytes")) is not int
+                    or not 1 <= chunk["bytes"] <= limit
+                    or any(chunk.get(key) != expected.get(key) for key in ("bytes", "sha256"))):
+                raise ValueError(f"Chunk metadata differs from physical inventory: {relative}")
+            with member.open("rb") as stream:
+                for block in iter(lambda: stream.read(1024 * 1024), b""):
+                    if prefix is not None:
+                        prefix_block = block[:max(0, prefix["bytes"] - size)]
+                        prefix_hash.update(prefix_block)
+                        prefix_records += prefix_block.count(b"\n")
+                    full_hash.update(block)
+                    size += len(block)
+                    records += block.count(b"\n")
+                    last = block[-1]
+        if (size != source["bytes"] or full_hash.hexdigest() != source["sha256"]
+                or records != source["records"] or (last == 10) != source["terminal_newline"]):
+            raise ValueError(f"Reconstructed chunked source differs: {logical}")
+        if prefix is not None:
+            if (prefix_hash.hexdigest() != prefix["sha256"]
+                    or ("records" in prefix and prefix_records != prefix["records"])):
+                raise ValueError(f"Imported prefix differs: {logical}")
+            prefixes_verified += 1
+        reconstructed_bytes += size
+        reconstructed_records += records
+    if chunked:
+        report.update(chunked_sources_verified=len(chunked), reconstructed_bytes_verified=reconstructed_bytes,
+                      reconstructed_records_verified=reconstructed_records)
+    if prefixes_verified:
+        report["imported_prefixes_verified"] = prefixes_verified
+    return report
 
 
 def check_all(root=ROOT):

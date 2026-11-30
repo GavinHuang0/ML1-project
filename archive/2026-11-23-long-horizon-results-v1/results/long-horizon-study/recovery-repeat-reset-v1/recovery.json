@@ -1,0 +1,99 @@
+{
+  "recovery_id": "long-horizon-single-clean-reset-v1",
+  "amendment": {
+    "schema_version": 1,
+    "recovery_id": "long-horizon-single-clean-reset-v1",
+    "source_run": "results/long-horizon-study/windows-v1",
+    "saved_calls": 18108,
+    "planned_calls": 20400,
+    "remaining_slots": 2292,
+    "policy": "one_empty_selected_model_unload_then_original_same_seed_explicit_resume",
+    "active_call": {
+      "call_index": 18108,
+      "panel_id": "panel-02",
+      "question_id": "long-v1-algebra-07-02",
+      "round": 0,
+      "arm": "shared",
+      "agent_id": 3
+    },
+    "pending_call": {
+      "call_index": 18108,
+      "panel_call_index": 7908,
+      "panel_id": "panel-02",
+      "question_id": "long-v1-algebra-07-02",
+      "round": 0,
+      "arm": "shared",
+      "agent_id": 3,
+      "seed": 913372993
+    },
+    "pending_messages_sha256": "fce4ae4cfa67667e9f4b0fc20dc16bc15dc6d3ca19104e58b140182d31ac0e7d",
+    "parent_files": {
+      "plan.json": {
+        "bytes": 202662,
+        "sha256": "8617023b634a501860acc4fd19a0ff1be5f8d01db4427f7551d710faceb3e6b0"
+      },
+      "run-manifest.json": {
+        "bytes": 1803,
+        "sha256": "09321eca8a21e55c33deb09cb498bb5e09542f80debea11c426a107f1a26a1c4"
+      },
+      "selection.json": {
+        "bytes": 8932,
+        "sha256": "c1ed77e2dd610b3b1f4c7f04e939c4798ad1d37ab45d443b461ee37abe482534"
+      },
+      "generations.jsonl": {
+        "bytes": 89792082,
+        "sha256": "2cc85b32489e7e5725f39a4cc7cc65e7b8729582317709d38faa42e561e999bb"
+      },
+      "answers.jsonl": {
+        "bytes": 107463435,
+        "sha256": "df6a6a7f2ba471ec315242f4f7d51e2aae4f9497d1ad41b9584ab23c0ab5b692"
+      },
+      "warmups.jsonl": {
+        "bytes": 1963,
+        "sha256": "59e2fe4147e59d3ccf34cd01a330a2c5f7f7d16a7f703f3fcf36b5605c2e2420"
+      }
+    },
+    "archive": "archive/2026-11-23-long-horizon-interrupted-v1",
+    "archive_inventory_sha256": "6d93fcb5a1e0e7bfe998c0d3e73a21dffa32f8c397fc92886238d7610c63f822",
+    "aborted_request_accounting": "Exacttokenandclienttimecountersunavailable; originalresume must retain unknowncosthistory. No invented assistant response or zero costs."
+  },
+  "recovery_source_sha256": {
+    "experiments/long_horizon_study/reset_resume.py": "45745c8dd35b6c57ee988a9a2532044c1eeb2e6f710973cc6d38a8f6ef879d27",
+    "config/long_horizon_reset_resume.json": "25c8b1d78656c644e38d1f927ce1ecf3ec66bb60b013f66f7486729d6a28e9c3",
+    "tools/resume_long_horizon_study.ps1": "53bcc9712154139a4e09b9fcd6ca62c5746d4078490c790c5e58e4d18b301b74",
+    "analysis/long_horizon_recovery/server_abort_evidence.json": "782ce4101ebe0d79a5eb6ed6b94165e01fe6a39cee8e5a0b40aaeae2c0ef9d01"
+  },
+  "prepared_at": "2026-11-23T23:08:55.786441+00:00",
+  "status": "attempt_finished",
+  "model_generations_during_preparation": 0,
+  "reset_requests_during_preparation": 0,
+  "automatic_retry_loop": false,
+  "original_experiment_sources_edited": false,
+  "aborted_request_cost": "unknown; original resume records this explicitly, never as zero",
+  "reset_requested_at": "2026-11-23T23:11:21.991353+00:00",
+  "reset": {
+    "action": "selected_model_unloaded",
+    "request_sent": true,
+    "raw": {
+      "model": "llama3.2:3b",
+      "created_at": "2026-11-23T23:11:22.0084347Z",
+      "response": "",
+      "done": true,
+      "done_reason": "unload"
+    },
+    "elapsed_seconds": 0.01608730002772063,
+    "residency_after": {
+      "models": []
+    },
+    "cost_scope": "separate recovery maintenance overhead, outside warm policy time"
+  },
+  "reset_finished_at": "2026-11-23T23:11:22.306370+00:00",
+  "original_resume_invoked_at": "2026-11-23T23:11:22.307579+00:00",
+  "original_runner_status": "complete",
+  "saved_calls_after": 20400,
+  "finished_at": "2026-11-23T23:46:44.937950+00:00",
+  "original_runner_exit_code": 0,
+  "original_execution_segment_started": true,
+  "same_position_repeat_abort": false,
+  "unknown_request_history_entries": 1
+}

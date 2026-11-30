@@ -2,6 +2,8 @@
 *.py text eol=lf
 *.ps1 text eol=lf
 *.md text eol=lf
+# Frozen qualitative review inputs retain their recorded source bytes.
+analysis/full_study_v2_annotations/*.json -text
 # Preserve the superseded design guide exactly as copied from its v1 archive.
 docs/FULL_EXPERIMENT_V1.md -text whitespace=cr-at-eol
 # Deterministic benchmark checks compare the committed configuration bytes.
@@ -11,7 +13,7 @@ results/*.json text eol=lf
 results/**/*.jsonl -text
 results/**/*.json text eol=lf
 # Frozen sources, reports, and raw artifacts must retain their exact bytes.
-archive/** whitespace=cr-at-eol
+archive/** whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof
 archive/2026-10-24-legacy/** -text
 archive/2026-11-09-pilots/** -text
 # Preserve the new completed-run snapshot and model manifests byte for byte.
@@ -22,4 +24,39 @@ archive/2026-11-18-offline-policies-v1/** -text
 archive/2026-11-18-confirmation-pilot-v1/** -text
 archive/2026-11-18-architecture-pilots-v1/** -text
 archive/2026-11-19-full-study-v2/** -text
+archive/2026-11-19-full-study-supplement-v1/** -text
+archive/2026-11-20-expression-pilots-v1/** -text
+archive/2026-11-21-expression-pilot-results-v1/** -text
+archive/2026-11-21-token-budget-pilot-v1/** -text
+archive/2026-11-21-token-budget-replication-v1/** -text
+archive/2026-11-22-fresh-structure-interrupted-v1/** -text
+archive/2026-11-23-fresh-structure-results-v1/** -text
+archive/2026-11-23-long-horizon-interrupted-v1/** -text
+archive/2026-11-23-long-horizon-results-v1/** -text
+archive/**/*.chunk -text -diff -merge
+analysis/expression_pilot_results_v1/*.json -text
+analysis/token_budget_results_v1/*.json -text
+analysis/token_budget_replication_results_v1/*.json -text
+analysis/fresh_structure_design/*.json -text
 archive/model-artifacts/** -text
+# Preserve observed frozen operational bytes, including existing CRLF records.
+config/followup_pilot.json -text whitespace=cr-at-eol
+config/fresh_structure_unicode_continuation.json -text whitespace=cr-at-eol
+config/full_experiment.json -text whitespace=cr-at-eol
+config/long_horizon_environment.json -text whitespace=cr-at-eol
+config/long_horizon_reset_resume.json -text whitespace=cr-at-eol
+config/long_horizon_study.json -text whitespace=cr-at-eol
+config/models.json -text whitespace=cr-at-eol
+config/multi_agent.json -text whitespace=cr-at-eol
+config/multi_agent_pilot.json -text whitespace=cr-at-eol
+docs/PILOT_RESULTS_V1.json -text whitespace=cr-at-eol
+docs/*_QUESTIONS.json -text
+experiments/expression_pilots/runner.py -text whitespace=cr-at-eol
+tests/test_expression_pilot_runner.py -text whitespace=cr-at-eol
+tools/resume_fresh_structure_study.ps1 -text whitespace=cr-at-eol
+tools/resume_long_horizon_study.ps1 -text whitespace=cr-at-eol
+tools/run_long_horizon_study.ps1 -text whitespace=cr-at-eol
+analysis/**/*.json -text whitespace=cr-at-eol
+# These generated, source-bound files retain their recorded final blank line.
+docs/*_QUESTIONS.md whitespace=-blank-at-eof
+experiments/fresh_structure_study/analysis.py whitespace=-blank-at-eof

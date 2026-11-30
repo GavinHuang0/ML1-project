@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "evidence_id": "long-horizon-server-repeat-abort-18108-v1",
+  "evidence_scope": "sanitized_server_metadata_only_no_prompt_or_response_content",
+  "source_log_path": "C:\\Users\\Gavin Huang\\AppData\\Local\\Ollama\\server.log",
+  "source_line_numbering": "one_based",
+  "source_line_range": [
+    1999444,
+    1999453
+  ],
+  "sanitized_lines": [
+    {
+      "source_line_number": 1999444,
+      "text": "slot launch_slot_: id  0 | task 660122 | processing task, is_child = 0"
+    },
+    {
+      "source_line_number": 1999445,
+      "text": "slot   operator(): id  0 | task 660122 | new prompt, n_ctx_slot = 16384, n_keep = 4, task.n_tokens = 194"
+    },
+    {
+      "source_line_number": 1999446,
+      "text": "slot   operator(): id  0 | task 660122 | need to evaluate at least 1 token for each active slot (n_past = 194, task.n_tokens() = 194)"
+    },
+    {
+      "source_line_number": 1999447,
+      "text": "slot   operator(): id  0 | task 660122 | n_past was set to 193"
+    },
+    {
+      "source_line_number": 1999448,
+      "text": "slot   operator(): id  0 | task 660122 | cached n_tokens = 193, memory_seq_rm [193, end)"
+    },
+    {
+      "source_line_number": 1999449,
+      "text": "slot init_sampler: id  0 | task 660122 | init sampler, took 0.02 ms, tokens: text = 194, total = 194"
+    },
+    {
+      "source_line_number": 1999450,
+      "text": "[GIN] 2026/11/23 - 17:51:55 | 500 |    1.12s |       127.0.0.1 | POST     \"/api/chat\""
+    },
+    {
+      "source_line_number": 1999451,
+      "text": "srv          stop: cancel task, id_task = 660122"
+    },
+    {
+      "source_line_number": 1999452,
+      "text": "slot      release: id  0 | task 660122 | stop processing: n_tokens = 394, truncated = 0"
+    },
+    {
+      "source_line_number": 1999453,
+      "text": "srv  update_slots: all slots are idle"
+    }
+  ],
+  "excerpt_canonicalization": "selected line text without CR/LF joined by LF with trailing LF, encoded UTF-8",
+  "excerpt_sha256": "9333f52b8438369c5430a11efd74243dd7753a6d4713e13ef0429e40a385bec8",
+  "parent_run": "results/long-horizon-study/windows-v1",
+  "parent_manifest_sha256": "09321eca8a21e55c33deb09cb498bb5e09542f80debea11c426a107f1a26a1c4",
+  "parent_saved_calls": 18108,
+  "reported_http_error": {
+    "status_code": 500,
+    "body": {
+      "error": "prediction aborted, token repeat limit reached"
+    },
+    "source": "parent run-manifest.json error field"
+  },
+  "server_event": {
+    "task_id": 660122,
+    "local_timestamp": "2026-11-23 17:51:55",
+    "timezone": "America/New_York",
+    "http_method": "POST",
+    "endpoint": "/api/chat",
+    "status_code": 500,
+    "request_duration_display": "1.12s",
+    "request_duration_seconds_rounded": 1.12,
+    "duration_is_exact": false,
+    "context_slot_tokens": 16384,
+    "prompt_token_positions": 194,
+    "cached_token_positions": 193,
+    "released_token_positions": 394,
+    "truncated": false
+  },
+  "pending_canonical_call": {
+    "call_index": 18108,
+    "panel_call_index": 7908,
+    "panel_id": "panel-02",
+    "question_id": "long-v1-algebra-07-02",
+    "family": "algebra",
+    "group_id": "long-v1-algebra-mobius_composition_inverse",
+    "split": "confirmation",
+    "round": 0,
+    "arm": "shared",
+    "agent_id": 3,
+    "seed": 913372993
+  },
+  "canonical_messages_sha256": "5fd11b4723806428139aa802d9bb8b4a8bea6ad3221700e0890fa417edaa10d0",
+  "canonical_messages_hash_serialization": "json.dumps(messages, sort_keys=True, ensure_ascii=True).encode('utf-8')",
+  "message_character_lengths": [
+    707,
+    80
+  ],
+  "schema_sha256": "dd469a85ccac1997cb129858f7e0aa9da93021faa4b13b493e4efb00fde77e4d",
+  "not_recovered": [
+    "assistant_response",
+    "official_prompt_eval_count",
+    "official_eval_count",
+    "exact_client_request_elapsed_seconds",
+    "request_loading_seconds",
+    "request_prompt_evaluation_seconds",
+    "request_generation_seconds"
+  ],
+  "interpretation_limits": [
+    "The server metadata corroborates that the failed request performed generation before aborting.",
+    "Server token-position counters are not official returned Ollama token-accounting fields; do not use their difference as a fabricated eval_count.",
+    "The displayed 1.12-second server duration is rounded and is not the missing client operational/request duration.",
+    "No raw assistant response was recovered; no prompt or response text is included in this artifact."
+  ],
+  "model_calls": 0
+}

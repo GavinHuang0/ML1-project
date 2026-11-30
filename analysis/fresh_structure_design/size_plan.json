@@ -1,0 +1,643 @@
+{
+  "analysis_recommendation": [
+    "Declare one primary contrast aligned with the original peer-access question: self minus communication, two-sided interval/test.",
+    "Report self minus fresh as key secondary estimation; gate a superiority interpretation on a strictly positive primary interval. Require both nominal95-percent lower bounds positive for a better-than-both statement; these bootstrap bounds are not a guaranteed seed-population significance test.",
+    "Do not choose the final N or stop according to any new question correctness, eligibility, agreement, or arm ranking.",
+    "Use all new questions and declared panels regardless of outcome; old data are planning/reference only.",
+    "Primary pooling and latest-panel-only comparison must remain separate; keep the same models, calculator, scorer, allocation and runtime."
+  ],
+  "input_bindings": [
+    {
+      "bytes": 1953485,
+      "path": "results/token-budget-replication/windows-v1/replication-summary.json",
+      "sha256": "9b447545962fdece0a0370bedde54e8055f40b7c044b63d8914ade4bf0f5e26f"
+    },
+    {
+      "bytes": 181651,
+      "path": "results/token-budget-replication/windows-v1/replication-manifest.json",
+      "sha256": "e9c15a4dfc2920888bd918408df8a3af4e3c62a1a0cebe36b4fd19027e1b62d3"
+    }
+  ],
+  "limitations": [
+    "This planning calculation does not certify 80% power, especially under new structures or two confirmatory comparisons.",
+    "Two seed panels measure limited stochastic stability; groups remain the generalization units.",
+    "Old favorable effect estimates and variances can be optimistic after inspected development choices.",
+    "The selected bank's strict-dependency sensitivity has36 groups/72 questions, plus4 close-transfer groups/8 questions in the all80 primary; quoted40-group planning approximations apply to the full primary, not automatically the smaller sensitivity stratum.",
+    "Token/time projections assume the saved pilot rate; new prompt lengths and failures can increase cost.",
+    "No formal optimal sample size is claimed; larger 64-group design improves conditional power but requires about 1.6 times the practical design's resources."
+  ],
+  "method": "two_sided_normal_approximation_known_paired_group_variance_sensitivity_not_a_cluster_bootstrap_power_guarantee",
+  "new_model_calls": 0,
+  "pilot_contrasts": {
+    "self_revision_minus_communication": {
+      "effective_group_sd_balanced_future_family_allocation": 0.21650635094610965,
+      "limitations": [
+        "Only three observed groups per family; variance estimates are unstable.",
+        "Observed groups have one or two numerical variants, not a uniform group size.",
+        "Future new structures may have different effect heterogeneity or difficulty.",
+        "Changing variants or panels changes variance; empirical-SD rows assume the same two-variant/two-panel scale."
+      ],
+      "pilot_discordant_fraction": 0.2,
+      "pilot_group_means_by_family": {
+        "algebra": [
+          {
+            "group_id": "full-v1-algebra-affine",
+            "mean_difference": 0,
+            "question_panel_outcomes": 2
+          },
+          {
+            "group_id": "full-v1-algebra-rectangle_perimeter",
+            "mean_difference": 0.5,
+            "question_panel_outcomes": 4
+          },
+          {
+            "group_id": "full-v1-algebra-mixture",
+            "mean_difference": 0,
+            "question_panel_outcomes": 4
+          }
+        ],
+        "evidence": [
+          {
+            "group_id": "full-v1-evidence-one_positive",
+            "mean_difference": 0.5,
+            "question_panel_outcomes": 2
+          },
+          {
+            "group_id": "full-v1-evidence-three_majority_positive",
+            "mean_difference": 0,
+            "question_panel_outcomes": 4
+          },
+          {
+            "group_id": "full-v1-evidence-four_majority_positive_query_zero",
+            "mean_difference": 0,
+            "question_panel_outcomes": 4
+          }
+        ],
+        "reasoning": [
+          {
+            "group_id": "full-v1-reasoning-two_red",
+            "mean_difference": 0,
+            "question_panel_outcomes": 2
+          },
+          {
+            "group_id": "full-v1-reasoning-red_given_any_red",
+            "mean_difference": 0,
+            "question_panel_outcomes": 4
+          },
+          {
+            "group_id": "full-v1-reasoning-one_of_each",
+            "mean_difference": 0,
+            "question_panel_outcomes": 4
+          }
+        ],
+        "units": [
+          {
+            "group_id": "full-v1-units-speed_minutes",
+            "mean_difference": 0,
+            "question_panel_outcomes": 2
+          },
+          {
+            "group_id": "full-v1-units-two_inflows_and_drain",
+            "mean_difference": 0.25,
+            "question_panel_outcomes": 4
+          },
+          {
+            "group_id": "full-v1-units-average_with_pause",
+            "mean_difference": 0,
+            "question_panel_outcomes": 4
+          }
+        ]
+      },
+      "pilot_mean_question_panel_difference": 0.1,
+      "within_family_group_variances": {
+        "algebra": 0.08333333333333333,
+        "evidence": 0.08333333333333333,
+        "reasoning": 0,
+        "units": 0.020833333333333332
+      }
+    },
+    "self_revision_minus_independent": {
+      "effective_group_sd_balanced_future_family_allocation": 0.27003086243366087,
+      "limitations": [
+        "Only three observed groups per family; variance estimates are unstable.",
+        "Observed groups have one or two numerical variants, not a uniform group size.",
+        "Future new structures may have different effect heterogeneity or difficulty.",
+        "Changing variants or panels changes variance; empirical-SD rows assume the same two-variant/two-panel scale."
+      ],
+      "pilot_discordant_fraction": 0.15,
+      "pilot_group_means_by_family": {
+        "algebra": [
+          {
+            "group_id": "full-v1-algebra-affine",
+            "mean_difference": 0,
+            "question_panel_outcomes": 2
+          },
+          {
+            "group_id": "full-v1-algebra-rectangle_perimeter",
+            "mean_difference": 0.75,
+            "question_panel_outcomes": 4
+          },
+          {
+            "group_id": "full-v1-algebra-mixture",
+            "mean_difference": 0,
+            "question_panel_outcomes": 4
+          }
+        ],
+        "evidence": [
+          {
+            "group_id": "full-v1-evidence-one_positive",
+            "mean_difference": -0.5,
+            "question_panel_outcomes": 2
+          },
+          {
+            "group_id": "full-v1-evidence-three_majority_positive",
+            "mean_difference": 0,
+            "question_panel_outcomes": 4
+          },
+          {
+            "group_id": "full-v1-evidence-four_majority_positive_query_zero",
+            "mean_difference": 0,
+            "question_panel_outcomes": 4
+          }
+        ],
+        "reasoning": [
+          {
+            "group_id": "full-v1-reasoning-two_red",
+            "mean_difference": 0,
+            "question_panel_outcomes": 2
+          },
+          {
+            "group_id": "full-v1-reasoning-red_given_any_red",
+            "mean_difference": 0,
+            "question_panel_outcomes": 4
+          },
+          {
+            "group_id": "full-v1-reasoning-one_of_each",
+            "mean_difference": 0,
+            "question_panel_outcomes": 4
+          }
+        ],
+        "units": [
+          {
+            "group_id": "full-v1-units-speed_minutes",
+            "mean_difference": 0,
+            "question_panel_outcomes": 2
+          },
+          {
+            "group_id": "full-v1-units-two_inflows_and_drain",
+            "mean_difference": 0.25,
+            "question_panel_outcomes": 4
+          },
+          {
+            "group_id": "full-v1-units-average_with_pause",
+            "mean_difference": 0.25,
+            "question_panel_outcomes": 4
+          }
+        ]
+      },
+      "pilot_mean_question_panel_difference": 0.1,
+      "within_family_group_variances": {
+        "algebra": 0.1875,
+        "evidence": 0.08333333333333333,
+        "reasoning": 0,
+        "units": 0.020833333333333332
+      }
+    }
+  },
+  "planning_id": "fresh-structure-confirmation-size-sensitivity-v1",
+  "recommended_practical_design": {
+    "groups": 40,
+    "groups_per_family": 10,
+    "key_secondary_contrast": "self_revision_minus_independent_at_same_endpoint",
+    "primary_contrast": "self_revision_minus_communication_at_common_token_budget_accumulated_pool",
+    "primary_variance_conditional_power": 0.831780497420779,
+    "questions": 80,
+    "reason": "More fresh structural groups improve generalization evidence; 40 groups are a practical overnight-scale compromise, not proof of power against both controls.",
+    "secondary_claim_gate": "interpret superiority to independent only after the primary self-minus-communication interval is strictly positive; require both nominal95-percent intervals strictly positive for a joint better-than-both claim",
+    "secondary_policy_interaction": "prespecified_latest_complete_panel_and_first_new_panel_no_extra_model_calls",
+    "secondary_variance_conditional_power": 0.6488505347925232,
+    "seed_panels": 2,
+    "variants_per_group": 2
+  },
+  "scenarios": [
+    {
+      "assumed_paired_outcome_sensitivity": [
+        {
+          "approx_95_half_width": 0.09348432391090568,
+          "discordant_fraction_assumed": 0.15,
+          "effective_group_sd_assumed": 0.2133072900770154,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.554353663410678,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.1
+        },
+        {
+          "approx_95_half_width": 0.11301703667504275,
+          "discordant_fraction_assumed": 0.15,
+          "effective_group_sd_assumed": 0.25787593916455254,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.41081054646866755,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.3
+        },
+        {
+          "approx_95_half_width": 0.12963943204340564,
+          "discordant_fraction_assumed": 0.15,
+          "effective_group_sd_assumed": 0.2958039891549808,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.32729678524670136,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.5
+        },
+        {
+          "approx_95_half_width": 0.10890594156836948,
+          "discordant_fraction_assumed": 0.2,
+          "effective_group_sd_assumed": 0.24849547279578355,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.43641576487011957,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.1
+        },
+        {
+          "approx_95_half_width": 0.13166086331321936,
+          "discordant_fraction_assumed": 0.2,
+          "effective_group_sd_assumed": 0.30041637771599605,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.318988525658637,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.3
+        },
+        {
+          "approx_95_half_width": 0.1510253678951697,
+          "discordant_fraction_assumed": 0.2,
+          "effective_group_sd_assumed": 0.3446012188022555,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.25448541852973294,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.5
+        },
+        {
+          "approx_95_half_width": 0.1345469237571824,
+          "discordant_fraction_assumed": 0.3,
+          "effective_group_sd_assumed": 0.30700162866017505,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.30771124262538163,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.1
+        },
+        {
+          "approx_95_half_width": 0.1626592992347218,
+          "discordant_fraction_assumed": 0.3,
+          "effective_group_sd_assumed": 0.3711468711979127,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.22589607833271352,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.3
+        },
+        {
+          "approx_95_half_width": 0.18658301252402504,
+          "discordant_fraction_assumed": 0.3,
+          "effective_group_sd_assumed": 0.42573465914816,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.18284427848089502,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.5
+        }
+      ],
+      "conditional_pilot_variance_normal_approximation": {
+        "self_revision_minus_communication": {
+          "approx_95_half_width": 0.09488634839112448,
+          "two_sided_alpha_025_power_for_10_point_effect": 0.43022924868318635,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.5420893226306434
+        },
+        "self_revision_minus_independent": {
+          "approx_95_half_width": 0.11834406878721888,
+          "two_sided_alpha_025_power_for_10_point_effect": 0.27923994933065255,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.3807871281800941
+        }
+      },
+      "groups": 20,
+      "groups_per_family": 5,
+      "planning_elapsed_seconds_at_observed_rate": 9600.902332,
+      "planning_tokens_at_observed_rate": 1686890.0,
+      "question_panel_outcomes": 80,
+      "questions": 40,
+      "seed_panels": 2,
+      "structural_independent_units": 20,
+      "variants_per_group": 2
+    },
+    {
+      "assumed_paired_outcome_sensitivity": [
+        {
+          "approx_95_half_width": 0.06610339937204111,
+          "discordant_fraction_assumed": 0.15,
+          "effective_group_sd_assumed": 0.2133072900770154,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.8425600098497882,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.1
+        },
+        {
+          "approx_95_half_width": 0.07991511302253147,
+          "discordant_fraction_assumed": 0.15,
+          "effective_group_sd_assumed": 0.25787593916455254,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.6888551430771839,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.3
+        },
+        {
+          "approx_95_half_width": 0.09166892150706472,
+          "discordant_fraction_assumed": 0.15,
+          "effective_group_sd_assumed": 0.2958039891549808,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.570708800828283,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.5
+        },
+        {
+          "approx_95_half_width": 0.07700812979449997,
+          "discordant_fraction_assumed": 0.2,
+          "effective_group_sd_assumed": 0.24849547279578355,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.7207883131723485,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.1
+        },
+        {
+          "approx_95_half_width": 0.09309828926565254,
+          "discordant_fraction_assumed": 0.2,
+          "effective_group_sd_assumed": 0.30041637771599605,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.55778665916886,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.3
+        },
+        {
+          "approx_95_half_width": 0.1067910617698676,
+          "discordant_fraction_assumed": 0.2,
+          "effective_group_sd_assumed": 0.3446012188022555,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.45047876222295724,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.5
+        },
+        {
+          "approx_95_half_width": 0.09513904217649308,
+          "discordant_fraction_assumed": 0.3,
+          "effective_group_sd_assumed": 0.30700162866017505,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.5399128286807408,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.1
+        },
+        {
+          "approx_95_half_width": 0.1150174935119236,
+          "discordant_fraction_assumed": 0.3,
+          "effective_group_sd_assumed": 0.3711468711979127,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.39913558621129486,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.3
+        },
+        {
+          "approx_95_half_width": 0.13193411340995265,
+          "discordant_fraction_assumed": 0.3,
+          "effective_group_sd_assumed": 0.42573465914816,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.3178918643809796,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.5
+        }
+      ],
+      "conditional_pilot_variance_normal_approximation": {
+        "self_revision_minus_communication": {
+          "approx_95_half_width": 0.06709478038939337,
+          "two_sided_alpha_025_power_for_10_point_effect": 0.751679580050831,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.831780497420779
+        },
+        "self_revision_minus_independent": {
+          "approx_95_half_width": 0.08368189355264971,
+          "two_sided_alpha_025_power_for_10_point_effect": 0.5401307821612864,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.6488505347925232
+        }
+      },
+      "groups": 40,
+      "groups_per_family": 10,
+      "planning_elapsed_seconds_at_observed_rate": 19201.804664,
+      "planning_tokens_at_observed_rate": 3373780.0,
+      "question_panel_outcomes": 160,
+      "questions": 80,
+      "seed_panels": 2,
+      "structural_independent_units": 40,
+      "variants_per_group": 2
+    },
+    {
+      "assumed_paired_outcome_sensitivity": [
+        {
+          "approx_95_half_width": 0.052259325773848515,
+          "discordant_fraction_assumed": 0.15,
+          "effective_group_sd_assumed": 0.2133072900770154,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.9633127291526147,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.1
+        },
+        {
+          "approx_95_half_width": 0.06317844415524561,
+          "discordant_fraction_assumed": 0.15,
+          "effective_group_sd_assumed": 0.25787593916455254,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.8733361500335264,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.3
+        },
+        {
+          "approx_95_half_width": 0.07247064565337986,
+          "discordant_fraction_assumed": 0.15,
+          "effective_group_sd_assumed": 0.2958039891549808,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.7717234860820972,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.5
+        },
+        {
+          "approx_95_half_width": 0.06088027212512355,
+          "discordant_fraction_assumed": 0.2,
+          "effective_group_sd_assumed": 0.24849547279578355,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.8960590730780605,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.1
+        },
+        {
+          "approx_95_half_width": 0.07360066008616667,
+          "discordant_fraction_assumed": 0.2,
+          "effective_group_sd_assumed": 0.30041637771599605,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.7589760974309578,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.3
+        },
+        {
+          "approx_95_half_width": 0.08442574723512845,
+          "discordant_fraction_assumed": 0.2,
+          "effective_group_sd_assumed": 0.3446012188022555,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.6411688580621381,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.5
+        },
+        {
+          "approx_95_half_width": 0.07521401692113533,
+          "discordant_fraction_assumed": 0.3,
+          "effective_group_sd_assumed": 0.30700162866017505,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.7408256946576196,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.1
+        },
+        {
+          "approx_95_half_width": 0.09092931256532938,
+          "discordant_fraction_assumed": 0.3,
+          "effective_group_sd_assumed": 0.3711468711979127,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.5775251818463737,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.3
+        },
+        {
+          "approx_95_half_width": 0.10430307486260365,
+          "discordant_fraction_assumed": 0.3,
+          "effective_group_sd_assumed": 0.42573465914816,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.46783868197435097,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.5
+        }
+      ],
+      "conditional_pilot_variance_normal_approximation": {
+        "self_revision_minus_communication": {
+          "approx_95_half_width": 0.053043081284820534,
+          "two_sided_alpha_025_power_for_10_point_effect": 0.926976791620761,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.9586364893890772
+        },
+        "self_revision_minus_independent": {
+          "approx_95_half_width": 0.06615634563553313,
+          "two_sided_alpha_025_power_for_10_point_effect": 0.7646135028333012,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.8419880399676809
+        }
+      },
+      "groups": 64,
+      "groups_per_family": 16,
+      "planning_elapsed_seconds_at_observed_rate": 30722.8874624,
+      "planning_tokens_at_observed_rate": 5398048.0,
+      "question_panel_outcomes": 256,
+      "questions": 128,
+      "seed_panels": 2,
+      "structural_independent_units": 64,
+      "variants_per_group": 2
+    },
+    {
+      "assumed_paired_outcome_sensitivity": [
+        {
+          "approx_95_half_width": 0.08599307082455067,
+          "discordant_fraction_assumed": 0.15,
+          "effective_group_sd_assumed": 0.27748873851023215,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.6252418139754248,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.1
+        },
+        {
+          "approx_95_half_width": 0.09348432391090566,
+          "discordant_fraction_assumed": 0.15,
+          "effective_group_sd_assumed": 0.3016620625799671,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.5543536634106783,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.3
+        },
+        {
+          "approx_95_half_width": 0.10041827226317963,
+          "discordant_fraction_assumed": 0.15,
+          "effective_group_sd_assumed": 0.324037034920393,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.49678894796012496,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.5
+        },
+        {
+          "approx_95_half_width": 0.10017889582673288,
+          "discordant_fraction_assumed": 0.2,
+          "effective_group_sd_assumed": 0.3232645975048923,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.49864862729041726,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.1
+        },
+        {
+          "approx_95_half_width": 0.10890594156836947,
+          "discordant_fraction_assumed": 0.2,
+          "effective_group_sd_assumed": 0.35142566781611156,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.4364157648701197,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.3
+        },
+        {
+          "approx_95_half_width": 0.11698374694256812,
+          "discordant_fraction_assumed": 0.2,
+          "effective_group_sd_assumed": 0.3774917217635375,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.3881338785919495,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.5
+        },
+        {
+          "approx_95_half_width": 0.12376516895927472,
+          "discordant_fraction_assumed": 0.3,
+          "effective_group_sd_assumed": 0.39937451095431714,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.3535261622650756,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.1
+        },
+        {
+          "approx_95_half_width": 0.1345469237571824,
+          "discordant_fraction_assumed": 0.3,
+          "effective_group_sd_assumed": 0.43416586692184816,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.30771124262538174,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.3
+        },
+        {
+          "approx_95_half_width": 0.14452658003815178,
+          "discordant_fraction_assumed": 0.3,
+          "effective_group_sd_assumed": 0.4663689526544407,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.2734324467828959,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.5
+        }
+      ],
+      "groups": 40,
+      "groups_per_family": 10,
+      "planning_elapsed_seconds_at_observed_rate": 9600.902332,
+      "planning_tokens_at_observed_rate": 1686890.0,
+      "question_panel_outcomes": 80,
+      "questions": 40,
+      "seed_panels": 2,
+      "structural_independent_units": 40,
+      "variants_per_group": 1
+    },
+    {
+      "assumed_paired_outcome_sensitivity": [
+        {
+          "approx_95_half_width": 0.06080628351509484,
+          "discordant_fraction_assumed": 0.15,
+          "effective_group_sd_assumed": 0.27748873851023215,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.8967644221548623,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.1
+        },
+        {
+          "approx_95_half_width": 0.06610339937204111,
+          "discordant_fraction_assumed": 0.15,
+          "effective_group_sd_assumed": 0.3016620625799671,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.8425600098497882,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.3
+        },
+        {
+          "approx_95_half_width": 0.07100644127233133,
+          "discordant_fraction_assumed": 0.15,
+          "effective_group_sd_assumed": 0.324037034920393,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.7882321703460871,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.5
+        },
+        {
+          "approx_95_half_width": 0.07083717657086355,
+          "discordant_fraction_assumed": 0.2,
+          "effective_group_sd_assumed": 0.3232645975048923,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.7901373251625536,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.1
+        },
+        {
+          "approx_95_half_width": 0.07700812979449996,
+          "discordant_fraction_assumed": 0.2,
+          "effective_group_sd_assumed": 0.35142566781611156,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.7207883131723485,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.3
+        },
+        {
+          "approx_95_half_width": 0.08272000075170097,
+          "discordant_fraction_assumed": 0.2,
+          "effective_group_sd_assumed": 0.3774917217635375,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.6588959734638823,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.5
+        },
+        {
+          "approx_95_half_width": 0.08751519024580194,
+          "discordant_fraction_assumed": 0.3,
+          "effective_group_sd_assumed": 0.39937451095431714,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.6101234943290468,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.1
+        },
+        {
+          "approx_95_half_width": 0.09513904217649308,
+          "discordant_fraction_assumed": 0.3,
+          "effective_group_sd_assumed": 0.43416586692184816,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.5399128286807408,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.3
+        },
+        {
+          "approx_95_half_width": 0.10219572480667745,
+          "discordant_fraction_assumed": 0.3,
+          "effective_group_sd_assumed": 0.4663689526544407,
+          "two_sided_alpha_05_power_for_10_point_effect": 0.48325789279024134,
+          "within_group_across_variants_and_seeds_correlation_assumed": 0.5
+        }
+      ],
+      "groups": 80,
+      "groups_per_family": 20,
+      "planning_elapsed_seconds_at_observed_rate": 19201.804664,
+      "planning_tokens_at_observed_rate": 3373780.0,
+      "question_panel_outcomes": 160,
+      "questions": 80,
+      "seed_panels": 2,
+      "structural_independent_units": 80,
+      "variants_per_group": 1
+    }
+  ],
+  "schema_version": 1,
+  "scope": "prospective_design_no_model_inference_no_new_holdout_outcomes",
+  "target_accuracy_difference": 0.1
+}

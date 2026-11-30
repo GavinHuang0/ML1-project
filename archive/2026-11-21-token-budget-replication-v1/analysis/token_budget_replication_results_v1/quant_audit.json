@@ -1,0 +1,3463 @@
+{
+  "all_three_unique_calls": 2555,
+  "analysis_id": "token-budget-replication-results-v1-independent-quant-audit",
+  "canonical_endpoint_rows_matched": 600,
+  "inference_limit": "Twelve inspected structural groups, two new fixed seed panels; neither forty nor sixty question-panel outcomes are independent fresh questions.",
+  "method": "No experiment modules imported. Exact-value plurality, token stopping, costs and shared-group two-panel bootstrap independently reproduced.",
+  "new_only_budget_equivalence": {
+    "actual_spending_equivalence_established": true,
+    "cost_accounting_complete": true,
+    "every_panel_within_predeclared_10_percent": true,
+    "exact_equal_spending_claim": false,
+    "interpretation": "Pooled cancellation cannot repair a panel that misses its declared spending tolerance; unreturned request costs remain unknown.",
+    "panel_ids": [
+      "panel-02",
+      "panel-03"
+    ],
+    "per_panel": {
+      "panel-02": {
+        "additional_tokens_by_arm": {
+          "communication": 129869,
+          "independent": 127892,
+          "self_revision": 131515
+        },
+        "cost_accounting_complete": true,
+        "relative_gap": 0.028328589747599553,
+        "requests_with_unknown_cost": 0,
+        "within_predeclared_10_percent": true
+      },
+      "panel-03": {
+        "additional_tokens_by_arm": {
+          "communication": 130664,
+          "independent": 127303,
+          "self_revision": 128979
+        },
+        "cost_accounting_complete": true,
+        "relative_gap": 0.02640157733910442,
+        "requests_with_unknown_cost": 0,
+        "within_predeclared_10_percent": true
+      }
+    },
+    "pooled_additional_tokens_by_arm": {
+      "communication": 260533,
+      "independent": 255195,
+      "self_revision": 260494
+    },
+    "pooled_relative_gap": 0.02091733772213411,
+    "pooled_within_predeclared_10_percent": true,
+    "requests_with_unknown_cost": 0
+  },
+  "new_only_paired_collective_bootstrap": [
+    {
+      "contrast": "communication_minus_self_revision",
+      "endpoint": "budget_pool",
+      "estimate": -0.1,
+      "interval_95": [
+        -0.2,
+        0.0
+      ],
+      "per_panel_discordance": {
+        "panel-02": {
+          "gains": [],
+          "losses": [
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-02"
+          ]
+        },
+        "panel-03": {
+          "gains": [
+            "full-v1-units-development-03",
+            "full-v1-units-development-05"
+          ],
+          "losses": [
+            "full-v1-algebra-development-03",
+            "full-v1-units-development-02",
+            "full-v1-units-development-04"
+          ]
+        }
+      }
+    },
+    {
+      "contrast": "communication_minus_independent",
+      "endpoint": "budget_pool",
+      "estimate": 0.0,
+      "interval_95": [
+        -0.18343749999999998,
+        0.0875
+      ],
+      "per_panel_discordance": {
+        "panel-02": {
+          "gains": [],
+          "losses": [
+            "full-v1-evidence-development-01"
+          ]
+        },
+        "panel-03": {
+          "gains": [
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-03",
+            "full-v1-units-development-05"
+          ],
+          "losses": [
+            "full-v1-evidence-development-01",
+            "full-v1-units-development-02"
+          ]
+        }
+      }
+    },
+    {
+      "contrast": "self_revision_minus_independent",
+      "endpoint": "budget_pool",
+      "estimate": 0.1,
+      "interval_95": [
+        -0.024999999999999994,
+        0.21250000000000002
+      ],
+      "per_panel_discordance": {
+        "panel-02": {
+          "gains": [
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-02"
+          ],
+          "losses": []
+        },
+        "panel-03": {
+          "gains": [
+            "full-v1-algebra-development-02",
+            "full-v1-algebra-development-03",
+            "full-v1-units-development-04"
+          ],
+          "losses": [
+            "full-v1-evidence-development-01"
+          ]
+        }
+      }
+    },
+    {
+      "contrast": "communication_minus_self_revision",
+      "endpoint": "first_new_panel",
+      "estimate": -0.024999999999999994,
+      "interval_95": [
+        -0.09999999999999999,
+        0.05
+      ],
+      "per_panel_discordance": {
+        "panel-02": {
+          "gains": [
+            "full-v1-reasoning-development-02"
+          ],
+          "losses": [
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-02"
+          ]
+        },
+        "panel-03": {
+          "gains": [
+            "full-v1-units-development-03"
+          ],
+          "losses": [
+            "full-v1-algebra-development-03"
+          ]
+        }
+      }
+    },
+    {
+      "contrast": "communication_minus_independent",
+      "endpoint": "first_new_panel",
+      "estimate": 0.0,
+      "interval_95": [
+        -0.09374999999999997,
+        0.07083333333333332
+      ],
+      "per_panel_discordance": {
+        "panel-02": {
+          "gains": [
+            "full-v1-reasoning-development-02"
+          ],
+          "losses": [
+            "full-v1-units-development-05"
+          ]
+        },
+        "panel-03": {
+          "gains": [
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-03"
+          ],
+          "losses": [
+            "full-v1-evidence-development-01",
+            "full-v1-units-development-02"
+          ]
+        }
+      }
+    },
+    {
+      "contrast": "self_revision_minus_independent",
+      "endpoint": "first_new_panel",
+      "estimate": 0.024999999999999994,
+      "interval_95": [
+        -0.10416666666666667,
+        0.14999999999999997
+      ],
+      "per_panel_discordance": {
+        "panel-02": {
+          "gains": [
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-02"
+          ],
+          "losses": [
+            "full-v1-units-development-05"
+          ]
+        },
+        "panel-03": {
+          "gains": [
+            "full-v1-algebra-development-02",
+            "full-v1-algebra-development-03"
+          ],
+          "losses": [
+            "full-v1-evidence-development-01",
+            "full-v1-units-development-02"
+          ]
+        }
+      }
+    }
+  ],
+  "new_only_physical_cost": {
+    "calls": 1711,
+    "input_tokens": 654066,
+    "loading_seconds": 3283.7260353,
+    "output_tokens": 189379,
+    "request_seconds": 4592.058080100207,
+    "total_tokens": 843445
+  },
+  "original_gain_recurrence": {
+    "limitation": "These cases were selected after seeing the original favorable panel; all questions remain in the replication primary.",
+    "questions": [
+      {
+        "additional_panels_with_self_only_advantage": 1,
+        "family": "algebra",
+        "group_id": "full-v1-algebra-rectangle_perimeter",
+        "panels": {
+          "panel-01": {
+            "answers": {
+              "communication": "8",
+              "independent": "8",
+              "self_revision": "5"
+            },
+            "correct": {
+              "communication": false,
+              "independent": false,
+              "self_revision": true
+            },
+            "self_only_advantage": true
+          },
+          "panel-02": {
+            "answers": {
+              "communication": null,
+              "independent": "12",
+              "self_revision": null
+            },
+            "correct": {
+              "communication": false,
+              "independent": false,
+              "self_revision": false
+            },
+            "self_only_advantage": false
+          },
+          "panel-03": {
+            "answers": {
+              "communication": "28",
+              "independent": "20",
+              "self_revision": "5"
+            },
+            "correct": {
+              "communication": false,
+              "independent": false,
+              "self_revision": true
+            },
+            "self_only_advantage": true
+          }
+        },
+        "question_id": "full-v1-algebra-development-03"
+      },
+      {
+        "additional_panels_with_self_only_advantage": 0,
+        "family": "algebra",
+        "group_id": "full-v1-algebra-mixture",
+        "panels": {
+          "panel-01": {
+            "answers": {
+              "communication": "899/50",
+              "independent": "40/3",
+              "self_revision": "8"
+            },
+            "correct": {
+              "communication": false,
+              "independent": false,
+              "self_revision": true
+            },
+            "self_only_advantage": true
+          },
+          "panel-02": {
+            "answers": {
+              "communication": null,
+              "independent": null,
+              "self_revision": "10"
+            },
+            "correct": {
+              "communication": false,
+              "independent": false,
+              "self_revision": false
+            },
+            "self_only_advantage": false
+          },
+          "panel-03": {
+            "answers": {
+              "communication": "-24",
+              "independent": null,
+              "self_revision": "-24"
+            },
+            "correct": {
+              "communication": false,
+              "independent": false,
+              "self_revision": false
+            },
+            "self_only_advantage": false
+          }
+        },
+        "question_id": "full-v1-algebra-development-04"
+      },
+      {
+        "additional_panels_with_self_only_advantage": 0,
+        "family": "units",
+        "group_id": "full-v1-units-average_with_pause",
+        "panels": {
+          "panel-01": {
+            "answers": {
+              "communication": "1200/23",
+              "independent": "481/540",
+              "self_revision": "32400/481"
+            },
+            "correct": {
+              "communication": false,
+              "independent": false,
+              "self_revision": true
+            },
+            "self_only_advantage": true
+          },
+          "panel-02": {
+            "answers": {
+              "communication": "2624400/481",
+              "independent": "481/540",
+              "self_revision": "2624400/481"
+            },
+            "correct": {
+              "communication": false,
+              "independent": false,
+              "self_revision": false
+            },
+            "self_only_advantage": false
+          },
+          "panel-03": {
+            "answers": {
+              "communication": "32400/481",
+              "independent": "481/540",
+              "self_revision": null
+            },
+            "correct": {
+              "communication": true,
+              "independent": false,
+              "self_revision": false
+            },
+            "self_only_advantage": false
+          }
+        },
+        "question_id": "full-v1-units-development-05"
+      }
+    ],
+    "role": "retrospective_case_focus_not_a_new_primary_endpoint",
+    "selected_questions": 3,
+    "selection_rule": "self_correct_both_other_arms_incorrect_at_original_budget_endpoint",
+    "selection_source": "panel-01"
+  },
+  "panels": {
+    "panel-01": {
+      "arms": {
+        "communication": {
+          "additional_cost": {
+            "calls": 126,
+            "input_tokens": 118072,
+            "loading_seconds": 223.3307621,
+            "output_tokens": 14128,
+            "request_seconds": 326.7295828999486,
+            "total_tokens": 132200
+          },
+          "new_correct_outputs": 35,
+          "new_output_accuracy": 0.2777777777777778,
+          "new_output_weighting": "descriptive_output_weighted",
+          "oracle_candidate_availability_count": 10,
+          "oracle_candidate_availability_questions": [
+            "full-v1-reasoning-development-01",
+            "full-v1-reasoning-development-05",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-algebra-development-02",
+            "full-v1-algebra-development-03",
+            "full-v1-algebra-development-04",
+            "full-v1-units-development-01",
+            "full-v1-units-development-02",
+            "full-v1-units-development-03"
+          ]
+        },
+        "independent": {
+          "additional_cost": {
+            "calls": 383,
+            "input_tokens": 84412,
+            "loading_seconds": 682.289469,
+            "output_tokens": 41173,
+            "request_seconds": 963.5306352999978,
+            "total_tokens": 125585
+          },
+          "new_correct_outputs": 80,
+          "new_output_accuracy": 0.20887728459530025,
+          "new_output_weighting": "descriptive_output_weighted",
+          "oracle_candidate_availability_count": 9,
+          "oracle_candidate_availability_questions": [
+            "full-v1-reasoning-development-01",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-algebra-development-04",
+            "full-v1-units-development-01",
+            "full-v1-units-development-02",
+            "full-v1-units-development-03",
+            "full-v1-units-development-04",
+            "full-v1-units-development-05"
+          ]
+        },
+        "self_revision": {
+          "additional_cost": {
+            "calls": 235,
+            "input_tokens": 99510,
+            "loading_seconds": 419.5665772,
+            "output_tokens": 26934,
+            "request_seconds": 603.4373941999656,
+            "total_tokens": 126444
+          },
+          "new_correct_outputs": 65,
+          "new_output_accuracy": 0.2765957446808511,
+          "new_output_weighting": "descriptive_output_weighted",
+          "oracle_candidate_availability_count": 11,
+          "oracle_candidate_availability_questions": [
+            "full-v1-reasoning-development-01",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-algebra-development-02",
+            "full-v1-algebra-development-03",
+            "full-v1-algebra-development-04",
+            "full-v1-units-development-01",
+            "full-v1-units-development-02",
+            "full-v1-units-development-03",
+            "full-v1-units-development-04",
+            "full-v1-units-development-05"
+          ]
+        }
+      },
+      "budget_target_distribution": {
+        "max": 7741,
+        "mean": 6159.8,
+        "median": 6000.0,
+        "min": 6000,
+        "n": 20,
+        "sum": 123196
+      },
+      "endpoints": {
+        "communication:budget_pool": {
+          "abstentions": 3,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 1,
+            "reasoning": 1,
+            "units": 2
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01",
+            "full-v1-units-development-03"
+          ],
+          "correct_questions": 5,
+          "gains_over_R0": [
+            "full-v1-units-development-03"
+          ],
+          "losses_from_R0": []
+        },
+        "communication:first_new_panel": {
+          "abstentions": 7,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 1,
+            "reasoning": 1,
+            "units": 1
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01"
+          ],
+          "correct_questions": 4,
+          "gains_over_R0": [],
+          "losses_from_R0": []
+        },
+        "communication:latest_complete_panel": {
+          "abstentions": 7,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 1,
+            "reasoning": 1,
+            "units": 1
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01"
+          ],
+          "correct_questions": 4,
+          "gains_over_R0": [],
+          "losses_from_R0": []
+        },
+        "communication:posthoc_first_ten_pool": {
+          "abstentions": 4,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 1,
+            "reasoning": 1,
+            "units": 1
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01"
+          ],
+          "correct_questions": 4,
+          "gains_over_R0": [],
+          "losses_from_R0": []
+        },
+        "independent:budget_pool": {
+          "abstentions": 3,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 1,
+            "reasoning": 1,
+            "units": 2
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01",
+            "full-v1-units-development-03"
+          ],
+          "correct_questions": 5,
+          "gains_over_R0": [
+            "full-v1-units-development-03"
+          ],
+          "losses_from_R0": []
+        },
+        "independent:first_new_panel": {
+          "abstentions": 13,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 0,
+            "reasoning": 1,
+            "units": 1
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01"
+          ],
+          "correct_questions": 3,
+          "gains_over_R0": [],
+          "losses_from_R0": [
+            "full-v1-evidence-development-01"
+          ]
+        },
+        "independent:latest_complete_panel": {
+          "abstentions": 11,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 0,
+            "reasoning": 1,
+            "units": 2
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01",
+            "full-v1-units-development-02"
+          ],
+          "correct_questions": 4,
+          "gains_over_R0": [
+            "full-v1-units-development-02"
+          ],
+          "losses_from_R0": [
+            "full-v1-evidence-development-01"
+          ]
+        },
+        "independent:posthoc_first_ten_pool": {
+          "abstentions": 5,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 1,
+            "reasoning": 1,
+            "units": 2
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01",
+            "full-v1-units-development-03"
+          ],
+          "correct_questions": 5,
+          "gains_over_R0": [
+            "full-v1-units-development-03"
+          ],
+          "losses_from_R0": []
+        },
+        "self_revision:budget_pool": {
+          "abstentions": 6,
+          "by_family": {
+            "algebra": 3,
+            "evidence": 1,
+            "reasoning": 1,
+            "units": 3
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-algebra-development-03",
+            "full-v1-algebra-development-04",
+            "full-v1-units-development-01",
+            "full-v1-units-development-03",
+            "full-v1-units-development-05"
+          ],
+          "correct_questions": 8,
+          "gains_over_R0": [
+            "full-v1-algebra-development-03",
+            "full-v1-algebra-development-04",
+            "full-v1-units-development-03",
+            "full-v1-units-development-05"
+          ],
+          "losses_from_R0": []
+        },
+        "self_revision:first_new_panel": {
+          "abstentions": 11,
+          "by_family": {
+            "algebra": 2,
+            "evidence": 1,
+            "reasoning": 1,
+            "units": 2
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-algebra-development-03",
+            "full-v1-units-development-01",
+            "full-v1-units-development-03"
+          ],
+          "correct_questions": 6,
+          "gains_over_R0": [
+            "full-v1-algebra-development-03",
+            "full-v1-units-development-03"
+          ],
+          "losses_from_R0": []
+        },
+        "self_revision:latest_complete_panel": {
+          "abstentions": 8,
+          "by_family": {
+            "algebra": 2,
+            "evidence": 0,
+            "reasoning": 1,
+            "units": 3
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-algebra-development-03",
+            "full-v1-units-development-01",
+            "full-v1-units-development-03",
+            "full-v1-units-development-05"
+          ],
+          "correct_questions": 6,
+          "gains_over_R0": [
+            "full-v1-algebra-development-03",
+            "full-v1-units-development-03",
+            "full-v1-units-development-05"
+          ],
+          "losses_from_R0": [
+            "full-v1-evidence-development-01"
+          ]
+        },
+        "self_revision:posthoc_first_ten_pool": {
+          "abstentions": 7,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 1,
+            "reasoning": 1,
+            "units": 2
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01",
+            "full-v1-units-development-03"
+          ],
+          "correct_questions": 5,
+          "gains_over_R0": [
+            "full-v1-units-development-03"
+          ],
+          "losses_from_R0": []
+        },
+        "shared:shared_initial": {
+          "abstentions": 8,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 1,
+            "reasoning": 1,
+            "units": 1
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01"
+          ],
+          "correct_questions": 4,
+          "gains_over_R0": [],
+          "losses_from_R0": []
+        }
+      },
+      "hardware_snapshot": {
+        "architecture": "AMD64",
+        "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+        "cpu_count": 16,
+        "hostname_sha256": "05923234c2ba44a773036d74cefb6f4b01c6daa0186e82d6d0403796207c232d",
+        "memory_bytes": 33514393600,
+        "nvidia_gpu_and_driver": "NVIDIA GeForce RTX 4070 SUPER, 12282 MiB, 621.24",
+        "platform": "Windows-11-10.0.26300-SP0"
+      },
+      "initial_cost": {
+        "calls": 100,
+        "input_tokens": 22450,
+        "loading_seconds": 178.0579068,
+        "output_tokens": 10993,
+        "request_seconds": 253.5636816000042,
+        "total_tokens": 33443
+      },
+      "loading_fraction": 0.7000753561294616,
+      "local_gap_distribution": {
+        "max": 0.14343994778067892,
+        "mean": 0.07316194679322775,
+        "median": 0.05505596698882964,
+        "min": 0.020669164190673106,
+        "n": 20,
+        "sum": 1.463238935864555
+      },
+      "matched_endpoint_rows": 200,
+      "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "output_cap_stops": 0,
+      "panel_id": "panel-01",
+      "per_question_budgets": [
+        {
+          "additional_tokens": {
+            "communication": 6400,
+            "independent": 6058,
+            "self_revision": 6038
+          },
+          "family": "reasoning",
+          "group_id": "full-v1-reasoning-two_red",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.05995362702881746,
+          "new_calls": {
+            "communication": 6,
+            "independent": 20,
+            "self_revision": 13
+          },
+          "overshoot_tokens": {
+            "communication": 400,
+            "independent": 58,
+            "self_revision": 38
+          },
+          "partial_panel_calls": {
+            "communication": 1,
+            "independent": 0,
+            "self_revision": 3
+          },
+          "question_id": "full-v1-reasoning-development-01",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6883,
+            "independent": 6080,
+            "self_revision": 6109
+          },
+          "family": "reasoning",
+          "group_id": "full-v1-reasoning-red_given_any_red",
+          "local_gap_exceeds_10_percent": true,
+          "local_spending_gap": 0.13207236842105252,
+          "new_calls": {
+            "communication": 6,
+            "independent": 19,
+            "self_revision": 10
+          },
+          "overshoot_tokens": {
+            "communication": 883,
+            "independent": 80,
+            "self_revision": 109
+          },
+          "partial_panel_calls": {
+            "communication": 1,
+            "independent": 4,
+            "self_revision": 0
+          },
+          "question_id": "full-v1-reasoning-development-02",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 7007,
+            "independent": 6128,
+            "self_revision": 6140
+          },
+          "family": "reasoning",
+          "group_id": "full-v1-reasoning-red_given_any_red",
+          "local_gap_exceeds_10_percent": true,
+          "local_spending_gap": 0.14343994778067892,
+          "new_calls": {
+            "communication": 7,
+            "independent": 19,
+            "self_revision": 11
+          },
+          "overshoot_tokens": {
+            "communication": 1007,
+            "independent": 128,
+            "self_revision": 140
+          },
+          "partial_panel_calls": {
+            "communication": 2,
+            "independent": 4,
+            "self_revision": 1
+          },
+          "question_id": "full-v1-reasoning-development-03",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6032,
+            "independent": 6060,
+            "self_revision": 6330
+          },
+          "family": "reasoning",
+          "group_id": "full-v1-reasoning-one_of_each",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.04940318302387259,
+          "new_calls": {
+            "communication": 5,
+            "independent": 17,
+            "self_revision": 11
+          },
+          "overshoot_tokens": {
+            "communication": 0,
+            "independent": 28,
+            "self_revision": 298
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 2,
+            "self_revision": 1
+          },
+          "question_id": "full-v1-reasoning-development-04",
+          "target": 6032
+        },
+        {
+          "additional_tokens": {
+            "communication": 6855,
+            "independent": 6036,
+            "self_revision": 6071
+          },
+          "family": "reasoning",
+          "group_id": "full-v1-reasoning-one_of_each",
+          "local_gap_exceeds_10_percent": true,
+          "local_spending_gap": 0.13568588469184895,
+          "new_calls": {
+            "communication": 6,
+            "independent": 17,
+            "self_revision": 10
+          },
+          "overshoot_tokens": {
+            "communication": 855,
+            "independent": 36,
+            "self_revision": 71
+          },
+          "partial_panel_calls": {
+            "communication": 1,
+            "independent": 2,
+            "self_revision": 0
+          },
+          "question_id": "full-v1-reasoning-development-05",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6851,
+            "independent": 6164,
+            "self_revision": 6022
+          },
+          "family": "evidence",
+          "group_id": "full-v1-evidence-one_positive",
+          "local_gap_exceeds_10_percent": true,
+          "local_spending_gap": 0.13766190634340747,
+          "new_calls": {
+            "communication": 6,
+            "independent": 16,
+            "self_revision": 10
+          },
+          "overshoot_tokens": {
+            "communication": 851,
+            "independent": 164,
+            "self_revision": 22
+          },
+          "partial_panel_calls": {
+            "communication": 1,
+            "independent": 1,
+            "self_revision": 0
+          },
+          "question_id": "full-v1-evidence-development-01",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6239,
+            "independent": 6333,
+            "self_revision": 6625
+          },
+          "family": "evidence",
+          "group_id": "full-v1-evidence-three_majority_positive",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.06186888924507139,
+          "new_calls": {
+            "communication": 5,
+            "independent": 15,
+            "self_revision": 10
+          },
+          "overshoot_tokens": {
+            "communication": 0,
+            "independent": 94,
+            "self_revision": 386
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 0,
+            "self_revision": 0
+          },
+          "question_id": "full-v1-evidence-development-02",
+          "target": 6239
+        },
+        {
+          "additional_tokens": {
+            "communication": 6887,
+            "independent": 7066,
+            "self_revision": 7082
+          },
+          "family": "evidence",
+          "group_id": "full-v1-evidence-three_majority_positive",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.02831421518803534,
+          "new_calls": {
+            "communication": 5,
+            "independent": 17,
+            "self_revision": 10
+          },
+          "overshoot_tokens": {
+            "communication": 0,
+            "independent": 179,
+            "self_revision": 195
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 2,
+            "self_revision": 0
+          },
+          "question_id": "full-v1-evidence-development-03",
+          "target": 6887
+        },
+        {
+          "additional_tokens": {
+            "communication": 6297,
+            "independent": 6328,
+            "self_revision": 6570
+          },
+          "family": "evidence",
+          "group_id": "full-v1-evidence-four_majority_positive_query_zero",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.043353978084802236,
+          "new_calls": {
+            "communication": 5,
+            "independent": 15,
+            "self_revision": 9
+          },
+          "overshoot_tokens": {
+            "communication": 0,
+            "independent": 31,
+            "self_revision": 273
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 0,
+            "self_revision": 4
+          },
+          "question_id": "full-v1-evidence-development-04",
+          "target": 6297
+        },
+        {
+          "additional_tokens": {
+            "communication": 7741,
+            "independent": 7869,
+            "self_revision": 7901
+          },
+          "family": "evidence",
+          "group_id": "full-v1-evidence-four_majority_positive_query_zero",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.020669164190673106,
+          "new_calls": {
+            "communication": 5,
+            "independent": 18,
+            "self_revision": 11
+          },
+          "overshoot_tokens": {
+            "communication": 0,
+            "independent": 128,
+            "self_revision": 160
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 3,
+            "self_revision": 1
+          },
+          "question_id": "full-v1-evidence-development-05",
+          "target": 7741
+        },
+        {
+          "additional_tokens": {
+            "communication": 6410,
+            "independent": 6184,
+            "self_revision": 6379
+          },
+          "family": "algebra",
+          "group_id": "full-v1-algebra-affine",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.036545924967658516,
+          "new_calls": {
+            "communication": 10,
+            "independent": 26,
+            "self_revision": 17
+          },
+          "overshoot_tokens": {
+            "communication": 410,
+            "independent": 184,
+            "self_revision": 379
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 1,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-algebra-development-01",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6751,
+            "independent": 6278,
+            "self_revision": 6053
+          },
+          "family": "algebra",
+          "group_id": "full-v1-algebra-rectangle_perimeter",
+          "local_gap_exceeds_10_percent": true,
+          "local_spending_gap": 0.1153147199735669,
+          "new_calls": {
+            "communication": 7,
+            "independent": 22,
+            "self_revision": 13
+          },
+          "overshoot_tokens": {
+            "communication": 751,
+            "independent": 278,
+            "self_revision": 53
+          },
+          "partial_panel_calls": {
+            "communication": 2,
+            "independent": 2,
+            "self_revision": 3
+          },
+          "question_id": "full-v1-algebra-development-02",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6640,
+            "independent": 6000,
+            "self_revision": 6140
+          },
+          "family": "algebra",
+          "group_id": "full-v1-algebra-rectangle_perimeter",
+          "local_gap_exceeds_10_percent": true,
+          "local_spending_gap": 0.10666666666666669,
+          "new_calls": {
+            "communication": 7,
+            "independent": 21,
+            "self_revision": 13
+          },
+          "overshoot_tokens": {
+            "communication": 640,
+            "independent": 0,
+            "self_revision": 140
+          },
+          "partial_panel_calls": {
+            "communication": 2,
+            "independent": 1,
+            "self_revision": 3
+          },
+          "question_id": "full-v1-algebra-development-03",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6483,
+            "independent": 6367,
+            "self_revision": 6349
+          },
+          "family": "algebra",
+          "group_id": "full-v1-algebra-mixture",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.021105685934792895,
+          "new_calls": {
+            "communication": 6,
+            "independent": 17,
+            "self_revision": 12
+          },
+          "overshoot_tokens": {
+            "communication": 483,
+            "independent": 367,
+            "self_revision": 349
+          },
+          "partial_panel_calls": {
+            "communication": 1,
+            "independent": 2,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-algebra-development-04",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6920,
+            "independent": 6264,
+            "self_revision": 6229
+          },
+          "family": "algebra",
+          "group_id": "full-v1-algebra-mixture",
+          "local_gap_exceeds_10_percent": true,
+          "local_spending_gap": 0.11093273398619363,
+          "new_calls": {
+            "communication": 6,
+            "independent": 19,
+            "self_revision": 12
+          },
+          "overshoot_tokens": {
+            "communication": 920,
+            "independent": 264,
+            "self_revision": 229
+          },
+          "partial_panel_calls": {
+            "communication": 1,
+            "independent": 4,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-algebra-development-05",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6162,
+            "independent": 6114,
+            "self_revision": 6024
+          },
+          "family": "units",
+          "group_id": "full-v1-units-speed_minutes",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.02290836653386452,
+          "new_calls": {
+            "communication": 8,
+            "independent": 24,
+            "self_revision": 15
+          },
+          "overshoot_tokens": {
+            "communication": 162,
+            "independent": 114,
+            "self_revision": 24
+          },
+          "partial_panel_calls": {
+            "communication": 3,
+            "independent": 4,
+            "self_revision": 0
+          },
+          "question_id": "full-v1-units-development-01",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6181,
+            "independent": 6054,
+            "self_revision": 6014
+          },
+          "family": "units",
+          "group_id": "full-v1-units-two_inflows_and_drain",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.02776854007316265,
+          "new_calls": {
+            "communication": 7,
+            "independent": 21,
+            "self_revision": 12
+          },
+          "overshoot_tokens": {
+            "communication": 181,
+            "independent": 54,
+            "self_revision": 14
+          },
+          "partial_panel_calls": {
+            "communication": 2,
+            "independent": 1,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-units-development-02",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6302,
+            "independent": 6001,
+            "self_revision": 6144
+          },
+          "family": "units",
+          "group_id": "full-v1-units-two_inflows_and_drain",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.050158306948841824,
+          "new_calls": {
+            "communication": 6,
+            "independent": 21,
+            "self_revision": 12
+          },
+          "overshoot_tokens": {
+            "communication": 302,
+            "independent": 1,
+            "self_revision": 144
+          },
+          "partial_panel_calls": {
+            "communication": 1,
+            "independent": 1,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-units-development-03",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6489,
+            "independent": 6190,
+            "self_revision": 6221
+          },
+          "family": "units",
+          "group_id": "full-v1-units-average_with_pause",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.04830371567043623,
+          "new_calls": {
+            "communication": 6,
+            "independent": 20,
+            "self_revision": 12
+          },
+          "overshoot_tokens": {
+            "communication": 489,
+            "independent": 190,
+            "self_revision": 221
+          },
+          "partial_panel_calls": {
+            "communication": 1,
+            "independent": 0,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-units-development-04",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6670,
+            "independent": 6011,
+            "self_revision": 6003
+          },
+          "family": "units",
+          "group_id": "full-v1-units-average_with_pause",
+          "local_gap_exceeds_10_percent": true,
+          "local_spending_gap": 0.11111111111111116,
+          "new_calls": {
+            "communication": 7,
+            "independent": 19,
+            "self_revision": 12
+          },
+          "overshoot_tokens": {
+            "communication": 670,
+            "independent": 11,
+            "self_revision": 3
+          },
+          "partial_panel_calls": {
+            "communication": 2,
+            "independent": 4,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-units-development-05",
+          "target": 6000
+        }
+      ],
+      "physical_cost": {
+        "calls": 844,
+        "input_tokens": 324444,
+        "loading_seconds": 1503.2447151,
+        "output_tokens": 93228,
+        "request_seconds": 2147.2612939999162,
+        "total_tokens": 417672
+      },
+      "physical_status_counts": {
+        "calculator_error": 22,
+        "eligible": 791,
+        "eligible_correct": 200,
+        "eligible_wrong": 591,
+        "probability_out_of_range": 31
+      },
+      "questions_with_local_gap_above_10_percent": [
+        "full-v1-reasoning-development-02",
+        "full-v1-reasoning-development-03",
+        "full-v1-reasoning-development-05",
+        "full-v1-evidence-development-01",
+        "full-v1-algebra-development-02",
+        "full-v1-algebra-development-03",
+        "full-v1-algebra-development-05",
+        "full-v1-units-development-05"
+      ],
+      "request_costs_complete": true,
+      "runtime": "0.40.16",
+      "times": {
+        "local_timezone": "America/New_York (UTC-05:00 on these November dates)",
+        "started_at": "2026-11-21T05:28:38.221474+00:00",
+        "started_at_eastern": "2026-11-21T00:28:38.221474-05:00",
+        "updated_at": "2026-11-21T06:05:59.618121+00:00",
+        "updated_at_eastern": "2026-11-21T01:05:59.618121-05:00"
+      }
+    },
+    "panel-02": {
+      "arms": {
+        "communication": {
+          "additional_cost": {
+            "calls": 124,
+            "input_tokens": 116305,
+            "loading_seconds": 238.0055923,
+            "output_tokens": 13564,
+            "request_seconds": 338.8090219000587,
+            "total_tokens": 129869
+          },
+          "new_correct_outputs": 28,
+          "new_output_accuracy": 0.22580645161290322,
+          "new_output_weighting": "descriptive_output_weighted",
+          "oracle_candidate_availability_count": 7,
+          "oracle_candidate_availability_questions": [
+            "full-v1-reasoning-development-01",
+            "full-v1-reasoning-development-02",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01",
+            "full-v1-units-development-02",
+            "full-v1-units-development-03"
+          ]
+        },
+        "independent": {
+          "additional_cost": {
+            "calls": 389,
+            "input_tokens": 85826,
+            "loading_seconds": 747.3780171,
+            "output_tokens": 42066,
+            "request_seconds": 1035.8043368999497,
+            "total_tokens": 127892
+          },
+          "new_correct_outputs": 88,
+          "new_output_accuracy": 0.2262210796915167,
+          "new_output_weighting": "descriptive_output_weighted",
+          "oracle_candidate_availability_count": 11,
+          "oracle_candidate_availability_questions": [
+            "full-v1-reasoning-development-01",
+            "full-v1-reasoning-development-03",
+            "full-v1-reasoning-development-04",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-01",
+            "full-v1-units-development-02",
+            "full-v1-units-development-03",
+            "full-v1-units-development-04",
+            "full-v1-units-development-05"
+          ]
+        },
+        "self_revision": {
+          "additional_cost": {
+            "calls": 242,
+            "input_tokens": 102943,
+            "loading_seconds": 464.2332571,
+            "output_tokens": 28572,
+            "request_seconds": 658.2224317001237,
+            "total_tokens": 131515
+          },
+          "new_correct_outputs": 53,
+          "new_output_accuracy": 0.2190082644628099,
+          "new_output_weighting": "descriptive_output_weighted",
+          "oracle_candidate_availability_count": 11,
+          "oracle_candidate_availability_questions": [
+            "full-v1-reasoning-development-01",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-algebra-development-02",
+            "full-v1-algebra-development-03",
+            "full-v1-algebra-development-04",
+            "full-v1-algebra-development-05",
+            "full-v1-units-development-01",
+            "full-v1-units-development-02",
+            "full-v1-units-development-03",
+            "full-v1-units-development-04"
+          ]
+        }
+      },
+      "budget_target_distribution": {
+        "max": 7153,
+        "mean": 6228,
+        "median": 6000.0,
+        "min": 6000,
+        "n": 20,
+        "sum": 124560
+      },
+      "endpoints": {
+        "communication:budget_pool": {
+          "abstentions": 6,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 0,
+            "reasoning": 1,
+            "units": 1
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01"
+          ],
+          "correct_questions": 3,
+          "gains_over_R0": [],
+          "losses_from_R0": []
+        },
+        "communication:first_new_panel": {
+          "abstentions": 9,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 0,
+            "reasoning": 2,
+            "units": 1
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-reasoning-development-02",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01"
+          ],
+          "correct_questions": 4,
+          "gains_over_R0": [
+            "full-v1-reasoning-development-02"
+          ],
+          "losses_from_R0": []
+        },
+        "communication:latest_complete_panel": {
+          "abstentions": 9,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 0,
+            "reasoning": 2,
+            "units": 1
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-reasoning-development-02",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01"
+          ],
+          "correct_questions": 4,
+          "gains_over_R0": [
+            "full-v1-reasoning-development-02"
+          ],
+          "losses_from_R0": []
+        },
+        "communication:posthoc_first_ten_pool": {
+          "abstentions": 7,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 0,
+            "reasoning": 1,
+            "units": 1
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01"
+          ],
+          "correct_questions": 3,
+          "gains_over_R0": [],
+          "losses_from_R0": []
+        },
+        "independent:budget_pool": {
+          "abstentions": 6,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 1,
+            "reasoning": 1,
+            "units": 1
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01"
+          ],
+          "correct_questions": 4,
+          "gains_over_R0": [
+            "full-v1-evidence-development-01"
+          ],
+          "losses_from_R0": []
+        },
+        "independent:first_new_panel": {
+          "abstentions": 15,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 0,
+            "reasoning": 1,
+            "units": 2
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01",
+            "full-v1-units-development-05"
+          ],
+          "correct_questions": 4,
+          "gains_over_R0": [
+            "full-v1-units-development-05"
+          ],
+          "losses_from_R0": []
+        },
+        "independent:latest_complete_panel": {
+          "abstentions": 11,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 1,
+            "reasoning": 2,
+            "units": 1
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-reasoning-development-03",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01"
+          ],
+          "correct_questions": 5,
+          "gains_over_R0": [
+            "full-v1-reasoning-development-03",
+            "full-v1-evidence-development-01"
+          ],
+          "losses_from_R0": []
+        },
+        "independent:posthoc_first_ten_pool": {
+          "abstentions": 8,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 1,
+            "reasoning": 1,
+            "units": 2
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01",
+            "full-v1-units-development-02"
+          ],
+          "correct_questions": 5,
+          "gains_over_R0": [
+            "full-v1-evidence-development-01",
+            "full-v1-units-development-02"
+          ],
+          "losses_from_R0": []
+        },
+        "self_revision:budget_pool": {
+          "abstentions": 4,
+          "by_family": {
+            "algebra": 2,
+            "evidence": 1,
+            "reasoning": 1,
+            "units": 2
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-01",
+            "full-v1-units-development-02"
+          ],
+          "correct_questions": 6,
+          "gains_over_R0": [
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-02"
+          ],
+          "losses_from_R0": []
+        },
+        "self_revision:first_new_panel": {
+          "abstentions": 10,
+          "by_family": {
+            "algebra": 2,
+            "evidence": 0,
+            "reasoning": 1,
+            "units": 2
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-01",
+            "full-v1-units-development-02"
+          ],
+          "correct_questions": 5,
+          "gains_over_R0": [
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-02"
+          ],
+          "losses_from_R0": []
+        },
+        "self_revision:latest_complete_panel": {
+          "abstentions": 11,
+          "by_family": {
+            "algebra": 2,
+            "evidence": 0,
+            "reasoning": 1,
+            "units": 2
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-01",
+            "full-v1-units-development-02"
+          ],
+          "correct_questions": 5,
+          "gains_over_R0": [
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-02"
+          ],
+          "losses_from_R0": []
+        },
+        "self_revision:posthoc_first_ten_pool": {
+          "abstentions": 4,
+          "by_family": {
+            "algebra": 2,
+            "evidence": 1,
+            "reasoning": 1,
+            "units": 2
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-01",
+            "full-v1-units-development-02"
+          ],
+          "correct_questions": 6,
+          "gains_over_R0": [
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-02"
+          ],
+          "losses_from_R0": []
+        },
+        "shared:shared_initial": {
+          "abstentions": 11,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 0,
+            "reasoning": 1,
+            "units": 1
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01"
+          ],
+          "correct_questions": 3,
+          "gains_over_R0": [],
+          "losses_from_R0": []
+        }
+      },
+      "hardware_snapshot": {
+        "architecture": "AMD64",
+        "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+        "cpu_count": 16,
+        "hostname_sha256": "05923234c2ba44a773036d74cefb6f4b01c6daa0186e82d6d0403796207c232d",
+        "memory_bytes": 33514393600,
+        "nvidia_gpu_and_driver": "NVIDIA GeForce RTX 4070 SUPER, 12282 MiB, 621.24",
+        "platform": "Windows-11-10.0.26300-SP0"
+      },
+      "initial_cost": {
+        "calls": 100,
+        "input_tokens": 22450,
+        "loading_seconds": 194.6657549,
+        "output_tokens": 11291,
+        "request_seconds": 269.48454829990806,
+        "total_tokens": 33741
+      },
+      "loading_fraction": 0.7141849870713444,
+      "local_gap_distribution": {
+        "max": 0.14164074013427208,
+        "mean": 0.06636618918501903,
+        "median": 0.06181320282249414,
+        "min": 0.03107113654946847,
+        "n": 20,
+        "sum": 1.3273237837003806
+      },
+      "matched_endpoint_rows": 200,
+      "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "output_cap_stops": 2,
+      "panel_id": "panel-02",
+      "per_question_budgets": [
+        {
+          "additional_tokens": {
+            "communication": 6532,
+            "independent": 6078,
+            "self_revision": 6352
+          },
+          "family": "reasoning",
+          "group_id": "full-v1-reasoning-two_red",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.07469562356038173,
+          "new_calls": {
+            "communication": 7,
+            "independent": 21,
+            "self_revision": 13
+          },
+          "overshoot_tokens": {
+            "communication": 532,
+            "independent": 78,
+            "self_revision": 352
+          },
+          "partial_panel_calls": {
+            "communication": 2,
+            "independent": 1,
+            "self_revision": 3
+          },
+          "question_id": "full-v1-reasoning-development-01",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6387,
+            "independent": 6456,
+            "self_revision": 6612
+          },
+          "family": "reasoning",
+          "group_id": "full-v1-reasoning-red_given_any_red",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.03522780648191648,
+          "new_calls": {
+            "communication": 5,
+            "independent": 19,
+            "self_revision": 9
+          },
+          "overshoot_tokens": {
+            "communication": 0,
+            "independent": 69,
+            "self_revision": 225
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 4,
+            "self_revision": 4
+          },
+          "question_id": "full-v1-reasoning-development-02",
+          "target": 6387
+        },
+        {
+          "additional_tokens": {
+            "communication": 6169,
+            "independent": 6087,
+            "self_revision": 6501
+          },
+          "family": "reasoning",
+          "group_id": "full-v1-reasoning-red_given_any_red",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.0680137999014292,
+          "new_calls": {
+            "communication": 6,
+            "independent": 18,
+            "self_revision": 12
+          },
+          "overshoot_tokens": {
+            "communication": 169,
+            "independent": 87,
+            "self_revision": 501
+          },
+          "partial_panel_calls": {
+            "communication": 1,
+            "independent": 3,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-reasoning-development-03",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6181,
+            "independent": 6494,
+            "self_revision": 6447
+          },
+          "family": "reasoning",
+          "group_id": "full-v1-reasoning-one_of_each",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.05063905516906653,
+          "new_calls": {
+            "communication": 5,
+            "independent": 19,
+            "self_revision": 12
+          },
+          "overshoot_tokens": {
+            "communication": 0,
+            "independent": 313,
+            "self_revision": 266
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 4,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-reasoning-development-04",
+          "target": 6181
+        },
+        {
+          "additional_tokens": {
+            "communication": 6487,
+            "independent": 6563,
+            "self_revision": 6870
+          },
+          "family": "reasoning",
+          "group_id": "full-v1-reasoning-one_of_each",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.05904115924156006,
+          "new_calls": {
+            "communication": 5,
+            "independent": 19,
+            "self_revision": 12
+          },
+          "overshoot_tokens": {
+            "communication": 0,
+            "independent": 76,
+            "self_revision": 383
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 4,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-reasoning-development-05",
+          "target": 6487
+        },
+        {
+          "additional_tokens": {
+            "communication": 6623,
+            "independent": 6956,
+            "self_revision": 7272
+          },
+          "family": "evidence",
+          "group_id": "full-v1-evidence-one_positive",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.09799184659519855,
+          "new_calls": {
+            "communication": 5,
+            "independent": 18,
+            "self_revision": 11
+          },
+          "overshoot_tokens": {
+            "communication": 0,
+            "independent": 333,
+            "self_revision": 649
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 3,
+            "self_revision": 1
+          },
+          "question_id": "full-v1-evidence-development-01",
+          "target": 6623
+        },
+        {
+          "additional_tokens": {
+            "communication": 6611,
+            "independent": 6828,
+            "self_revision": 6727
+          },
+          "family": "evidence",
+          "group_id": "full-v1-evidence-three_majority_positive",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.03282408107699286,
+          "new_calls": {
+            "communication": 5,
+            "independent": 17,
+            "self_revision": 10
+          },
+          "overshoot_tokens": {
+            "communication": 0,
+            "independent": 217,
+            "self_revision": 116
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 2,
+            "self_revision": 0
+          },
+          "question_id": "full-v1-evidence-development-02",
+          "target": 6611
+        },
+        {
+          "additional_tokens": {
+            "communication": 6584,
+            "independent": 6668,
+            "self_revision": 7172
+          },
+          "family": "evidence",
+          "group_id": "full-v1-evidence-three_majority_positive",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.0893074119076549,
+          "new_calls": {
+            "communication": 5,
+            "independent": 16,
+            "self_revision": 11
+          },
+          "overshoot_tokens": {
+            "communication": 0,
+            "independent": 84,
+            "self_revision": 588
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 1,
+            "self_revision": 1
+          },
+          "question_id": "full-v1-evidence-development-03",
+          "target": 6584
+        },
+        {
+          "additional_tokens": {
+            "communication": 6534,
+            "independent": 6956,
+            "self_revision": 6774
+          },
+          "family": "evidence",
+          "group_id": "full-v1-evidence-four_majority_positive_query_zero",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.06458524640342822,
+          "new_calls": {
+            "communication": 5,
+            "independent": 16,
+            "self_revision": 9
+          },
+          "overshoot_tokens": {
+            "communication": 0,
+            "independent": 422,
+            "self_revision": 240
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 1,
+            "self_revision": 4
+          },
+          "question_id": "full-v1-evidence-development-04",
+          "target": 6534
+        },
+        {
+          "additional_tokens": {
+            "communication": 7153,
+            "independent": 7390,
+            "self_revision": 7794
+          },
+          "family": "evidence",
+          "group_id": "full-v1-evidence-four_majority_positive_query_zero",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.08961274989514889,
+          "new_calls": {
+            "communication": 5,
+            "independent": 17,
+            "self_revision": 11
+          },
+          "overshoot_tokens": {
+            "communication": 0,
+            "independent": 237,
+            "self_revision": 641
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 2,
+            "self_revision": 1
+          },
+          "question_id": "full-v1-evidence-development-05",
+          "target": 7153
+        },
+        {
+          "additional_tokens": {
+            "communication": 6532,
+            "independent": 6191,
+            "self_revision": 6108
+          },
+          "family": "algebra",
+          "group_id": "full-v1-algebra-affine",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.06941715782580227,
+          "new_calls": {
+            "communication": 10,
+            "independent": 26,
+            "self_revision": 16
+          },
+          "overshoot_tokens": {
+            "communication": 532,
+            "independent": 191,
+            "self_revision": 108
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 1,
+            "self_revision": 1
+          },
+          "question_id": "full-v1-algebra-development-01",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6972,
+            "independent": 6107,
+            "self_revision": 6339
+          },
+          "family": "algebra",
+          "group_id": "full-v1-algebra-rectangle_perimeter",
+          "local_gap_exceeds_10_percent": true,
+          "local_spending_gap": 0.14164074013427208,
+          "new_calls": {
+            "communication": 7,
+            "independent": 21,
+            "self_revision": 13
+          },
+          "overshoot_tokens": {
+            "communication": 972,
+            "independent": 107,
+            "self_revision": 339
+          },
+          "partial_panel_calls": {
+            "communication": 2,
+            "independent": 1,
+            "self_revision": 3
+          },
+          "question_id": "full-v1-algebra-development-02",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6115,
+            "independent": 6225,
+            "self_revision": 6305
+          },
+          "family": "algebra",
+          "group_id": "full-v1-algebra-rectangle_perimeter",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.03107113654946847,
+          "new_calls": {
+            "communication": 6,
+            "independent": 22,
+            "self_revision": 12
+          },
+          "overshoot_tokens": {
+            "communication": 115,
+            "independent": 225,
+            "self_revision": 305
+          },
+          "partial_panel_calls": {
+            "communication": 1,
+            "independent": 2,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-algebra-development-03",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6452,
+            "independent": 6143,
+            "self_revision": 6476
+          },
+          "family": "algebra",
+          "group_id": "full-v1-algebra-mixture",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.05420804167344939,
+          "new_calls": {
+            "communication": 6,
+            "independent": 18,
+            "self_revision": 12
+          },
+          "overshoot_tokens": {
+            "communication": 452,
+            "independent": 143,
+            "self_revision": 476
+          },
+          "partial_panel_calls": {
+            "communication": 1,
+            "independent": 3,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-algebra-development-04",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6270,
+            "independent": 6137,
+            "self_revision": 6463
+          },
+          "family": "algebra",
+          "group_id": "full-v1-algebra-mixture",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.053120417141925946,
+          "new_calls": {
+            "communication": 6,
+            "independent": 16,
+            "self_revision": 12
+          },
+          "overshoot_tokens": {
+            "communication": 270,
+            "independent": 137,
+            "self_revision": 463
+          },
+          "partial_panel_calls": {
+            "communication": 1,
+            "independent": 1,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-algebra-development-05",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6615,
+            "independent": 6133,
+            "self_revision": 6265
+          },
+          "family": "units",
+          "group_id": "full-v1-units-speed_minutes",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.07859122778411876,
+          "new_calls": {
+            "communication": 9,
+            "independent": 24,
+            "self_revision": 16
+          },
+          "overshoot_tokens": {
+            "communication": 615,
+            "independent": 133,
+            "self_revision": 265
+          },
+          "partial_panel_calls": {
+            "communication": 4,
+            "independent": 4,
+            "self_revision": 1
+          },
+          "question_id": "full-v1-units-development-01",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6407,
+            "independent": 6105,
+            "self_revision": 6063
+          },
+          "family": "units",
+          "group_id": "full-v1-units-two_inflows_and_drain",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.05673758865248235,
+          "new_calls": {
+            "communication": 7,
+            "independent": 21,
+            "self_revision": 13
+          },
+          "overshoot_tokens": {
+            "communication": 407,
+            "independent": 105,
+            "self_revision": 63
+          },
+          "partial_panel_calls": {
+            "communication": 2,
+            "independent": 1,
+            "self_revision": 3
+          },
+          "question_id": "full-v1-units-development-02",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6057,
+            "independent": 6065,
+            "self_revision": 6290
+          },
+          "family": "units",
+          "group_id": "full-v1-units-two_inflows_and_drain",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.038467888393594274,
+          "new_calls": {
+            "communication": 7,
+            "independent": 21,
+            "self_revision": 12
+          },
+          "overshoot_tokens": {
+            "communication": 57,
+            "independent": 65,
+            "self_revision": 290
+          },
+          "partial_panel_calls": {
+            "communication": 2,
+            "independent": 1,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-units-development-03",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6800,
+            "independent": 6261,
+            "self_revision": 6450
+          },
+          "family": "units",
+          "group_id": "full-v1-units-average_with_pause",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.08608848426768878,
+          "new_calls": {
+            "communication": 7,
+            "independent": 20,
+            "self_revision": 13
+          },
+          "overshoot_tokens": {
+            "communication": 800,
+            "independent": 261,
+            "self_revision": 450
+          },
+          "partial_panel_calls": {
+            "communication": 2,
+            "independent": 0,
+            "self_revision": 3
+          },
+          "question_id": "full-v1-units-development-04",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6388,
+            "independent": 6049,
+            "self_revision": 6235
+          },
+          "family": "units",
+          "group_id": "full-v1-units-average_with_pause",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.05604232104480089,
+          "new_calls": {
+            "communication": 6,
+            "independent": 20,
+            "self_revision": 13
+          },
+          "overshoot_tokens": {
+            "communication": 388,
+            "independent": 49,
+            "self_revision": 235
+          },
+          "partial_panel_calls": {
+            "communication": 1,
+            "independent": 0,
+            "self_revision": 3
+          },
+          "question_id": "full-v1-units-development-05",
+          "target": 6000
+        }
+      ],
+      "physical_cost": {
+        "calls": 855,
+        "input_tokens": 327524,
+        "loading_seconds": 1644.2826214,
+        "output_tokens": 95493,
+        "request_seconds": 2302.32033880004,
+        "total_tokens": 423017
+      },
+      "physical_status_counts": {
+        "calculator_error": 27,
+        "eligible": 785,
+        "eligible_correct": 187,
+        "eligible_wrong": 598,
+        "invalid_json": 2,
+        "probability_out_of_range": 41
+      },
+      "questions_with_local_gap_above_10_percent": [
+        "full-v1-algebra-development-02"
+      ],
+      "request_costs_complete": true,
+      "runtime": "0.40.17",
+      "times": {
+        "local_timezone": "America/New_York (UTC-05:00 on these November dates)",
+        "started_at": "2026-11-21T22:56:44.028527+00:00",
+        "started_at_eastern": "2026-11-21T17:56:44.028527-05:00",
+        "updated_at": "2026-11-21T23:36:45.313681+00:00",
+        "updated_at_eastern": "2026-11-21T18:36:45.313681-05:00"
+      }
+    },
+    "panel-03": {
+      "arms": {
+        "communication": {
+          "additional_cost": {
+            "calls": 124,
+            "input_tokens": 115958,
+            "loading_seconds": 237.2963085,
+            "output_tokens": 14706,
+            "request_seconds": 344.7599875000742,
+            "total_tokens": 130664
+          },
+          "new_correct_outputs": 37,
+          "new_output_accuracy": 0.29838709677419356,
+          "new_output_weighting": "descriptive_output_weighted",
+          "oracle_candidate_availability_count": 9,
+          "oracle_candidate_availability_questions": [
+            "full-v1-reasoning-development-01",
+            "full-v1-reasoning-development-05",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-algebra-development-02",
+            "full-v1-algebra-development-03",
+            "full-v1-units-development-01",
+            "full-v1-units-development-03",
+            "full-v1-units-development-05"
+          ]
+        },
+        "independent": {
+          "additional_cost": {
+            "calls": 389,
+            "input_tokens": 85434,
+            "loading_seconds": 745.800888,
+            "output_tokens": 41869,
+            "request_seconds": 1033.291921400014,
+            "total_tokens": 127303
+          },
+          "new_correct_outputs": 88,
+          "new_output_accuracy": 0.2262210796915167,
+          "new_output_weighting": "descriptive_output_weighted",
+          "oracle_candidate_availability_count": 11,
+          "oracle_candidate_availability_questions": [
+            "full-v1-reasoning-development-01",
+            "full-v1-reasoning-development-03",
+            "full-v1-reasoning-development-05",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-01",
+            "full-v1-units-development-02",
+            "full-v1-units-development-03",
+            "full-v1-units-development-04",
+            "full-v1-units-development-05"
+          ]
+        },
+        "self_revision": {
+          "additional_cost": {
+            "calls": 243,
+            "input_tokens": 102700,
+            "loading_seconds": 465.4048249,
+            "output_tokens": 26279,
+            "request_seconds": 647.3124987000774,
+            "total_tokens": 128979
+          },
+          "new_correct_outputs": 62,
+          "new_output_accuracy": 0.2551440329218107,
+          "new_output_weighting": "descriptive_output_weighted",
+          "oracle_candidate_availability_count": 14,
+          "oracle_candidate_availability_questions": [
+            "full-v1-reasoning-development-01",
+            "full-v1-reasoning-development-04",
+            "full-v1-reasoning-development-05",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-algebra-development-02",
+            "full-v1-algebra-development-03",
+            "full-v1-algebra-development-04",
+            "full-v1-algebra-development-05",
+            "full-v1-units-development-01",
+            "full-v1-units-development-02",
+            "full-v1-units-development-03",
+            "full-v1-units-development-04",
+            "full-v1-units-development-05"
+          ]
+        }
+      },
+      "budget_target_distribution": {
+        "max": 6959,
+        "mean": 6195.85,
+        "median": 6000.0,
+        "min": 6000,
+        "n": 20,
+        "sum": 123917
+      },
+      "endpoints": {
+        "communication:budget_pool": {
+          "abstentions": 6,
+          "by_family": {
+            "algebra": 2,
+            "evidence": 0,
+            "reasoning": 1,
+            "units": 3
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-01",
+            "full-v1-units-development-03",
+            "full-v1-units-development-05"
+          ],
+          "correct_questions": 6,
+          "gains_over_R0": [
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-03",
+            "full-v1-units-development-05"
+          ],
+          "losses_from_R0": []
+        },
+        "communication:first_new_panel": {
+          "abstentions": 11,
+          "by_family": {
+            "algebra": 2,
+            "evidence": 0,
+            "reasoning": 1,
+            "units": 2
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-01",
+            "full-v1-units-development-03"
+          ],
+          "correct_questions": 5,
+          "gains_over_R0": [
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-03"
+          ],
+          "losses_from_R0": []
+        },
+        "communication:latest_complete_panel": {
+          "abstentions": 11,
+          "by_family": {
+            "algebra": 2,
+            "evidence": 0,
+            "reasoning": 1,
+            "units": 2
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-01",
+            "full-v1-units-development-03"
+          ],
+          "correct_questions": 5,
+          "gains_over_R0": [
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-03"
+          ],
+          "losses_from_R0": []
+        },
+        "communication:posthoc_first_ten_pool": {
+          "abstentions": 6,
+          "by_family": {
+            "algebra": 2,
+            "evidence": 0,
+            "reasoning": 1,
+            "units": 2
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-01",
+            "full-v1-units-development-03"
+          ],
+          "correct_questions": 5,
+          "gains_over_R0": [
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-03"
+          ],
+          "losses_from_R0": []
+        },
+        "independent:budget_pool": {
+          "abstentions": 4,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 1,
+            "reasoning": 1,
+            "units": 2
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01",
+            "full-v1-units-development-02"
+          ],
+          "correct_questions": 5,
+          "gains_over_R0": [
+            "full-v1-evidence-development-01",
+            "full-v1-units-development-02"
+          ],
+          "losses_from_R0": []
+        },
+        "independent:first_new_panel": {
+          "abstentions": 11,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 1,
+            "reasoning": 1,
+            "units": 2
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01",
+            "full-v1-units-development-02"
+          ],
+          "correct_questions": 5,
+          "gains_over_R0": [
+            "full-v1-evidence-development-01",
+            "full-v1-units-development-02"
+          ],
+          "losses_from_R0": []
+        },
+        "independent:latest_complete_panel": {
+          "abstentions": 10,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 0,
+            "reasoning": 1,
+            "units": 4
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01",
+            "full-v1-units-development-02",
+            "full-v1-units-development-03",
+            "full-v1-units-development-05"
+          ],
+          "correct_questions": 6,
+          "gains_over_R0": [
+            "full-v1-units-development-02",
+            "full-v1-units-development-03",
+            "full-v1-units-development-05"
+          ],
+          "losses_from_R0": []
+        },
+        "independent:posthoc_first_ten_pool": {
+          "abstentions": 10,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 1,
+            "reasoning": 1,
+            "units": 2
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-evidence-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01",
+            "full-v1-units-development-02"
+          ],
+          "correct_questions": 5,
+          "gains_over_R0": [
+            "full-v1-evidence-development-01",
+            "full-v1-units-development-02"
+          ],
+          "losses_from_R0": []
+        },
+        "self_revision:budget_pool": {
+          "abstentions": 3,
+          "by_family": {
+            "algebra": 3,
+            "evidence": 0,
+            "reasoning": 1,
+            "units": 3
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-algebra-development-02",
+            "full-v1-algebra-development-03",
+            "full-v1-units-development-01",
+            "full-v1-units-development-02",
+            "full-v1-units-development-04"
+          ],
+          "correct_questions": 7,
+          "gains_over_R0": [
+            "full-v1-algebra-development-02",
+            "full-v1-algebra-development-03",
+            "full-v1-units-development-02",
+            "full-v1-units-development-04"
+          ],
+          "losses_from_R0": []
+        },
+        "self_revision:first_new_panel": {
+          "abstentions": 13,
+          "by_family": {
+            "algebra": 3,
+            "evidence": 0,
+            "reasoning": 1,
+            "units": 1
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-algebra-development-02",
+            "full-v1-algebra-development-03",
+            "full-v1-units-development-01"
+          ],
+          "correct_questions": 5,
+          "gains_over_R0": [
+            "full-v1-algebra-development-02",
+            "full-v1-algebra-development-03"
+          ],
+          "losses_from_R0": []
+        },
+        "self_revision:latest_complete_panel": {
+          "abstentions": 11,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 0,
+            "reasoning": 1,
+            "units": 4
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-algebra-development-03",
+            "full-v1-units-development-01",
+            "full-v1-units-development-02",
+            "full-v1-units-development-03",
+            "full-v1-units-development-04"
+          ],
+          "correct_questions": 6,
+          "gains_over_R0": [
+            "full-v1-algebra-development-03",
+            "full-v1-units-development-02",
+            "full-v1-units-development-03",
+            "full-v1-units-development-04"
+          ],
+          "losses_from_R0": [
+            "full-v1-algebra-development-01"
+          ]
+        },
+        "self_revision:posthoc_first_ten_pool": {
+          "abstentions": 6,
+          "by_family": {
+            "algebra": 2,
+            "evidence": 0,
+            "reasoning": 1,
+            "units": 1
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-algebra-development-02",
+            "full-v1-units-development-01"
+          ],
+          "correct_questions": 4,
+          "gains_over_R0": [
+            "full-v1-algebra-development-02"
+          ],
+          "losses_from_R0": []
+        },
+        "shared:shared_initial": {
+          "abstentions": 13,
+          "by_family": {
+            "algebra": 1,
+            "evidence": 0,
+            "reasoning": 1,
+            "units": 1
+          },
+          "correct_question_ids": [
+            "full-v1-reasoning-development-01",
+            "full-v1-algebra-development-01",
+            "full-v1-units-development-01"
+          ],
+          "correct_questions": 3,
+          "gains_over_R0": [],
+          "losses_from_R0": []
+        }
+      },
+      "hardware_snapshot": {
+        "architecture": "AMD64",
+        "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+        "cpu_count": 16,
+        "hostname_sha256": "05923234c2ba44a773036d74cefb6f4b01c6daa0186e82d6d0403796207c232d",
+        "memory_bytes": 33514393600,
+        "nvidia_gpu_and_driver": "NVIDIA GeForce RTX 4070 SUPER, 12282 MiB, 621.24",
+        "platform": "Windows-11-10.0.26300-SP0"
+      },
+      "initial_cost": {
+        "calls": 100,
+        "input_tokens": 22450,
+        "loading_seconds": 190.9413925,
+        "output_tokens": 11032,
+        "request_seconds": 264.37333370000124,
+        "total_tokens": 33482
+      },
+      "loading_fraction": 0.715996152890892,
+      "local_gap_distribution": {
+        "max": 0.17588675561340716,
+        "mean": 0.0672178791788417,
+        "median": 0.06581884537651095,
+        "min": 0.02586578531398187,
+        "n": 20,
+        "sum": 1.344357583576834
+      },
+      "matched_endpoint_rows": 200,
+      "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+      "output_cap_stops": 1,
+      "panel_id": "panel-03",
+      "per_question_budgets": [
+        {
+          "additional_tokens": {
+            "communication": 6265,
+            "independent": 6109,
+            "self_revision": 6079
+          },
+          "family": "reasoning",
+          "group_id": "full-v1-reasoning-two_red",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.03059713768711969,
+          "new_calls": {
+            "communication": 6,
+            "independent": 21,
+            "self_revision": 12
+          },
+          "overshoot_tokens": {
+            "communication": 265,
+            "independent": 109,
+            "self_revision": 79
+          },
+          "partial_panel_calls": {
+            "communication": 1,
+            "independent": 1,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-reasoning-development-01",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6751,
+            "independent": 7306,
+            "self_revision": 6970
+          },
+          "family": "reasoning",
+          "group_id": "full-v1-reasoning-red_given_any_red",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.08221004295659906,
+          "new_calls": {
+            "communication": 5,
+            "independent": 21,
+            "self_revision": 12
+          },
+          "overshoot_tokens": {
+            "communication": 0,
+            "independent": 555,
+            "self_revision": 219
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 1,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-reasoning-development-02",
+          "target": 6751
+        },
+        {
+          "additional_tokens": {
+            "communication": 6005,
+            "independent": 6198,
+            "self_revision": 6055
+          },
+          "family": "reasoning",
+          "group_id": "full-v1-reasoning-red_given_any_red",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.03213988343047469,
+          "new_calls": {
+            "communication": 6,
+            "independent": 19,
+            "self_revision": 11
+          },
+          "overshoot_tokens": {
+            "communication": 5,
+            "independent": 198,
+            "self_revision": 55
+          },
+          "partial_panel_calls": {
+            "communication": 1,
+            "independent": 4,
+            "self_revision": 1
+          },
+          "question_id": "full-v1-reasoning-development-03",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6471,
+            "independent": 6065,
+            "self_revision": 6407
+          },
+          "family": "reasoning",
+          "group_id": "full-v1-reasoning-one_of_each",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.06694146743610885,
+          "new_calls": {
+            "communication": 6,
+            "independent": 18,
+            "self_revision": 12
+          },
+          "overshoot_tokens": {
+            "communication": 471,
+            "independent": 65,
+            "self_revision": 407
+          },
+          "partial_panel_calls": {
+            "communication": 1,
+            "independent": 3,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-reasoning-development-04",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6456,
+            "independent": 6724,
+            "self_revision": 6898
+          },
+          "family": "reasoning",
+          "group_id": "full-v1-reasoning-one_of_each",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.068463444857497,
+          "new_calls": {
+            "communication": 5,
+            "independent": 19,
+            "self_revision": 12
+          },
+          "overshoot_tokens": {
+            "communication": 0,
+            "independent": 268,
+            "self_revision": 442
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 4,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-reasoning-development-05",
+          "target": 6456
+        },
+        {
+          "additional_tokens": {
+            "communication": 6723,
+            "independent": 6765,
+            "self_revision": 7086
+          },
+          "family": "evidence",
+          "group_id": "full-v1-evidence-one_positive",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.05399375278893359,
+          "new_calls": {
+            "communication": 5,
+            "independent": 17,
+            "self_revision": 11
+          },
+          "overshoot_tokens": {
+            "communication": 0,
+            "independent": 42,
+            "self_revision": 363
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 2,
+            "self_revision": 1
+          },
+          "question_id": "full-v1-evidence-development-01",
+          "target": 6723
+        },
+        {
+          "additional_tokens": {
+            "communication": 6090,
+            "independent": 6484,
+            "self_revision": 6366
+          },
+          "family": "evidence",
+          "group_id": "full-v1-evidence-three_majority_positive",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.06469622331691305,
+          "new_calls": {
+            "communication": 5,
+            "independent": 16,
+            "self_revision": 10
+          },
+          "overshoot_tokens": {
+            "communication": 0,
+            "independent": 394,
+            "self_revision": 276
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 1,
+            "self_revision": 0
+          },
+          "question_id": "full-v1-evidence-development-02",
+          "target": 6090
+        },
+        {
+          "additional_tokens": {
+            "communication": 6519,
+            "independent": 6765,
+            "self_revision": 6625
+          },
+          "family": "evidence",
+          "group_id": "full-v1-evidence-three_majority_positive",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.037735849056603765,
+          "new_calls": {
+            "communication": 5,
+            "independent": 16,
+            "self_revision": 10
+          },
+          "overshoot_tokens": {
+            "communication": 0,
+            "independent": 246,
+            "self_revision": 106
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 1,
+            "self_revision": 0
+          },
+          "question_id": "full-v1-evidence-development-03",
+          "target": 6519
+        },
+        {
+          "additional_tokens": {
+            "communication": 6959,
+            "independent": 6992,
+            "self_revision": 7139
+          },
+          "family": "evidence",
+          "group_id": "full-v1-evidence-four_majority_positive_query_zero",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.02586578531398187,
+          "new_calls": {
+            "communication": 5,
+            "independent": 16,
+            "self_revision": 10
+          },
+          "overshoot_tokens": {
+            "communication": 0,
+            "independent": 33,
+            "self_revision": 180
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 1,
+            "self_revision": 0
+          },
+          "question_id": "full-v1-evidence-development-04",
+          "target": 6959
+        },
+        {
+          "additional_tokens": {
+            "communication": 7227,
+            "independent": 6146,
+            "self_revision": 6629
+          },
+          "family": "evidence",
+          "group_id": "full-v1-evidence-four_majority_positive_query_zero",
+          "local_gap_exceeds_10_percent": true,
+          "local_spending_gap": 0.17588675561340716,
+          "new_calls": {
+            "communication": 6,
+            "independent": 14,
+            "self_revision": 10
+          },
+          "overshoot_tokens": {
+            "communication": 1227,
+            "independent": 146,
+            "self_revision": 629
+          },
+          "partial_panel_calls": {
+            "communication": 1,
+            "independent": 4,
+            "self_revision": 0
+          },
+          "question_id": "full-v1-evidence-development-05",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6547,
+            "independent": 6114,
+            "self_revision": 6325
+          },
+          "family": "algebra",
+          "group_id": "full-v1-algebra-affine",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.07082106640497221,
+          "new_calls": {
+            "communication": 10,
+            "independent": 26,
+            "self_revision": 17
+          },
+          "overshoot_tokens": {
+            "communication": 547,
+            "independent": 114,
+            "self_revision": 325
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 1,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-algebra-development-01",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6248,
+            "independent": 6130,
+            "self_revision": 6465
+          },
+          "family": "algebra",
+          "group_id": "full-v1-algebra-rectangle_perimeter",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.05464926590538344,
+          "new_calls": {
+            "communication": 6,
+            "independent": 21,
+            "self_revision": 13
+          },
+          "overshoot_tokens": {
+            "communication": 248,
+            "independent": 130,
+            "self_revision": 465
+          },
+          "partial_panel_calls": {
+            "communication": 1,
+            "independent": 1,
+            "self_revision": 3
+          },
+          "question_id": "full-v1-algebra-development-02",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6679,
+            "independent": 6125,
+            "self_revision": 6298
+          },
+          "family": "algebra",
+          "group_id": "full-v1-algebra-rectangle_perimeter",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.09044897959183684,
+          "new_calls": {
+            "communication": 7,
+            "independent": 21,
+            "self_revision": 13
+          },
+          "overshoot_tokens": {
+            "communication": 679,
+            "independent": 125,
+            "self_revision": 298
+          },
+          "partial_panel_calls": {
+            "communication": 2,
+            "independent": 1,
+            "self_revision": 3
+          },
+          "question_id": "full-v1-algebra-development-03",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6918,
+            "independent": 6503,
+            "self_revision": 6268
+          },
+          "family": "algebra",
+          "group_id": "full-v1-algebra-mixture",
+          "local_gap_exceeds_10_percent": true,
+          "local_spending_gap": 0.10370134014039567,
+          "new_calls": {
+            "communication": 7,
+            "independent": 20,
+            "self_revision": 12
+          },
+          "overshoot_tokens": {
+            "communication": 918,
+            "independent": 503,
+            "self_revision": 268
+          },
+          "partial_panel_calls": {
+            "communication": 2,
+            "independent": 0,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-algebra-development-04",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6419,
+            "independent": 6624,
+            "self_revision": 6552
+          },
+          "family": "algebra",
+          "group_id": "full-v1-algebra-mixture",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.03193643869761642,
+          "new_calls": {
+            "communication": 5,
+            "independent": 19,
+            "self_revision": 12
+          },
+          "overshoot_tokens": {
+            "communication": 0,
+            "independent": 205,
+            "self_revision": 133
+          },
+          "partial_panel_calls": {
+            "communication": 0,
+            "independent": 4,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-algebra-development-05",
+          "target": 6419
+        },
+        {
+          "additional_tokens": {
+            "communication": 6473,
+            "independent": 6018,
+            "self_revision": 6244
+          },
+          "family": "units",
+          "group_id": "full-v1-units-speed_minutes",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.07560651379195749,
+          "new_calls": {
+            "communication": 8,
+            "independent": 24,
+            "self_revision": 16
+          },
+          "overshoot_tokens": {
+            "communication": 473,
+            "independent": 18,
+            "self_revision": 244
+          },
+          "partial_panel_calls": {
+            "communication": 3,
+            "independent": 4,
+            "self_revision": 1
+          },
+          "question_id": "full-v1-units-development-01",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6696,
+            "independent": 6058,
+            "self_revision": 6051
+          },
+          "family": "units",
+          "group_id": "full-v1-units-two_inflows_and_drain",
+          "local_gap_exceeds_10_percent": true,
+          "local_spending_gap": 0.10659395141298966,
+          "new_calls": {
+            "communication": 7,
+            "independent": 21,
+            "self_revision": 12
+          },
+          "overshoot_tokens": {
+            "communication": 696,
+            "independent": 58,
+            "self_revision": 51
+          },
+          "partial_panel_calls": {
+            "communication": 2,
+            "independent": 1,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-units-development-02",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6349,
+            "independent": 6099,
+            "self_revision": 6179
+          },
+          "family": "units",
+          "group_id": "full-v1-units-two_inflows_and_drain",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.04099032628299715,
+          "new_calls": {
+            "communication": 7,
+            "independent": 21,
+            "self_revision": 13
+          },
+          "overshoot_tokens": {
+            "communication": 349,
+            "independent": 99,
+            "self_revision": 179
+          },
+          "partial_panel_calls": {
+            "communication": 2,
+            "independent": 1,
+            "self_revision": 3
+          },
+          "question_id": "full-v1-units-development-03",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6502,
+            "independent": 6019,
+            "self_revision": 6206
+          },
+          "family": "units",
+          "group_id": "full-v1-units-average_with_pause",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.08024588802126598,
+          "new_calls": {
+            "communication": 6,
+            "independent": 19,
+            "self_revision": 12
+          },
+          "overshoot_tokens": {
+            "communication": 502,
+            "independent": 19,
+            "self_revision": 206
+          },
+          "partial_panel_calls": {
+            "communication": 1,
+            "independent": 4,
+            "self_revision": 2
+          },
+          "question_id": "full-v1-units-development-04",
+          "target": 6000
+        },
+        {
+          "additional_tokens": {
+            "communication": 6367,
+            "independent": 6059,
+            "self_revision": 6137
+          },
+          "family": "units",
+          "group_id": "full-v1-units-average_with_pause",
+          "local_gap_exceeds_10_percent": false,
+          "local_spending_gap": 0.050833470869780406,
+          "new_calls": {
+            "communication": 7,
+            "independent": 20,
+            "self_revision": 13
+          },
+          "overshoot_tokens": {
+            "communication": 367,
+            "independent": 59,
+            "self_revision": 137
+          },
+          "partial_panel_calls": {
+            "communication": 2,
+            "independent": 0,
+            "self_revision": 3
+          },
+          "question_id": "full-v1-units-development-05",
+          "target": 6000
+        }
+      ],
+      "physical_cost": {
+        "calls": 856,
+        "input_tokens": 326542,
+        "loading_seconds": 1639.4434139,
+        "output_tokens": 93886,
+        "request_seconds": 2289.737741300167,
+        "total_tokens": 420428
+      },
+      "physical_status_counts": {
+        "calculator_error": 25,
+        "eligible": 805,
+        "eligible_correct": 206,
+        "eligible_wrong": 599,
+        "invalid_json": 1,
+        "probability_out_of_range": 25
+      },
+      "questions_with_local_gap_above_10_percent": [
+        "full-v1-evidence-development-05",
+        "full-v1-algebra-development-04",
+        "full-v1-units-development-02"
+      ],
+      "request_costs_complete": true,
+      "runtime": "0.40.17",
+      "times": {
+        "local_timezone": "America/New_York (UTC-05:00 on these November dates)",
+        "started_at": "2026-11-21T23:36:50.087735+00:00",
+        "started_at_eastern": "2026-11-21T18:36:50.087735-05:00",
+        "updated_at": "2026-11-22T00:16:37.844267+00:00",
+        "updated_at_eastern": "2026-11-21T19:16:37.844267-05:00"
+      }
+    }
+  },
+  "posthoc_warnings": {
+    "first_ten_pool": "Unplanned shared-R0-plus-first-five diagnostic; not the primary or a newly selected cheap policy.",
+    "oracle_availability": "Uses gold offline only, not a deployable voter or new judge."
+  },
+  "runtime_comparability": {
+    "both_new_panels": "0.40.17",
+    "model_digest_and_hardware_unchanged": true,
+    "original": "0.40.16",
+    "original_to_new_seed_and_runtime_effects_not_isolated": true,
+    "within_new_panel_three_arm_runtime_matched": true
+  },
+  "scope": "saved_replies_only_no_model_calls_no_primary_retuning",
+  "source_bindings": [
+    {
+      "bytes": 48988,
+      "path": "results/token-budget-pilot/windows-v1/run-manifest.json",
+      "sha256": "e3539594f877e4e7f3f767dcaf4802bbaaee910c7b3eaef11f4d21e094022c64"
+    },
+    {
+      "bytes": 2725200,
+      "path": "results/token-budget-pilot/windows-v1/generations.jsonl",
+      "sha256": "ac439868bf664e3bb4dac5c266ed185f091a755ad55598b7286eb151f87520f4"
+    },
+    {
+      "bytes": 3337978,
+      "path": "results/token-budget-pilot/windows-v1/answers.jsonl",
+      "sha256": "863e6d29ef7a81bde4549003063b42718a6c7043508b65253a6f7b9f324daf58"
+    },
+    {
+      "bytes": 614291,
+      "path": "results/token-budget-pilot/windows-v1/summary.json",
+      "sha256": "0c1fe7646e46301c07ff43575b6298ba069b52e9178fafe7ea78f44dfad55f35"
+    },
+    {
+      "bytes": 62327,
+      "path": "results/token-budget-replication/windows-v1/panel-02/run-manifest.json",
+      "sha256": "2344c64e869112bb764ba9659f642857883f61ccd7ff43ab4deea505c80783ed"
+    },
+    {
+      "bytes": 2793012,
+      "path": "results/token-budget-replication/windows-v1/panel-02/generations.jsonl",
+      "sha256": "be3c4201b2c3aa6481a6cd338fdcac7464afd9f8411f3ee3801a46d51fcc1aca"
+    },
+    {
+      "bytes": 3412378,
+      "path": "results/token-budget-replication/windows-v1/panel-02/answers.jsonl",
+      "sha256": "4f7cc479767504e254473c579b98b5a4500be0a170ac83b65252df1b46b4dd11"
+    },
+    {
+      "bytes": 619013,
+      "path": "results/token-budget-replication/windows-v1/panel-02/summary.json",
+      "sha256": "f23ada1c53f21e81c8bea3afb6eb895f302dc5c173463adb9116ae95217cb0dd"
+    },
+    {
+      "bytes": 62327,
+      "path": "results/token-budget-replication/windows-v1/panel-03/run-manifest.json",
+      "sha256": "05799bdf00579985b2a199c89cf3a081930623fb43ce17c778476df432f1d826"
+    },
+    {
+      "bytes": 2772924,
+      "path": "results/token-budget-replication/windows-v1/panel-03/generations.jsonl",
+      "sha256": "38e7236d500489c94488ba82a6d7e2ecdd099c2d5a955189a963deb460792fe6"
+    },
+    {
+      "bytes": 3387368,
+      "path": "results/token-budget-replication/windows-v1/panel-03/answers.jsonl",
+      "sha256": "155bc265740f5fdeb45afa71242cb1354c7fec04eeccdde800bc6ea53c123d9e"
+    },
+    {
+      "bytes": 620757,
+      "path": "results/token-budget-replication/windows-v1/panel-03/summary.json",
+      "sha256": "a7de6e991e4f384d45a8086a6221bc342a6f9630ffa6f2dbb637ed42dcb96099"
+    },
+    {
+      "bytes": 181651,
+      "path": "results/token-budget-replication/windows-v1/replication-manifest.json",
+      "sha256": "e9c15a4dfc2920888bd918408df8a3af4e3c62a1a0cebe36b4fd19027e1b62d3"
+    },
+    {
+      "bytes": 1953485,
+      "path": "results/token-budget-replication/windows-v1/replication-summary.json",
+      "sha256": "9b447545962fdece0a0370bedde54e8055f40b7c044b63d8914ade4bf0f5e26f"
+    },
+    {
+      "bytes": 116656,
+      "path": "config/full_benchmark.json",
+      "sha256": "96933a962d4ea778ddbe22b66dd740a4dd1d46c2a82daa14395adc8c8b3ecb62"
+    },
+    {
+      "bytes": 9682,
+      "path": "config/token_budget_replication.json",
+      "sha256": "847ab4bfc93cfc16a812e09d1817fa307e62052c78ea03ba99106f3f9023e861"
+    },
+    {
+      "bytes": 1833,
+      "path": "config/token_budget_replication_environment.json",
+      "sha256": "38f7c71b75179dd49aa33956eee28a617eb3501a572d72e86a8e88a65c8d6ea3"
+    }
+  ]
+}

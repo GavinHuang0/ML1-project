@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "recovery_id": "long-horizon-single-clean-reset-v1",
+  "source_run": "results/long-horizon-study/windows-v1",
+  "saved_calls": 18108,
+  "planned_calls": 20400,
+  "remaining_slots": 2292,
+  "policy": "one_empty_selected_model_unload_then_original_same_seed_explicit_resume",
+  "active_call": {
+    "call_index": 18108,
+    "panel_id": "panel-02",
+    "question_id": "long-v1-algebra-07-02",
+    "round": 0,
+    "arm": "shared",
+    "agent_id": 3
+  },
+  "pending_call": {
+    "call_index": 18108,
+    "panel_call_index": 7908,
+    "panel_id": "panel-02",
+    "question_id": "long-v1-algebra-07-02",
+    "round": 0,
+    "arm": "shared",
+    "agent_id": 3,
+    "seed": 913372993
+  },
+  "pending_messages_sha256": "fce4ae4cfa67667e9f4b0fc20dc16bc15dc6d3ca19104e58b140182d31ac0e7d",
+  "parent_files": {
+    "plan.json": {
+      "bytes": 202662,
+      "sha256": "8617023b634a501860acc4fd19a0ff1be5f8d01db4427f7551d710faceb3e6b0"
+    },
+    "run-manifest.json": {
+      "bytes": 1803,
+      "sha256": "09321eca8a21e55c33deb09cb498bb5e09542f80debea11c426a107f1a26a1c4"
+    },
+    "selection.json": {
+      "bytes": 8932,
+      "sha256": "c1ed77e2dd610b3b1f4c7f04e939c4798ad1d37ab45d443b461ee37abe482534"
+    },
+    "generations.jsonl": {
+      "bytes": 89792082,
+      "sha256": "2cc85b32489e7e5725f39a4cc7cc65e7b8729582317709d38faa42e561e999bb"
+    },
+    "answers.jsonl": {
+      "bytes": 107463435,
+      "sha256": "df6a6a7f2ba471ec315242f4f7d51e2aae4f9497d1ad41b9584ab23c0ab5b692"
+    },
+    "warmups.jsonl": {
+      "bytes": 1963,
+      "sha256": "59e2fe4147e59d3ccf34cd01a330a2c5f7f7d16a7f703f3fcf36b5605c2e2420"
+    }
+  },
+  "archive": "archive/2026-11-23-long-horizon-interrupted-v1",
+  "archive_inventory_sha256": "6d93fcb5a1e0e7bfe998c0d3e73a21dffa32f8c397fc92886238d7610c63f822",
+  "aborted_request_accounting": "Exacttokenandclienttimecountersunavailable; originalresume must retain unknowncosthistory. No invented assistant response or zero costs."
+}

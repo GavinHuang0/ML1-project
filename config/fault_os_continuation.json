@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "continuation_id": "fault-identification-os26300-continuation-v1",
+  "pilot": "fault_identification",
+  "source_run": "results/fault-identification-pilot/windows-v1",
+  "default_output": "results/fault-identification-pilot/windows-os26300-v2",
+  "prefix_calls": 900,
+  "planned_total_calls": 1300,
+  "remaining_calls": 400,
+  "original_hardware": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "architecture": "AMD64",
+    "cpu_count": 16,
+    "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "memory_bytes": 33514393600,
+    "hostname_sha256": "05923234c2ba44a773036d74cefb6f4b01c6daa0186e82d6d0403796207c232d",
+    "nvidia_gpu_and_driver": "NVIDIA GeForce RTX 4070 SUPER, 12282 MiB, 621.24"
+  },
+  "amended_hardware": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "architecture": "AMD64",
+    "cpu_count": 16,
+    "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "memory_bytes": 33514393600,
+    "hostname_sha256": "05923234c2ba44a773036d74cefb6f4b01c6daa0186e82d6d0403796207c232d",
+    "nvidia_gpu_and_driver": "NVIDIA GeForce RTX 4070 SUPER, 12282 MiB, 621.24"
+  },
+  "allowed_change": {
+    "platform": {
+      "before": "Windows-11-10.0.26200-SP0",
+      "after": "Windows-11-10.0.26300-SP0"
+    }
+  },
+  "parent_files": {
+    "run-manifest.json": {
+      "bytes": 755520,
+      "sha256": "85f29e4e087e9b358ec9f08d58677d534e8138c2cd2aa7760f7a9c2daa42ac41"
+    },
+    "generations.jsonl": {
+      "bytes": 4937913,
+      "sha256": "8324ba08035da3e718c547fc48f87f11407efbf620fd4edc5ae7951a4e674be3"
+    },
+    "answers.jsonl": {
+      "bytes": 6970226,
+      "sha256": "f629ae788cab01f19930ff488d87806e6d5c8e3792412f0fb8f2ac44c49c390e"
+    }
+  },
+  "reason": "Reported Windows build changed while the fault-identification pilot was paused after 900 durable replies. All other recorded hardware fields match. This amendment is declared before the remaining 400 generations.",
+  "interpretation": "Mixed-environment development continuation; OS is confounded with task family and revision depth. Do not treat pooled timing as a homogeneous-environment benchmark.",
+  "new_generation_protocol": "unchanged original prompts, schemas, seed/routing schedule, calculator, scoring, model digest and Ollama version",
+  "original_evidence_policy": "source run and its 900-generation prefix remain byte-identical; import exact bytes into a separate continuation directory"
+}

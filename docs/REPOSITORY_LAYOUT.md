@@ -5,6 +5,17 @@ The completed study is documented in [the results report](FULL_STUDY_RESULTS_V2.
 | Location | Purpose |
 | --- | --- |
 | `experiments/full_study_v2/` | Completed five-agent study protocol, runner, progress/ETA and analysis |
+| `experiments/long_horizon_study/` | Completed R0–R8 warm-model debate/self comparison, new bank, both voter horizons, time policies and one-use reset helper |
+| `experiments/expression_pilots/` | Frozen format/fault pilots, plus a separately bound Windows-build continuation adapter |
+| `experiments/token_budget_pilot/` | New three-arm measured-token allocation protocol, durable runner and paired analysis |
+| `experiments/token_budget_replication/` | Separately versioned two-panel replication, disjoint seeds, resumable bundle and new-only aggregate analysis |
+| `experiments/fresh_structure_study/` | Completed frozen fresh-template study, bank/protocol/analysis and separately bound Unicode continuation |
+| `analysis/fresh_structure_design/` | Source-bound sample-size sensitivity and independent question-reference/novelty audit |
+| `analysis/long_horizon_design/` | Independent new-bank exact-reference, prompt-semantic and novelty audit |
+| `analysis/long_horizon_results/` | Posthoc exact-CI boundary, zero-penalty tie audit, depth/aggregation and novelty contrasts; frozen results unchanged |
+| `analysis/fresh_structure_results/` | Exploratory saved-pool selection gaps and source-linked expression/reasoning examples; frozen results unchanged |
+| `analysis/expression_pilot_results_v1/` | Posthoc structured-program diagnostic and source-linked fault examples; no changes to frozen scores |
+| `analysis/token_budget_replication_results_v1/` | Independent three-panel numeric audit and source-linked replication cases; frozen scores unchanged |
 | `experiments/architecture_pilots/` | Five-agent/all-peer and ten-agent/sparse-peer development experiments |
 | `experiments/confirmation_pilot/` | Prospective development voting/stopping confirmation |
 | `experiments/offline_policies/` | Saved-trace voting/stopping replay |

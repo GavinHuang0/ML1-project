@@ -1,0 +1,11 @@
+# Interrupted fresh-template study preserved November 22, 2026
+
+This snapshot preserves **34 original files totaling 52,337,815 bytes** before the Unicode transport continuation: the bundle manifest, both panels' durable evidence, completed panel-01 reports, sixteen newly frozen source/configuration/design files, and eight supplementary question exports, procedure and tests. All **89 frozen inputs** are preserved through sixteen copies and **73 verified prior archive references**. All **480 prior archived files** were SHA256-verified unchanged. Preservation made **zero model calls** and did not interpret or select outcomes.
+
+The [original bundle](results/fresh-structure-study/windows-v1/study-manifest.json) failed after **6,488 durable generations**: panel-01 is complete at **3,313**, and panel-02 has **3,175** raw generations and **3,175** evaluated answers. Both journals match their checkpoint counts and hashes. Copying this evidence does not create additional physical model calls.
+
+Panel-02 answer at zero-based call index **388**, shared initial agent 3 on `fresh-v1-units-09-02`, contains the lone low surrogate **U+DEDE** twice in its decoded explanation. The raw response contains a JSON escape, so it was durably saved and scored normally. A later revision tried to embed that explanation in a UTF-8 prompt and failed during the context-size check, **before sending the next request**. No raw orphan, active request or unreturned request is present at this boundary. The original explanation, expression, evaluation and scores remain unchanged.
+
+The [inventory](SHA256_INVENTORY.json) binds the exact interrupted evidence and its frozen implementation. A separately versioned continuation may escape isolated surrogate code points in future serialized prompt content; it must retain this original run and all durable evidence. This snapshot contains no continuation calls and makes no claim that the overall study is complete.
+
+Runtime locks, pause markers and caches are excluded. This README and the generated inventory are excluded from the 34-original-file count. Run `python -m tools.archive_project_history --check` from the workspace root to verify all fifteen snapshots, referenced inputs and the local model backup without inference, downloads or writes.

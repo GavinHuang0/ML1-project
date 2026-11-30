@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "role": "operational_validation_only",
+  "validation_question_ids": [
+    "fresh-v1-reasoning-03-01",
+    "fresh-v1-reasoning-03-02",
+    "fresh-v1-reasoning-04-01",
+    "fresh-v1-reasoning-04-02",
+    "fresh-v1-reasoning-05-01",
+    "fresh-v1-reasoning-05-02",
+    "fresh-v1-reasoning-06-01",
+    "fresh-v1-reasoning-06-02",
+    "fresh-v1-reasoning-08-01",
+    "fresh-v1-reasoning-08-02",
+    "fresh-v1-evidence-01-01",
+    "fresh-v1-evidence-01-02",
+    "fresh-v1-evidence-03-01",
+    "fresh-v1-evidence-03-02",
+    "fresh-v1-evidence-04-01",
+    "fresh-v1-evidence-04-02",
+    "fresh-v1-evidence-05-01",
+    "fresh-v1-evidence-05-02",
+    "fresh-v1-evidence-07-01",
+    "fresh-v1-evidence-07-02",
+    "fresh-v1-algebra-03-01",
+    "fresh-v1-algebra-03-02",
+    "fresh-v1-algebra-04-01",
+    "fresh-v1-algebra-04-02",
+    "fresh-v1-algebra-05-01",
+    "fresh-v1-algebra-05-02",
+    "fresh-v1-algebra-06-01",
+    "fresh-v1-algebra-06-02",
+    "fresh-v1-algebra-08-01",
+    "fresh-v1-algebra-08-02",
+    "fresh-v1-units-02-01",
+    "fresh-v1-units-02-02",
+    "fresh-v1-units-04-01",
+    "fresh-v1-units-04-02",
+    "fresh-v1-units-07-01",
+    "fresh-v1-units-07-02",
+    "fresh-v1-units-09-01",
+    "fresh-v1-units-09-02",
+    "fresh-v1-units-10-01",
+    "fresh-v1-units-10-02"
+  ],
+  "validation_groups": 20,
+  "selection_rule": "Maximize family-balanced accuracy_fraction minus penalty/100 times cumulative operational seconds per question; exact utility ties choose the fewer-round policy.",
+  "round_candidates": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "policies": [
+    {
+      "arm": "communication",
+      "voter": "current_round",
+      "penalty_pp_per_extra_second": 0,
+      "selected_round": 5,
+      "validation_accuracy": 0.25,
+      "validation_operational_seconds_per_question": 25.99329753625352,
+      "validation_utility": 0.25
+    },
+    {
+      "arm": "communication",
+      "voter": "current_round",
+      "penalty_pp_per_extra_second": 0.1,
+      "selected_round": 5,
+      "validation_accuracy": 0.25,
+      "validation_operational_seconds_per_question": 25.99329753625352,
+      "validation_utility": 0.2240067024637465
+    },
+    {
+      "arm": "communication",
+      "voter": "current_round",
+      "penalty_pp_per_extra_second": 0.25,
+      "selected_round": 1,
+      "validation_accuracy": 0.225,
+      "validation_operational_seconds_per_question": 8.144078258749506,
+      "validation_utility": 0.20463980435312623
+    },
+    {
+      "arm": "communication",
+      "voter": "current_round",
+      "penalty_pp_per_extra_second": 0.5,
+      "selected_round": 1,
+      "validation_accuracy": 0.225,
+      "validation_operational_seconds_per_question": 8.144078258749506,
+      "validation_utility": 0.18427960870625248
+    },
+    {
+      "arm": "communication",
+      "voter": "current_round",
+      "penalty_pp_per_extra_second": 1,
+      "selected_round": 0,
+      "validation_accuracy": 0.1875,
+      "validation_operational_seconds_per_question": 3.8258912275014154,
+      "validation_utility": 0.14924108772498584
+    },
+    {
+      "arm": "communication",
+      "voter": "current_round",
+      "penalty_pp_per_extra_second": 2,
+      "selected_round": 0,
+      "validation_accuracy": 0.1875,
+      "validation_operational_seconds_per_question": 3.8258912275014154,
+      "validation_utility": 0.11098217544997169
+    },
+    {
+      "arm": "communication",
+      "voter": "accumulated",
+      "penalty_pp_per_extra_second": 0,
+      "selected_round": 3,
+      "validation_accuracy": 0.2625,
+      "validation_operational_seconds_per_question": 17.23789816500357,
+      "validation_utility": 0.2625
+    },
+    {
+      "arm": "communication",
+      "voter": "accumulated",
+      "penalty_pp_per_extra_second": 0.1,
+      "selected_round": 3,
+      "validation_accuracy": 0.2625,
+      "validation_operational_seconds_per_question": 17.23789816500357,
+      "validation_utility": 0.24526210183499644
+    },
+    {
+      "arm": "communication",
+      "voter": "accumulated",
+      "penalty_pp_per_extra_second": 0.25,
+      "selected_round": 3,
+      "validation_accuracy": 0.2625,
+      "validation_operational_seconds_per_question": 17.23789816500357,
+      "validation_utility": 0.21940525458749108
+    },
+    {
+      "arm": "communication",
+      "voter": "accumulated",
+      "penalty_pp_per_extra_second": 0.5,
+      "selected_round": 1,
+      "validation_accuracy": 0.2375,
+      "validation_operational_seconds_per_question": 8.144047806239541,
+      "validation_utility": 0.1967797609688023
+    },
+    {
+      "arm": "communication",
+      "voter": "accumulated",
+      "penalty_pp_per_extra_second": 1,
+      "selected_round": 1,
+      "validation_accuracy": 0.2375,
+      "validation_operational_seconds_per_question": 8.144047806239541,
+      "validation_utility": 0.15605952193760458
+    },
+    {
+      "arm": "communication",
+      "voter": "accumulated",
+      "penalty_pp_per_extra_second": 2,
+      "selected_round": 0,
+      "validation_accuracy": 0.1875,
+      "validation_operational_seconds_per_question": 3.825864536246081,
+      "validation_utility": 0.11098270927507838
+    },
+    {
+      "arm": "self_revision",
+      "voter": "current_round",
+      "penalty_pp_per_extra_second": 0,
+      "selected_round": 7,
+      "validation_accuracy": 0.21250000000000002,
+      "validation_operational_seconds_per_question": 31.78852686873506,
+      "validation_utility": 0.21250000000000002
+    },
+    {
+      "arm": "self_revision",
+      "voter": "current_round",
+      "penalty_pp_per_extra_second": 0.1,
+      "selected_round": 1,
+      "validation_accuracy": 0.2125,
+      "validation_operational_seconds_per_question": 7.7209237612471044,
+      "validation_utility": 0.20477907623875288
+    },
+    {
+      "arm": "self_revision",
+      "voter": "current_round",
+      "penalty_pp_per_extra_second": 0.25,
+      "selected_round": 1,
+      "validation_accuracy": 0.2125,
+      "validation_operational_seconds_per_question": 7.7209237612471044,
+      "validation_utility": 0.19319769059688224
+    },
+    {
+      "arm": "self_revision",
+      "voter": "current_round",
+      "penalty_pp_per_extra_second": 0.5,
+      "selected_round": 1,
+      "validation_accuracy": 0.2125,
+      "validation_operational_seconds_per_question": 7.7209237612471044,
+      "validation_utility": 0.17389538119376446
+    },
+    {
+      "arm": "self_revision",
+      "voter": "current_round",
+      "penalty_pp_per_extra_second": 1,
+      "selected_round": 0,
+      "validation_accuracy": 0.1875,
+      "validation_operational_seconds_per_question": 3.8258912275014154,
+      "validation_utility": 0.14924108772498584
+    },
+    {
+      "arm": "self_revision",
+      "voter": "current_round",
+      "penalty_pp_per_extra_second": 2,
+      "selected_round": 0,
+      "validation_accuracy": 0.1875,
+      "validation_operational_seconds_per_question": 3.8258912275014154,
+      "validation_utility": 0.11098217544997169
+    },
+    {
+      "arm": "self_revision",
+      "voter": "accumulated",
+      "penalty_pp_per_extra_second": 0,
+      "selected_round": 7,
+      "validation_accuracy": 0.3125,
+      "validation_operational_seconds_per_question": 31.788833119985064,
+      "validation_utility": 0.3125
+    },
+    {
+      "arm": "self_revision",
+      "voter": "accumulated",
+      "penalty_pp_per_extra_second": 0.1,
+      "selected_round": 7,
+      "validation_accuracy": 0.3125,
+      "validation_operational_seconds_per_question": 31.788833119985064,
+      "validation_utility": 0.28071116688001496
+    },
+    {
+      "arm": "self_revision",
+      "voter": "accumulated",
+      "penalty_pp_per_extra_second": 0.25,
+      "selected_round": 7,
+      "validation_accuracy": 0.3125,
+      "validation_operational_seconds_per_question": 31.788833119985064,
+      "validation_utility": 0.23302791720003735
+    },
+    {
+      "arm": "self_revision",
+      "voter": "accumulated",
+      "penalty_pp_per_extra_second": 0.5,
+      "selected_round": 1,
+      "validation_accuracy": 0.2375,
+      "validation_operational_seconds_per_question": 7.720891034998931,
+      "validation_utility": 0.19889554482500532
+    },
+    {
+      "arm": "self_revision",
+      "voter": "accumulated",
+      "penalty_pp_per_extra_second": 1,
+      "selected_round": 1,
+      "validation_accuracy": 0.2375,
+      "validation_operational_seconds_per_question": 7.720891034998931,
+      "validation_utility": 0.16029108965001068
+    },
+    {
+      "arm": "self_revision",
+      "voter": "accumulated",
+      "penalty_pp_per_extra_second": 2,
+      "selected_round": 0,
+      "validation_accuracy": 0.1875,
+      "validation_operational_seconds_per_question": 3.825864536246081,
+      "validation_utility": 0.11098270927507838
+    }
+  ],
+  "validation_data_role": "Previously inspected questions rerun with new study seeds; development only, never primary confirmation evidence."
+}

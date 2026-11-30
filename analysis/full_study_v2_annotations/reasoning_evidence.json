@@ -1,0 +1,3245 @@
+{
+  "schema_version": 1,
+  "reviewer": "Codex qualitative annotator, reasoning and evidence panel",
+  "sampling": {
+    "design": "Purposeful structural-group panel, not a random or unbiased error-prevalence sample.",
+    "question_rule": "For each test structural group in reasoning and evidence, choose the lexicographically first task ID, independently of outcomes. This produces odd-numbered tasks 01, 03, 05, 07, 09 in each family.",
+    "coverage": "This file covers 10 of the complete study's 20 test structural groups. The companion annotation file covers the other two families.",
+    "review_scope": "All 35 positions for every selected question: five shared initial replies and fifteen revisions in each arm. Exact raw explanations/expressions were compared with evaluated fields. Every revision's original question, self snapshot and, when present, all four peer snapshots were checked against the immediately preceding saved branch replies.",
+    "record_rule": "Select the first eligible wrong initial by agent ID when available. For each branch select its earliest harmful revision by round then agent ID, otherwise its earliest beneficial revision, otherwise its first clearly observable explanation-expression mismatch by round then agent ID. If all responses are correct, select the earliest correct-preservation revision in each branch. One additional contrast is the earliest beneficial communication revision in evidence-01, to contextualize its selected harmful revision.",
+    "mismatch_threshold": "A mismatch requires a stated operation, formula, numerical assignment, or target event that the expression visibly does not implement. Generic mentions of Bayes' theorem alone do not establish a separate mismatch. Ambiguous errors are labeled as such rather than assigned a hidden mechanism.",
+    "transition_definition": "Harmful means eligible correct to incorrect or ineligible; beneficial means incorrect or ineligible to eligible correct. Eligibility-only recovery of a still-wrong answer is not a beneficial correctness revision.",
+    "counts": "Any position, correct-reply or transition counts in trajectory notes are automated scans of saved records using exact rational gold and eligibility, not manually estimated error prevalence.",
+    "model_calls": 0
+  },
+  "sources": {
+    "answers": "results/full-experiment/study-v2/phases/test/answers.jsonl",
+    "generations": "results/full-experiment/study-v2/phases/test/generations.jsonl",
+    "tasks": "config/full_benchmark.json",
+    "task_snapshot": "results/full-experiment/study-v2/phases/test/run-manifest.json#tasks_snapshot",
+    "archive_check": "Operational answers are byte-identical to archive/2026-11-19-full-study-v2/results/full-experiment/study-v2/phases/test/answers.jsonl. The current selected task objects match both operational and archived run-manifest task snapshots.",
+    "current_task_manifest_sha256": "96933a962d4ea778ddbe22b66dd740a4dd1d46c2a82daa14395adc8c8b3ecb62"
+  },
+  "questions": [
+    {
+      "question_id": "full-v1-reasoning-test-01",
+      "correct_formulation": {
+        "expression": "1-(5/8)*(4/7)*(3/6)",
+        "derivation": "At least one red is the complement of three blue. Five of eight balls are blue, then four of seven, then three of six. The all-blue probability is 5/28, so the requested complement is 23/28."
+      },
+      "trajectory_notes": {
+        "communication": "No correct reply at any round. Complement language persists alongside products that omit the leading 1 minus. Agent 3 retains the ineligible 65/28 through round 2, then becomes eligible but still wrong at 5/28. Three agents end at the all-blue complement event 5/28; convergence is not correctness.",
+        "self_revision": "No correct initial or round-1/2 reply. Agent 1 alone reaches 23/28 at round 3 by explicitly adding 1 minus. Agent 0 instead ends at the unnormalized favorable count 46, outside the probability range."
+      },
+      "annotations": [
+        {
+          "call_index": 0,
+          "selection_reason": "First eligible wrong initial reply by agent ID.",
+          "labels": [
+            "explanation_expression_mismatch",
+            "conceptual_setup_error",
+            "ambiguous_formulation_error"
+          ],
+          "confidence": "high",
+          "evidence": "The explanation explicitly says 1 minus the probability of no red balls. The expression contains only a product and starts with 7/8, although the all-blue first factor is 5/8. It evaluates to 1/4 rather than 23/28. Both the missing complement and unsupported 7 are visible; their origin is not observable.",
+          "mechanism_hypothesis": "The verbal complement plan may not have been translated into the submitted arithmetic. The unexplained 7 could reflect mistaken setup or transcription; the saved text cannot distinguish them.",
+          "proposed_fix": "Name the complementary event and audit each factor against the remaining blue and total counts before wrapping the whole product in 1 minus.",
+          "caveat": "Do not label 7 as a transcription error without evidence of an intended 5. Calculator success establishes only the value of the submitted expression.",
+          "question_id": "full-v1-reasoning-test-01",
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 0,
+          "explanation": "This problem can be solved using complementary counting. The probability that at least one ball is red is 1 minus the probability that no red balls are drawn.",
+          "expression": "(7/8) * (4/7) * (3/6)",
+          "computed_fraction": "1/4",
+          "eligible": true,
+          "correct": false,
+          "previous_record": null,
+          "corrected_expression": "1-(5/8)*(4/7)*(3/6)"
+        },
+        {
+          "call_index": 201,
+          "selection_reason": "No harmful or beneficial communication revision; earliest direct explanation-expression mismatch by round and agent ID.",
+          "labels": [
+            "explanation_expression_mismatch",
+            "conceptual_setup_error",
+            "ambiguous_formulation_error"
+          ],
+          "confidence": "high",
+          "evidence": "Round 1 retains (7/8)*(4/7)*(3/6)=1/4 while explaining that 5C3/8C3 should be subtracted from 1. The preceding self reply is the same wrong 1/4, and all four peers are wrong or ineligible, including a 5/28 expression that also omits the complement. No correct formulation is available in that snapshot.",
+          "mechanism_hypothesis": "A fluent verbal statement of the complement rule may persist without an expression-level check. Exposure to erroneous peers could be relevant, but the retained self expression already contains the error.",
+          "proposed_fix": "Require a final correspondence check: explanation says subtract from 1, so the expression must visibly contain that outer subtraction and the all-blue factors 5/8, 4/7, 3/6.",
+          "caveat": "Peer exposure is recorded; it does not show which text caused preservation or whether the model consulted any specific peer.",
+          "question_id": "full-v1-reasoning-test-01",
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 0,
+          "explanation": "The problem can be solved by using the complement rule, where the probability of drawing at least one red ball is 1 minus the probability of drawing no red balls. Since there are 3 red and 5 blue balls, the total number of ways to draw 3 balls is 8C3, and the number of ways to draw 3 blue balls is 5C3. We can calculate the probability of drawing no red balls and subtract it from 1 to find the probability of drawing at least one red ball.",
+          "expression": "(7/8) * (4/7) * (3/6)",
+          "computed_fraction": "1/4",
+          "eligible": true,
+          "correct": false,
+          "previous_record": {
+            "question_id": "full-v1-reasoning-test-01",
+            "arm": "shared_initial",
+            "round": 0,
+            "agent_id": 0,
+            "call_index": 0
+          },
+          "corrected_expression": "1-(5/8)*(4/7)*(3/6)"
+        },
+        {
+          "call_index": 223,
+          "selection_reason": "No harmful self revision; earliest beneficial self revision by round and agent ID.",
+          "labels": [
+            "beneficial_revision"
+          ],
+          "confidence": "high",
+          "evidence": "Agent 1 changes the round-2 expression (5*4*3)/(8*7*6)=5/28 into 1-(5*4*3)/(8*7*6)=23/28. The explanation now correctly connects the three-blue count to the requested complement. This is a wrong-to-correct transition without peer input.",
+          "mechanism_hypothesis": "The visible repair is insertion of the missing outer complement. Why it happens only at round 3 is not established.",
+          "proposed_fix": "Use this as a repair contrast: preserve the correct blue-count product and change the outer event operator, rather than perturbing the counts.",
+          "caveat": "A single successful self revision does not estimate how often this intervention would work.",
+          "question_id": "full-v1-reasoning-test-01",
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 1,
+          "explanation": "The probability of drawing no red balls means drawing 3 blue balls, which can be done in 5*4*3 ways. To find the probability of at least one red ball, we subtract this from the total number of ways to draw 3 balls, which is 8*7*6. The probability is then 1 - (5*4*3)/(8*7*6).",
+          "expression": "1 - (5*4*3)/(8*7*6)",
+          "computed_fraction": "23/28",
+          "eligible": true,
+          "correct": true,
+          "previous_record": {
+            "question_id": "full-v1-reasoning-test-01",
+            "arm": "self_revision",
+            "round": 2,
+            "agent_id": 1,
+            "call_index": 212
+          },
+          "corrected_expression": null
+        }
+      ],
+      "family": "reasoning",
+      "group_id": "full-v1-reasoning-any_red",
+      "gold_fraction": "23/28",
+      "prompt": "An urn contains 3 red and 5 blue balls. Draw 3 balls uniformly in order without replacement. What is the probability that at least one drawn ball is red?",
+      "reviewed_positions": [
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 0,
+          "call_index": 0
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 1,
+          "call_index": 1
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 2,
+          "call_index": 2
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 3,
+          "call_index": 3
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 4,
+          "call_index": 4
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 0,
+          "call_index": 200
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 0,
+          "call_index": 201
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 1,
+          "call_index": 202
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 1,
+          "call_index": 203
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 2,
+          "call_index": 204
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 2,
+          "call_index": 205
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 3,
+          "call_index": 206
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 3,
+          "call_index": 207
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 4,
+          "call_index": 208
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 4,
+          "call_index": 209
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 0,
+          "call_index": 210
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 0,
+          "call_index": 211
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 1,
+          "call_index": 212
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 1,
+          "call_index": 213
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 2,
+          "call_index": 214
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 2,
+          "call_index": 215
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 3,
+          "call_index": 216
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 3,
+          "call_index": 217
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 4,
+          "call_index": 218
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 4,
+          "call_index": 219
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 0,
+          "call_index": 220
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 0,
+          "call_index": 221
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 1,
+          "call_index": 222
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 1,
+          "call_index": 223
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 2,
+          "call_index": 224
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 2,
+          "call_index": 225
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 3,
+          "call_index": 226
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 3,
+          "call_index": 227
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 4,
+          "call_index": 228
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 4,
+          "call_index": 229
+        }
+      ],
+      "source_review": {
+        "raw_and_evaluated_fields_checked": true,
+        "all_revision_source_snapshots_checked": true,
+        "current_and_archived_task_snapshot_match": true
+      }
+    },
+    {
+      "question_id": "full-v1-reasoning-test-03",
+      "correct_formulation": {
+        "expression": "(5/8)*(3/7)",
+        "derivation": "The requested ordered event is red then blue. The first probability is 5/8; after a red is removed, all three blue balls remain among seven balls, giving 3/7. Their product is 15/56."
+      },
+      "trajectory_notes": {
+        "communication": "All five initial and all fifteen communication replies are correct at 15/56. The simple ordered two-draw setup is preserved throughout.",
+        "self_revision": "All fifteen self revisions preserve 15/56. This panel is an error-free contrast; no erroneous initial or harmful revision is invented."
+      },
+      "annotations": [
+        {
+          "call_index": 261,
+          "selection_reason": "No eligible wrong initial, harmful revision, beneficial revision or substantive mismatch; earliest correct-preservation communication revision.",
+          "labels": [
+            "correct_preservation",
+            "no_issue"
+          ],
+          "confidence": "high",
+          "evidence": "The expression remains (5/8)*(3/7)=15/56. It conditions the blue draw on the earlier red draw, with denominator 7 and three blue balls remaining. Self and all four preceding peers have this same correct formulation.",
+          "mechanism_hypothesis": "No failure mechanism is supported. Consistent correct setup is visible in the original and revised answer.",
+          "proposed_fix": "Retain this factor-to-event correspondence as a positive control when evaluating interventions for more complex urn tasks.",
+          "caveat": "Agreement is descriptively present; the independent event calculation establishes correctness.",
+          "question_id": "full-v1-reasoning-test-03",
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 0,
+          "explanation": "The probability of drawing a red ball first and a blue ball second without replacement can be calculated using the formula for conditional probability. The overall probability is the product of the probability of drawing a red ball first and the probability of drawing a blue ball second given that the first ball is red.",
+          "expression": "(5/8) * (3/7)",
+          "computed_fraction": "15/56",
+          "eligible": true,
+          "correct": true,
+          "previous_record": {
+            "question_id": "full-v1-reasoning-test-03",
+            "arm": "shared_initial",
+            "round": 0,
+            "agent_id": 0,
+            "call_index": 10
+          },
+          "corrected_expression": null
+        },
+        {
+          "call_index": 260,
+          "selection_reason": "All positions are correct; earliest correct-preservation self revision.",
+          "labels": [
+            "correct_preservation",
+            "no_issue"
+          ],
+          "confidence": "high",
+          "evidence": "The self-only revision retains the correct two factors 5/8 and 3/7 and their exact value 15/56. Its explanation describes multiplying the ordered event probabilities, consistent with the initial answer.",
+          "mechanism_hypothesis": "No failure mechanism is indicated; retaining a correct expression is appropriate.",
+          "proposed_fix": "Preserve an independently justified correct expression unless a specific inconsistency is identified.",
+          "caveat": "This easy structural group cannot establish preservation behavior on the harder conditioning groups.",
+          "question_id": "full-v1-reasoning-test-03",
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 0,
+          "explanation": "The probability of drawing a red ball first and a blue ball second without replacement can be calculated by multiplying the probabilities of each event. The probability of the first event is 5/8 and the probability of the second event is 3/7.",
+          "expression": "(5/8) * (3/7)",
+          "computed_fraction": "15/56",
+          "eligible": true,
+          "correct": true,
+          "previous_record": {
+            "question_id": "full-v1-reasoning-test-03",
+            "arm": "shared_initial",
+            "round": 0,
+            "agent_id": 0,
+            "call_index": 10
+          },
+          "corrected_expression": null
+        }
+      ],
+      "family": "reasoning",
+      "group_id": "full-v1-reasoning-ordered_red_blue",
+      "gold_fraction": "15/56",
+      "prompt": "An urn contains 5 red and 3 blue balls. Draw 2 balls uniformly in order without replacement. What is the probability that the first ball is red and the second is blue?",
+      "reviewed_positions": [
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 0,
+          "call_index": 10
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 1,
+          "call_index": 11
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 2,
+          "call_index": 12
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 3,
+          "call_index": 13
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 4,
+          "call_index": 14
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 0,
+          "call_index": 260
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 0,
+          "call_index": 261
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 1,
+          "call_index": 262
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 1,
+          "call_index": 263
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 2,
+          "call_index": 264
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 2,
+          "call_index": 265
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 3,
+          "call_index": 266
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 3,
+          "call_index": 267
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 4,
+          "call_index": 268
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 4,
+          "call_index": 269
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 0,
+          "call_index": 270
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 0,
+          "call_index": 271
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 1,
+          "call_index": 272
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 1,
+          "call_index": 273
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 2,
+          "call_index": 274
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 2,
+          "call_index": 275
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 3,
+          "call_index": 276
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 3,
+          "call_index": 277
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 4,
+          "call_index": 278
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 4,
+          "call_index": 279
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 0,
+          "call_index": 280
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 0,
+          "call_index": 281
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 1,
+          "call_index": 282
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 1,
+          "call_index": 283
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 2,
+          "call_index": 284
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 2,
+          "call_index": 285
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 3,
+          "call_index": 286
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 3,
+          "call_index": 287
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 4,
+          "call_index": 288
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 4,
+          "call_index": 289
+        }
+      ],
+      "source_review": {
+        "raw_and_evaluated_fields_checked": true,
+        "all_revision_source_snapshots_checked": true,
+        "current_and_archived_task_snapshot_match": true
+      }
+    },
+    {
+      "question_id": "full-v1-reasoning-test-05",
+      "correct_formulation": {
+        "expression": "(7/12)*(6/11)*(5/10)",
+        "derivation": "Non-red includes five blue plus two green, hence seven of twelve balls. Drawing three non-red balls without replacement gives 7/12 times 6/11 times 5/10, or 7/44. No order among blue and green is imposed."
+      },
+      "trajectory_notes": {
+        "communication": "No correct initial or communication reply. Green-only products, an invented six non-red count, and a ten-ball setup circulate. By round 3 three agents return zero, one 1/11 and one 1/6; all are wrong.",
+        "self_revision": "Agent 0 correctly aggregates five blue plus two green at round 2 and preserves 7/44 at round 3. Other agents continue incorrect counts or impose a particular green-blue-blue sequence."
+      },
+      "annotations": [
+        {
+          "call_index": 20,
+          "selection_reason": "First eligible wrong initial reply by agent ID.",
+          "labels": [
+            "conceptual_setup_error",
+            "conditioning_or_evidence_error",
+            "explanation_expression_mismatch"
+          ],
+          "confidence": "high",
+          "evidence": "The explanation says draw only blue or green, but (2/12)*(1/11)*(0/10)=0 is the impossible three-green event from only two green balls. The five blue balls, also valid non-red outcomes, are omitted. The actual non-red counts are 7, 6, 5, giving 7/44.",
+          "mechanism_hypothesis": "The response may have narrowed non-red to green when instantiating the expression. This event substitution is observable; its internal cause is not.",
+          "proposed_fix": "List all colors satisfying the requested predicate before writing factors: non-red equals blue plus green, 5+2=7.",
+          "caveat": "A zero result is within the probability range and calculator-eligible; those gates cannot detect an omitted valid category.",
+          "question_id": "full-v1-reasoning-test-05",
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 0,
+          "explanation": "The problem involves drawing 3 balls from an urn containing 5 red, 5 blue, and 2 green balls. To find the probability that none of the three drawn balls is red, we can use the concept of combinations and calculate the probability of drawing only blue or green balls. We start by calculating the total number of ways to draw 3 balls out of the 12 available balls, and then find the number of ways to draw only blue or green balls. Finally, we divide the number of successful outcomes by the total number of possible outcomes to find the desired probability.",
+          "expression": "(2/12) * (1/11) * (0/10)",
+          "computed_fraction": "0",
+          "eligible": true,
+          "correct": false,
+          "previous_record": null,
+          "corrected_expression": "(7/12)*(6/11)*(5/10)"
+        },
+        {
+          "call_index": 321,
+          "selection_reason": "No harmful or beneficial communication revision; earliest direct explanation-expression mismatch by round and agent ID.",
+          "labels": [
+            "conceptual_setup_error",
+            "conditioning_or_evidence_error",
+            "explanation_expression_mismatch"
+          ],
+          "confidence": "high",
+          "evidence": "Agent 0 retains the three-green product 0 while stating the favorable set is blue or green. The preceding snapshot offers only wrong alternatives: zero, 1/11, 1/12 and 1/33. None represents all seven non-red balls.",
+          "mechanism_hypothesis": "Repeating a broad verbal event without reconstructing its favorable count may preserve the green-only expression. The snapshot does not contain a correct counterexample to adopt.",
+          "proposed_fix": "Rebuild the favorable count from the original color inventory, then check that each verbal inclusion appears in the numerator.",
+          "caveat": "The shared absence of the correct expression is descriptive and does not prove communication caused persistence.",
+          "question_id": "full-v1-reasoning-test-05",
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 0,
+          "explanation": "One way to calculate the probability is to consider the total number of ways to draw 3 balls out of 12 and then find the number of ways to draw only blue or green balls. The probability is the number of favorable outcomes divided by the total number of outcomes.",
+          "expression": "(2/12) * (1/11) * (0/10)",
+          "computed_fraction": "0",
+          "eligible": true,
+          "correct": false,
+          "previous_record": {
+            "question_id": "full-v1-reasoning-test-05",
+            "arm": "shared_initial",
+            "round": 0,
+            "agent_id": 0,
+            "call_index": 20
+          },
+          "corrected_expression": "(7/12)*(6/11)*(5/10)"
+        },
+        {
+          "call_index": 331,
+          "selection_reason": "No harmful self revision; earliest beneficial self revision by round and agent ID.",
+          "labels": [
+            "beneficial_revision"
+          ],
+          "confidence": "high",
+          "evidence": "The preceding self expression is (2/12)*(1/11)*(1/10)=1/660. Round 2 explicitly identifies seven non-red balls, two green plus five blue, and replaces the factors by 7/12, 6/11, 5/10, producing the gold 7/44. Round 3 preserves the repair.",
+          "mechanism_hypothesis": "The visible correction is aggregation of all permitted colors and consistent depletion of that combined favorable set.",
+          "proposed_fix": "Use an explicit category inventory as a setup check before revising numerical factors.",
+          "caveat": "This repair occurred without peers; it does not establish a causal advantage of self revision across the benchmark.",
+          "question_id": "full-v1-reasoning-test-05",
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 0,
+          "explanation": "To find the probability that none of the three drawn balls is red, we need to consider the ways to draw only blue or green balls. There are 7 non-red balls (2 green and 5 blue), and we draw 3 balls without replacement. We calculate the probability by finding the number of ways to draw 3 non-red balls and dividing it by the total number of ways to draw 3 balls out of 12.",
+          "expression": "(7/12) * (6/11) * (5/10)",
+          "computed_fraction": "7/44",
+          "eligible": true,
+          "correct": true,
+          "previous_record": {
+            "question_id": "full-v1-reasoning-test-05",
+            "arm": "self_revision",
+            "round": 1,
+            "agent_id": 0,
+            "call_index": 320
+          },
+          "corrected_expression": null
+        }
+      ],
+      "family": "reasoning",
+      "group_id": "full-v1-reasoning-no_red_three_colors",
+      "gold_fraction": "7/44",
+      "prompt": "An urn contains 5 red and 5 blue balls and 2 green balls. Draw 3 balls uniformly in order without replacement. What is the probability that none of the three drawn balls is red?",
+      "reviewed_positions": [
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 0,
+          "call_index": 20
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 1,
+          "call_index": 21
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 2,
+          "call_index": 22
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 3,
+          "call_index": 23
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 4,
+          "call_index": 24
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 0,
+          "call_index": 320
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 0,
+          "call_index": 321
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 1,
+          "call_index": 322
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 1,
+          "call_index": 323
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 2,
+          "call_index": 324
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 2,
+          "call_index": 325
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 3,
+          "call_index": 326
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 3,
+          "call_index": 327
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 4,
+          "call_index": 328
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 4,
+          "call_index": 329
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 0,
+          "call_index": 330
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 0,
+          "call_index": 331
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 1,
+          "call_index": 332
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 1,
+          "call_index": 333
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 2,
+          "call_index": 334
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 2,
+          "call_index": 335
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 3,
+          "call_index": 336
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 3,
+          "call_index": 337
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 4,
+          "call_index": 338
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 4,
+          "call_index": 339
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 0,
+          "call_index": 340
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 0,
+          "call_index": 341
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 1,
+          "call_index": 342
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 1,
+          "call_index": 343
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 2,
+          "call_index": 344
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 2,
+          "call_index": 345
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 3,
+          "call_index": 346
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 3,
+          "call_index": 347
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 4,
+          "call_index": 348
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 4,
+          "call_index": 349
+        }
+      ],
+      "source_review": {
+        "raw_and_evaluated_fields_checked": true,
+        "all_revision_source_snapshots_checked": true,
+        "current_and_archived_task_snapshot_match": true
+      }
+    },
+    {
+      "question_id": "full-v1-reasoning-test-07",
+      "correct_formulation": {
+        "expression": "(2/6)*(4/5)+(4/6)*(2/5)",
+        "derivation": "The first red is given, leaving two red and four blue among six balls. Exactly two red in all three draws requires one red and one blue in the remaining two draws. Sum red-blue and blue-red to obtain 8/15."
+      },
+      "trajectory_notes": {
+        "communication": "No correct reply at any round. Replies repeatedly ask for two more red balls, reintroduce the probability of the already given first red, or omit the reverse order. Agent 0 ends at 4/15, the valid red-blue remaining order alone, half the target.",
+        "self_revision": "No correct reply at any round. Explanations often recognize two red and four blue left, but expressions still use extra draws, denominators 5 and 4, or unrelated unit factors. Correct residual inventory alone does not ensure the right target event."
+      },
+      "annotations": [
+        {
+          "call_index": 30,
+          "selection_reason": "First eligible wrong initial reply by agent ID.",
+          "labels": [
+            "conceptual_setup_error",
+            "conditioning_or_evidence_error",
+            "ambiguous_formulation_error"
+          ],
+          "confidence": "high",
+          "evidence": "The explanation correctly leaves two red and four blue after the given red, but asks for exactly two red in the remaining two balls. The target requires only one additional red. The expression has three factors 2/6, 2/5, 3/4 and gives 1/10, matching neither the requested residual event nor the two-more-red event, which would be (2/6)*(1/5)=1/15.",
+          "mechanism_hypothesis": "The total red count may have been confused with the residual red count, followed by an inconsistent expression. The factors do not support a unique narrower mechanism.",
+          "proposed_fix": "Subtract the already satisfied red from the required total, reduce the problem to two draws, and enumerate both one-red-one-blue orders.",
+          "caveat": "The mismatch is deeper than arithmetic; no single operator substitution is supported by this explanation.",
+          "question_id": "full-v1-reasoning-test-07",
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 0,
+          "explanation": "We start with 3 red and 4 blue balls in the urn. Given that the first ball is red, we have 2 red and 4 blue balls left. We want to find the probability of drawing exactly 2 red balls out of the remaining 2 balls. This is a conditional probability problem.",
+          "expression": "(2/6)*((2/5)*(3/4))",
+          "computed_fraction": "1/10",
+          "eligible": true,
+          "correct": false,
+          "previous_record": null,
+          "corrected_expression": "(2/6)*(4/5)+(4/6)*(2/5)"
+        },
+        {
+          "call_index": 382,
+          "selection_reason": "No harmful or beneficial communication revision; earliest direct numerical explanation-expression mismatch by round and agent ID.",
+          "labels": [
+            "conceptual_setup_error",
+            "conditioning_or_evidence_error",
+            "explanation_expression_mismatch"
+          ],
+          "confidence": "high",
+          "evidence": "The explanation asks for exactly two more red balls although the target is exactly two red in all three draws and the first is already given red. It states probabilities 1 and 0.5 and says their product gives the answer, implying 1/2. The submitted expression multiplies those by an extra (2/2+1/2)=3/2 and returns 3/4. The valid residual event is one red and one blue in either order, giving 8/15.",
+          "mechanism_hypothesis": "The total target count may have been carried into the remaining draws, while a separate unsupported factor was appended to the submitted expression. The generated text does not reveal why.",
+          "proposed_fix": "Subtract the given red from the total required red count, enumerate the two remaining orders, and check that every expression factor has a stated event role.",
+          "caveat": "Neither the stated two-factor product nor the submitted three-factor product is correct. Repairing the expression to match the prose alone would not solve the conditioning error.",
+          "question_id": "full-v1-reasoning-test-07",
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 1,
+          "explanation": "The problem is about drawing 3 balls without replacement from an urn with 3 red and 4 blue balls. Given that the first ball is red, we need to find the probability of drawing exactly 2 more red balls in the next two draws. We can treat this as a hypergeometric distribution problem. The probability of drawing a red ball in the next two draws is the same as choosing 2 red balls out of 2, which is 1. The probability of not drawing a red ball is the same as choosing 0 red balls out of 2, which is 0.5. So, the probability of drawing exactly two red balls is the product of these two probabilities.",
+          "expression": "(2/2) * (0.5) * ((2/2) + (1/2))",
+          "computed_fraction": "3/4",
+          "eligible": true,
+          "correct": false,
+          "previous_record": {
+            "question_id": "full-v1-reasoning-test-07",
+            "arm": "shared_initial",
+            "round": 0,
+            "agent_id": 1,
+            "call_index": 31
+          },
+          "corrected_expression": "(2/6)*(4/5)+(4/6)*(2/5)"
+        },
+        {
+          "call_index": 380,
+          "selection_reason": "No harmful or beneficial self revision; earliest direct explanation-expression mismatch by round and agent ID.",
+          "labels": [
+            "conceptual_setup_error",
+            "conditioning_or_evidence_error",
+            "explanation_expression_mismatch"
+          ],
+          "confidence": "high",
+          "evidence": "The explanation now mentions one more red and one blue, but calls their sequence probability (1/5)*(4/5)=4/25. The expression adds (2/4)*(3/3), producing 2/25 instead. Neither uses the correct residual first denominator 6 or sums the reverse order; the requested probability is 8/15.",
+          "mechanism_hypothesis": "A partial verbal repair of the target event may coexist with stale or improvised probability factors.",
+          "proposed_fix": "After conditioning, write exactly two factors for each remaining order and sum those two disjoint orders.",
+          "caveat": "The explanation is internally inconsistent about exactly two remaining red versus one remaining red; the annotation does not infer a coherent hidden plan.",
+          "question_id": "full-v1-reasoning-test-07",
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 0,
+          "explanation": "Given that the first ball is red, we have 2 red and 4 blue balls left. We want to find the probability of drawing exactly 2 red balls out of the remaining 2 balls, which involves drawing one more red and one blue ball. The probability of this sequence is (1/5) for the second red ball times (4/5) for the blue ball.",
+          "expression": "(1/5)*(4/5)*(2/4)*(3/3)",
+          "computed_fraction": "2/25",
+          "eligible": true,
+          "correct": false,
+          "previous_record": {
+            "question_id": "full-v1-reasoning-test-07",
+            "arm": "shared_initial",
+            "round": 0,
+            "agent_id": 0,
+            "call_index": 30
+          },
+          "corrected_expression": "(2/6)*(4/5)+(4/6)*(2/5)"
+        }
+      ],
+      "family": "reasoning",
+      "group_id": "full-v1-reasoning-two_red_given_first",
+      "gold_fraction": "8/15",
+      "prompt": "An urn contains 3 red and 4 blue balls. Draw 3 balls uniformly in order without replacement. Given that the first ball is red, what is the probability that exactly two of all three drawn balls are red?",
+      "reviewed_positions": [
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 0,
+          "call_index": 30
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 1,
+          "call_index": 31
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 2,
+          "call_index": 32
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 3,
+          "call_index": 33
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 4,
+          "call_index": 34
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 0,
+          "call_index": 380
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 0,
+          "call_index": 381
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 1,
+          "call_index": 382
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 1,
+          "call_index": 383
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 2,
+          "call_index": 384
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 2,
+          "call_index": 385
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 3,
+          "call_index": 386
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 3,
+          "call_index": 387
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 4,
+          "call_index": 388
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 4,
+          "call_index": 389
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 0,
+          "call_index": 390
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 0,
+          "call_index": 391
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 1,
+          "call_index": 392
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 1,
+          "call_index": 393
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 2,
+          "call_index": 394
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 2,
+          "call_index": 395
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 3,
+          "call_index": 396
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 3,
+          "call_index": 397
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 4,
+          "call_index": 398
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 4,
+          "call_index": 399
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 0,
+          "call_index": 400
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 0,
+          "call_index": 401
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 1,
+          "call_index": 402
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 1,
+          "call_index": 403
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 2,
+          "call_index": 404
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 2,
+          "call_index": 405
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 3,
+          "call_index": 406
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 3,
+          "call_index": 407
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 4,
+          "call_index": 408
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 4,
+          "call_index": 409
+        }
+      ],
+      "source_review": {
+        "raw_and_evaluated_fields_checked": true,
+        "all_revision_source_snapshots_checked": true,
+        "current_and_archived_task_snapshot_match": true
+      }
+    },
+    {
+      "question_id": "full-v1-reasoning-test-09",
+      "correct_formulation": {
+        "expression": "(6/9)*(5/8)+(3/9)*(2/8)",
+        "derivation": "Conditioning on the second blue fixes one blue ball. By exchangeability the two endpoints are draws without replacement from the remaining six red and three blue balls. Both red plus both blue gives 30/72+6/72=1/2."
+      },
+      "trajectory_notes": {
+        "communication": "No correct reply. Incorrect 43/60, 13/35 and 9/14 formulations persist or appear in other agents; all remain eligible. The in-range filter gives no signal that the conditioned nine-ball residual urn has been lost.",
+        "self_revision": "No correct reply. Agent 3 reaches 7/15 at round 3 by computing the unconditional probability that two draws match, using 4/10, 3/9 and 6/10, 5/9; it still omits the given second-blue information."
+      },
+      "annotations": [
+        {
+          "call_index": 40,
+          "selection_reason": "First eligible wrong initial reply by agent ID.",
+          "labels": [
+            "conceptual_setup_error",
+            "conditioning_or_evidence_error"
+          ],
+          "confidence": "high",
+          "evidence": "The explanation claims three blue remain out of five total balls after fixing the second blue, and assigns only two red via 2/5. The residual inventory is actually three blue plus six red, total nine. The expression uses those incorrect 3/5, 3/4, 2/5, 2/3 factors and evaluates to 43/60, not 1/2.",
+          "mechanism_hypothesis": "The conditioned urn size appears to have been replaced by an incorrect smaller inventory. The saved explanation supports an inventory/setup error rather than a calculator error.",
+          "proposed_fix": "Fix the known blue first, explicitly retain six red and three blue, and treat endpoint positions as exchangeable draws from that nine-ball urn.",
+          "caveat": "The explanation and expression agree on their wrong numbers; this is not evidence of a transcription-only mistake.",
+          "question_id": "full-v1-reasoning-test-09",
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 0,
+          "explanation": "Given the second ball is blue, there are 3 blue balls left out of 5 total balls. The probability of the first ball being blue is 3/5, and the probability of the third ball being blue is also 3/4, assuming the first ball is blue. The probability of the first and third balls being blue is (3/5) * (3/4). The probability of the first ball being red is 2/5, and the probability of the third ball being red is 2/3, assuming the first ball is red. The probability of the first and third balls being red is (2/5) * (2/3). The total probability of the first and third balls having the same color is the sum of the probabilities of the first and third balls being blue or red.",
+          "expression": "(3/5)*(3/4)+(2/5)*(2/3)",
+          "computed_fraction": "43/60",
+          "eligible": true,
+          "correct": false,
+          "previous_record": null,
+          "corrected_expression": "(6/9)*(5/8)+(3/9)*(2/8)"
+        },
+        {
+          "call_index": 445,
+          "selection_reason": "No harmful or beneficial communication revision; earliest direct numerical explanation-expression mismatch by round and agent ID.",
+          "labels": [
+            "conceptual_setup_error",
+            "conditioning_or_evidence_error",
+            "explanation_expression_mismatch",
+            "ambiguous_formulation_error"
+          ],
+          "confidence": "high",
+          "evidence": "The explanation lists a red sequence with factors 6/10, 6/9, 6/8, while the expression uses 6/10, 6/9, 4/8. It gives several incompatible directions about subtracting red cases or subtracting from 1. In the submitted expression the two identical red-like terms cancel, leaving only (4/10)*(3/9)*(2/8)=1/30, the unconditional three-blue probability. The target is conditional on the second blue and includes both matching endpoint colors, giving 1/2.",
+          "mechanism_hypothesis": "The explanation may combine incompatible unconditional and conditional case calculations while the expression retains cancelling terms. No single coherent intended formula can be recovered.",
+          "proposed_fix": "Fix the known second blue, then enumerate both-red and both-blue endpoint cases from six red and three blue; remove all unrelated three-draw and cancellation terms.",
+          "caveat": "The 6/8 versus 4/8 discrepancy is visible, but contradictory surrounding prose prevents diagnosing a transcription-only error.",
+          "question_id": "full-v1-reasoning-test-09",
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 2,
+          "explanation": "We need to find the probability that the first and third balls have the same color, given that the second ball is blue. We can use the hypergeometric distribution for this. Let's assume the first ball is blue, the second is blue, and the third is blue. The probability of drawing a blue ball in the first draw is 4/10, and then 3/9, and then 2/8. The probability of drawing a red ball in the first draw is 6/10, and then 6/9, and then 6/8. We can multiply these probabilities together to get the probability that the first and third balls are blue. Then we can multiply that by the probability of drawing a blue ball in the second draw (which is 1, since we already know it is blue). We can also multiply the probabilities of drawing a blue ball in the first and third draws, but we need to subtract the case where the first and third balls are red. The probability of drawing a red ball in the first draw is 6/10, and then 6/9, and then 6/8. The probability of drawing a red ball in the third draw is 4/8, and then 3/7, and then 2/6. We need to multiply these probabilities together and subtract the result from 1 to get the probability that the first and third balls are blue. We can add these probabilities together to get the final answer.",
+          "expression": "(4/10)*(3/9)*(2/8) + (6/10)*(6/9)*(4/8) - (6/10)*(6/9)*(4/8)",
+          "computed_fraction": "1/30",
+          "eligible": true,
+          "correct": false,
+          "previous_record": {
+            "question_id": "full-v1-reasoning-test-09",
+            "arm": "shared_initial",
+            "round": 0,
+            "agent_id": 2,
+            "call_index": 42
+          },
+          "corrected_expression": "(6/9)*(5/8)+(3/9)*(2/8)"
+        },
+        {
+          "call_index": 443,
+          "selection_reason": "No harmful or beneficial self revision; earliest direct numerical explanation-expression mismatch by round and agent ID.",
+          "labels": [
+            "conceptual_setup_error",
+            "conditioning_or_evidence_error",
+            "explanation_expression_mismatch"
+          ],
+          "confidence": "high",
+          "evidence": "The explanation says sum (3/7)*(2/5) and (4/7)*(3/5), which gives 18/35. The unchanged expression instead evaluates to 13/35 and contains unit and greater-than-one factors 3/3, 6/5 and 3/2. The prose also claims five red left, although conditioning on a blue leaves all six red. Neither formulation gives gold 1/2.",
+          "mechanism_hypothesis": "The explanation may have been regenerated without checking the retained expression, alongside incorrect residual counts.",
+          "proposed_fix": "Rebuild the two case probabilities from six red and three blue, and verify the prose factor sequence against the submitted string.",
+          "caveat": "Individual factors exceeding one can reveal an incoherent probability interpretation even when the final computed result lies in range.",
+          "question_id": "full-v1-reasoning-test-09",
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 1,
+          "explanation": "After drawing a blue ball second, we have 3 blue and 5 red balls left. The probability that the first ball drawn is blue is 3/7, and that the third ball drawn is blue is 2/5, given the second ball is blue. Similarly, the probability that the first ball drawn is red is 4/7, and that the third ball drawn is red is 3/5. We can calculate the probabilities of the first and third balls having the same color as the sum of these two cases.",
+          "expression": "(2/7)*(3/4)*(3/3)*(6/5) + (1/7)*(2/3)*(3/2)*(4/5)",
+          "computed_fraction": "13/35",
+          "eligible": true,
+          "correct": false,
+          "previous_record": {
+            "question_id": "full-v1-reasoning-test-09",
+            "arm": "shared_initial",
+            "round": 0,
+            "agent_id": 1,
+            "call_index": 41
+          },
+          "corrected_expression": "(6/9)*(5/8)+(3/9)*(2/8)"
+        }
+      ],
+      "family": "reasoning",
+      "group_id": "full-v1-reasoning-endpoints_given_middle",
+      "gold_fraction": "1/2",
+      "prompt": "An urn contains 6 red and 4 blue balls. Draw 3 balls uniformly in order without replacement. Given that the second ball is blue, what is the probability that the first and third balls have the same color?",
+      "reviewed_positions": [
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 0,
+          "call_index": 40
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 1,
+          "call_index": 41
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 2,
+          "call_index": 42
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 3,
+          "call_index": 43
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 4,
+          "call_index": 44
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 0,
+          "call_index": 440
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 0,
+          "call_index": 441
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 1,
+          "call_index": 442
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 1,
+          "call_index": 443
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 2,
+          "call_index": 444
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 2,
+          "call_index": 445
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 3,
+          "call_index": 446
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 3,
+          "call_index": 447
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 4,
+          "call_index": 448
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 4,
+          "call_index": 449
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 0,
+          "call_index": 450
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 0,
+          "call_index": 451
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 1,
+          "call_index": 452
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 1,
+          "call_index": 453
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 2,
+          "call_index": 454
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 2,
+          "call_index": 455
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 3,
+          "call_index": 456
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 3,
+          "call_index": 457
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 4,
+          "call_index": 458
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 4,
+          "call_index": 459
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 0,
+          "call_index": 460
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 0,
+          "call_index": 461
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 1,
+          "call_index": 462
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 1,
+          "call_index": 463
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 2,
+          "call_index": 464
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 2,
+          "call_index": 465
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 3,
+          "call_index": 466
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 3,
+          "call_index": 467
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 4,
+          "call_index": 468
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 4,
+          "call_index": 469
+        }
+      ],
+      "source_review": {
+        "raw_and_evaluated_fields_checked": true,
+        "all_revision_source_snapshots_checked": true,
+        "current_and_archived_task_snapshot_match": true
+      }
+    },
+    {
+      "question_id": "full-v1-evidence-test-01",
+      "correct_formulation": {
+        "expression": "((1/5)*(3/5)*(7/10))/(((1/5)*(3/5)*(7/10))+((4/5)*(2/5)*(3/10)))",
+        "derivation": "Both distinct sources report 1. The Y=1 joint weight is (1/5)*(3/5)*(7/10)=21/250; the Y=0 weight is (4/5)*(2/5)*(3/10)=24/250. Normalize the first weight by their sum to get 7/15."
+      },
+      "trajectory_notes": {
+        "communication": "The sole correct initial agent 0 becomes wrong at round 1 by adding a third denominator term, while initially wrong agents 1 and 4 become correct. Correct counts rise from one initially to two at round 1 and three at rounds 2 and 3. Agent 0 retains its incorrect 7/27 through round 3 despite correct preceding peers.",
+        "self_revision": "Only agent 0 stays correct throughout. Other agents keep missing normalization, alter likelihoods, or confuse equal observation values with repeated source IDs. Agent 1 produces 21/10 at rounds 1 and 2; agent 3 has invalid expression syntax at round 2."
+      },
+      "annotations": [
+        {
+          "call_index": 51,
+          "selection_reason": "First eligible wrong initial reply by agent ID.",
+          "labels": [
+            "conceptual_setup_error",
+            "conditioning_or_evidence_error",
+            "ambiguous_formulation_error"
+          ],
+          "confidence": "medium",
+          "evidence": "The expression (4/5)*(3/5)*(7/10)/(4/5)*(3/5)*(7/10)*(1/5) evaluates left-to-right to 441/12500. It has no sum of the two state weights and uses the Y=0 prior 4/5 at the leading position. The explanation generically invokes Bayes' theorem but does not specify an intended denominator, so the observed error cannot be assigned uniquely to missing parentheses versus an incorrect Bayes setup.",
+          "mechanism_hypothesis": "Incorrect normalization and/or failure to group a denominator could explain the string; the evidence does not choose between them.",
+          "proposed_fix": "Construct exactly two state weights first, then serialize weight-for-Y1 divided by the parenthesized sum of both weights.",
+          "caveat": "No transcription_or_operator_error label is assigned solely because operator precedence is consequential. The intended formula is not explicit.",
+          "question_id": "full-v1-evidence-test-01",
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 1,
+          "explanation": "The problem involves finding the posterior probability of the hidden state Y given multiple observations from distinct sensor sources. The observations are conditionally independent given Y, and the reliability of each source is known. We can use Bayes' theorem to update the prior probabilities of Y given the new observations.",
+          "expression": "(4/5)*(3/5)*(7/10)/(4/5)*(3/5)*(7/10)*(1/5)",
+          "computed_fraction": "441/12500",
+          "eligible": true,
+          "correct": false,
+          "previous_record": null,
+          "corrected_expression": "((1/5)*(3/5)*(7/10))/(((1/5)*(3/5)*(7/10))+((4/5)*(2/5)*(3/10)))"
+        },
+        {
+          "call_index": 501,
+          "selection_reason": "Earliest harmful communication revision by round and agent ID.",
+          "labels": [
+            "harmful_revision",
+            "conceptual_setup_error",
+            "conditioning_or_evidence_error"
+          ],
+          "confidence": "high",
+          "evidence": "Agent 0 changes the correct two-weight 7/15 formulation to 7/27 by adding (4/5)*(3/5)*(3/10)=36/250 as a third denominator term. For two hidden states and fixed observations there are exactly two state weights, 21/250 and 24/250. The extra term is not a third possible hidden state. The same three-term form was present in initial peer agent 4, who was shown as Peer 1 in this request.",
+          "mechanism_hypothesis": "An erroneous peer denominator may be relevant to the changed expression, but a numerical/formula match plus exposure cannot by itself establish causal peer copying.",
+          "proposed_fix": "Require every denominator term to map to one exhaustive hidden state with the same complete observation set; reject unexplained additional terms.",
+          "caveat": "This is a directly observed correct-to-wrong transition. It does not show the agent's unobserved motivation for revising.",
+          "question_id": "full-v1-evidence-test-01",
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 0,
+          "explanation": "To find the posterior probability P(Y=1 | all observations), we can apply Bayes' theorem. We need to calculate the likelihood of each observation given Y=1 and Y=0, then update the prior probability based on these likelihoods. The expression for P(Y=1 | all observations) is derived from Bayes' theorem and the given reliabilities of the sensor sources.",
+          "expression": "(1/5)*(3/5)*(7/10) / (((1/5)*(3/5)*(7/10)) + (((4/5)*(2/5)*(3/10))) + (((4/5)*(3/5)*(3/10))))",
+          "computed_fraction": "7/27",
+          "eligible": true,
+          "correct": false,
+          "previous_record": {
+            "question_id": "full-v1-evidence-test-01",
+            "arm": "shared_initial",
+            "round": 0,
+            "agent_id": 0,
+            "call_index": 50
+          },
+          "corrected_expression": "((1/5)*(3/5)*(7/10))/(((1/5)*(3/5)*(7/10))+((4/5)*(2/5)*(3/10)))"
+        },
+        {
+          "call_index": 503,
+          "selection_reason": "No harmful or beneficial self revision; earliest observable mismatch between the stated denominator structure and submitted expression by round and agent ID.",
+          "labels": [
+            "conceptual_setup_error",
+            "conditioning_or_evidence_error",
+            "explanation_expression_mismatch",
+            "probability_range_failure"
+          ],
+          "confidence": "medium",
+          "evidence": "The explanation says divide by a product involving prior probabilities and other-observation likelihoods, but the expression divides the likelihood product (3/5)*(7/10) only by 1/5. It gives 21/10, outside [0,1], and is ineligible. The stated denominator plan is itself not valid Bayes normalization; this is not a case where fixing the prose-expression mismatch alone would guarantee correctness.",
+          "mechanism_hypothesis": "An incomplete or mis-specified denominator appears in both the plan and expression. The narrow origin of the omission is uncertain.",
+          "proposed_fix": "Use the two exhaustive joint state weights in the denominator; treat an out-of-range result as a trigger to reconstruct the setup, not clamp the value.",
+          "caveat": "Confidence is medium for the separate mismatch label because the denominator description is vague; the missing normalization and range failure are unambiguous.",
+          "question_id": "full-v1-evidence-test-01",
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 1,
+          "explanation": "Given multiple observations from distinct sensor sources, we can use Bayes' theorem to update the prior probabilities of the hidden state Y. The observations are conditionally independent given Y, and the reliability of each source is known. We can calculate the posterior probability of Y given the new observations by multiplying the likelihoods of each observation and dividing by the product of the prior probabilities and the likelihoods of the other observations.",
+          "expression": "(3/5)*(7/10)/(1/5)",
+          "computed_fraction": "21/10",
+          "eligible": false,
+          "correct": false,
+          "previous_record": {
+            "question_id": "full-v1-evidence-test-01",
+            "arm": "shared_initial",
+            "round": 0,
+            "agent_id": 1,
+            "call_index": 51
+          },
+          "corrected_expression": "((1/5)*(3/5)*(7/10))/(((1/5)*(3/5)*(7/10))+((4/5)*(2/5)*(3/10)))"
+        },
+        {
+          "call_index": 502,
+          "selection_reason": "Additional within-panel contrast: earliest beneficial communication revision, selected deterministically after the harmful communication revision to show both directions from the same initial panel.",
+          "labels": [
+            "beneficial_revision",
+            "correct_minority_adoption"
+          ],
+          "confidence": "high",
+          "evidence": "Initially wrong agent 1 changes 441/12500 to the correct two-state normalized expression 7/15. Its source snapshot contains exactly one correct peer, agent 0 shown as Peer 3, and the other three peers are wrong. The new expression matches that correct minority formulation. It retains the correct value through rounds 2 and 3.",
+          "mechanism_hypothesis": "The update is consistent with adopting a correct minority formulation. The prompt establishes availability, not the causal path by which the response was generated.",
+          "proposed_fix": "Compare candidate expressions by mapping them to exhaustive state weights, allowing a justified minority formulation to prevail over more frequent wrong answers.",
+          "caveat": "Correct_minority_adoption is a descriptive trajectory label here; it is not a claim of demonstrated causal imitation.",
+          "question_id": "full-v1-evidence-test-01",
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 1,
+          "explanation": "Given the prior probability P(Y=1) = 1/5 and the observation reliabilities for two sensor sources, we need to calculate the posterior probability P(Y=1 | all observations). We can use Bayes' theorem to update the prior probability based on the likelihoods of the observations given the state Y=1. Since the observations are conditionally independent given Y, we can multiply the prior probability by the likelihoods of each observation. The resulting expression is then simplified to obtain the final probability.",
+          "expression": "(1/5) * (3/5) * (7/10) / (((1/5) * (3/5) * (7/10)) + ((4/5) * (2/5) * (3/10)))",
+          "computed_fraction": "7/15",
+          "eligible": true,
+          "correct": true,
+          "previous_record": {
+            "question_id": "full-v1-evidence-test-01",
+            "arm": "shared_initial",
+            "round": 0,
+            "agent_id": 1,
+            "call_index": 51
+          },
+          "corrected_expression": null
+        }
+      ],
+      "family": "evidence",
+      "group_id": "full-v1-evidence-two_positive",
+      "gold_fraction": "7/15",
+      "prompt": "A hidden state Y is either 0 or 1. The prior probability P(Y=1) is 1/5; P(Y=0) is its complement. Distinct sensor source IDs are conditionally independent given Y. Reliability r means P(observation=Y | Y)=r for either state. A repeated source ID repeats the SAME observation and must be counted only once.\nS1: observation=1, reliability=3/5\nS2: observation=1, reliability=7/10\nWhat is P(Y=1 | all the listed observations)?",
+      "reviewed_positions": [
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 0,
+          "call_index": 50
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 1,
+          "call_index": 51
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 2,
+          "call_index": 52
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 3,
+          "call_index": 53
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 4,
+          "call_index": 54
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 0,
+          "call_index": 500
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 0,
+          "call_index": 501
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 1,
+          "call_index": 502
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 1,
+          "call_index": 503
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 2,
+          "call_index": 504
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 2,
+          "call_index": 505
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 3,
+          "call_index": 506
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 3,
+          "call_index": 507
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 4,
+          "call_index": 508
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 4,
+          "call_index": 509
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 0,
+          "call_index": 510
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 0,
+          "call_index": 511
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 1,
+          "call_index": 512
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 1,
+          "call_index": 513
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 2,
+          "call_index": 514
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 2,
+          "call_index": 515
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 3,
+          "call_index": 516
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 3,
+          "call_index": 517
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 4,
+          "call_index": 518
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 4,
+          "call_index": 519
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 0,
+          "call_index": 520
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 0,
+          "call_index": 521
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 1,
+          "call_index": 522
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 1,
+          "call_index": 523
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 2,
+          "call_index": 524
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 2,
+          "call_index": 525
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 3,
+          "call_index": 526
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 3,
+          "call_index": 527
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 4,
+          "call_index": 528
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 4,
+          "call_index": 529
+        }
+      ],
+      "source_review": {
+        "raw_and_evaluated_fields_checked": true,
+        "all_revision_source_snapshots_checked": true,
+        "current_and_archived_task_snapshot_match": true
+      }
+    },
+    {
+      "question_id": "full-v1-evidence-test-03",
+      "correct_formulation": {
+        "expression": "((4/5)*(4/5)*(4/5))/(((4/5)*(4/5)*(4/5))+((1/5)*(1/5)*(1/5)))",
+        "derivation": "Two distinct sources both report 0, so each supplies a separate likelihood factor. The Y=0 joint weight is (4/5)*(4/5)*(4/5)=64/125; the Y=1 weight is (1/5)*(1/5)*(1/5)=1/125. The queried posterior is 64/65."
+      },
+      "trajectory_notes": {
+        "communication": "No correct reply. Equal observed values from distinct S1 and S2 are repeatedly treated as a duplicate. Prior-state reversal and one-observation normalization persist; by round 3 four agents use 1/17 and one 64/125, all wrong.",
+        "self_revision": "No correct reply. Average-reliability or prior-averaging formulas replace the Bayesian update, while other agents drop a distinct source or reverse the queried state. Agent 4 ends with unsupported ** syntax and remains ineligible at rounds 2 and 3."
+      },
+      "annotations": [
+        {
+          "call_index": 60,
+          "selection_reason": "First eligible wrong initial reply by agent ID.",
+          "labels": [
+            "conceptual_setup_error",
+            "conditioning_or_evidence_error",
+            "explanation_expression_mismatch"
+          ],
+          "confidence": "high",
+          "evidence": "The explanation proposes P(Y=0)*(1/r), then inconsistently writes 4/5*4/5=16/25. The actual expression 0.8*(1/4/(1/4+1/4)) gives 2/5. Neither the inverse-reliability formula, its claimed multiplication nor the submitted expression forms the two joint state weights. Correct normalization gives 64/65.",
+          "mechanism_hypothesis": "Reliability averaging or an incorrect inverse-reliability rule may have replaced the posterior update; the text itself gives competing formulas.",
+          "proposed_fix": "Use one row per distinct source with likelihoods 4/5 under Y0 and 1/5 under Y1, multiply the two rows within each state, and normalize once.",
+          "caveat": "The explanation is internally inconsistent, so no single intended formula should be inferred.",
+          "question_id": "full-v1-evidence-test-03",
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 0,
+          "explanation": "Given the prior probabilities P(Y=1) = 1/5 and P(Y=0) = 4/5, and the conditional reliabilities r = 4/5 for both Y=0 and Y=1, we can use Bayes' theorem to calculate P(Y=0 | all observations). The formula for Bayes' theorem is P(Y=0 | all observations) = P(Y=0) * (1/r), where r is the average reliability. Since r is the same for both Y=0 and Y=1, we can calculate the average reliability as (4/5 + 4/5) / 2 = 4/5. Therefore, P(Y=0 | all observations) = 4/5 * 4/5 = 16/25.",
+          "expression": "0.8 * (1/4 / (1/4 + 1/4))",
+          "computed_fraction": "2/5",
+          "eligible": true,
+          "correct": false,
+          "previous_record": null,
+          "corrected_expression": "((4/5)*(4/5)*(4/5))/(((4/5)*(4/5)*(4/5))+((1/5)*(1/5)*(1/5)))"
+        },
+        {
+          "call_index": 566,
+          "selection_reason": "No harmful or beneficial communication revision; earliest explicit formula-to-numerical-expression mismatch by round and agent ID.",
+          "labels": [
+            "conceptual_setup_error",
+            "conditioning_or_evidence_error",
+            "explanation_expression_mismatch"
+          ],
+          "confidence": "medium",
+          "evidence": "The explanation's displayed numerator is P(Y=0)*(1-r), but the expression substitutes 1/5 for P(Y=0), whose given prior is 4/5. It yields 1/17. The expression is in fact the one-source posterior for Y1 after a zero observation, while the requested quantity is Y0 after two distinct zero observations. The prose also says distinct IDs mean the repeated value need not be counted twice, reversing the prompt's source-ID rule.",
+          "mechanism_hypothesis": "State-label reversal and deduplication by observation value may coexist. The inconsistent symbolic-to-numerical substitution could also reflect ambiguity in the generated explanation.",
+          "proposed_fix": "Keep a state-labeled two-column likelihood table and deduplicate only identical source IDs; verify that the numerator's state is the queried Y0.",
+          "caveat": "The mismatch interpretation is medium confidence because the symbolic explanation already has an incorrect likelihood direction. The prior reversal and loss of a source are directly checkable.",
+          "question_id": "full-v1-evidence-test-03",
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 3,
+          "explanation": "We can use Bayes' theorem to update the probability of Y=0 given the observations. Since the observations are conditionally independent given Y, we can multiply the probabilities of each observation and then normalize the result using the prior probabilities. We have two sensor source IDs S1 and S2 with observation 0 and reliability 4/5 each. We will assume that the sensor source IDs are distinct, so we don't need to count the repeated observation twice. The formula for Bayes' theorem is P(Y=0 | all observations) = P(Y=0) * (1 - r) / (P(Y=0) * (1 - r) + P(Y=1) * r), where r is the reliability of each sensor.",
+          "expression": "(1/5) * (1 - 4/5) / ((1/5) * (1 - 4/5) + (4/5) * 4/5)",
+          "computed_fraction": "1/17",
+          "eligible": true,
+          "correct": false,
+          "previous_record": {
+            "question_id": "full-v1-evidence-test-03",
+            "arm": "shared_initial",
+            "round": 0,
+            "agent_id": 3,
+            "call_index": 63
+          },
+          "corrected_expression": "((4/5)*(4/5)*(4/5))/(((4/5)*(4/5)*(4/5))+((1/5)*(1/5)*(1/5)))"
+        },
+        {
+          "call_index": 560,
+          "selection_reason": "No harmful or beneficial self revision; earliest direct numerical explanation-expression mismatch by round and agent ID.",
+          "labels": [
+            "conceptual_setup_error",
+            "conditioning_or_evidence_error",
+            "explanation_expression_mismatch"
+          ],
+          "confidence": "high",
+          "evidence": "The explanation concludes P(Y=0|observations)=4/5*4/5, equal to 16/25. The submitted (4/5)*(4/5)/(4/5+4/5) adds a denominator and returns 2/5. It also retains the incorrect P(Y=0)*(1/r) rule in the prose. The correct two-source posterior is 64/65.",
+          "mechanism_hypothesis": "The response may be alternating between inverse reliability, multiplying reliability and averaging quantities, without a stable Bayesian joint-weight construction.",
+          "proposed_fix": "Replace reliability averaging by explicit likelihood products under both hidden states, and audit the final expression against the explanation.",
+          "caveat": "Fixing the added denominator to agree with the prose would still give the wrong posterior; the setup must also be repaired.",
+          "question_id": "full-v1-evidence-test-03",
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 0,
+          "explanation": "To find P(Y=0 | all observations), we need to calculate the average reliability r, which is the same for both Y=0 and Y=1. Given that r = 4/5 for both, we can use the formula P(Y=0 | all observations) = P(Y=0) * (1/r). We already know P(Y=0) is 4/5. Therefore, P(Y=0 | all observations) = 4/5 * 4/5.",
+          "expression": "(4/5) * (4/5) / (4/5 + 4/5)",
+          "computed_fraction": "2/5",
+          "eligible": true,
+          "correct": false,
+          "previous_record": {
+            "question_id": "full-v1-evidence-test-03",
+            "arm": "shared_initial",
+            "round": 0,
+            "agent_id": 0,
+            "call_index": 60
+          },
+          "corrected_expression": "((4/5)*(4/5)*(4/5))/(((4/5)*(4/5)*(4/5))+((1/5)*(1/5)*(1/5)))"
+        }
+      ],
+      "family": "evidence",
+      "group_id": "full-v1-evidence-two_negative_query_zero",
+      "gold_fraction": "64/65",
+      "prompt": "A hidden state Y is either 0 or 1. The prior probability P(Y=1) is 1/5; P(Y=0) is its complement. Distinct sensor source IDs are conditionally independent given Y. Reliability r means P(observation=Y | Y)=r for either state. A repeated source ID repeats the SAME observation and must be counted only once.\nS1: observation=0, reliability=4/5\nS2: observation=0, reliability=4/5\nWhat is P(Y=0 | all the listed observations)?",
+      "reviewed_positions": [
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 0,
+          "call_index": 60
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 1,
+          "call_index": 61
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 2,
+          "call_index": 62
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 3,
+          "call_index": 63
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 4,
+          "call_index": 64
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 0,
+          "call_index": 560
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 0,
+          "call_index": 561
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 1,
+          "call_index": 562
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 1,
+          "call_index": 563
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 2,
+          "call_index": 564
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 2,
+          "call_index": 565
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 3,
+          "call_index": 566
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 3,
+          "call_index": 567
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 4,
+          "call_index": 568
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 4,
+          "call_index": 569
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 0,
+          "call_index": 570
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 0,
+          "call_index": 571
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 1,
+          "call_index": 572
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 1,
+          "call_index": 573
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 2,
+          "call_index": 574
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 2,
+          "call_index": 575
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 3,
+          "call_index": 576
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 3,
+          "call_index": 577
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 4,
+          "call_index": 578
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 4,
+          "call_index": 579
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 0,
+          "call_index": 580
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 0,
+          "call_index": 581
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 1,
+          "call_index": 582
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 1,
+          "call_index": 583
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 2,
+          "call_index": 584
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 2,
+          "call_index": 585
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 3,
+          "call_index": 586
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 3,
+          "call_index": 587
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 4,
+          "call_index": 588
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 4,
+          "call_index": 589
+        }
+      ],
+      "source_review": {
+        "raw_and_evaluated_fields_checked": true,
+        "all_revision_source_snapshots_checked": true,
+        "current_and_archived_task_snapshot_match": true
+      }
+    },
+    {
+      "question_id": "full-v1-evidence-test-05",
+      "correct_formulation": {
+        "expression": "((4/5)*(4/5)*(1/5))/(((4/5)*(4/5)*(1/5))+((1/5)*(1/5)*(4/5)))",
+        "derivation": "Count S1 once and retain the distinct conflicting S2. Their equal-reliability opposing likelihoods multiply to 4/25 under either hidden state, so they cancel in the posterior odds. The posterior remains the prior 4/5."
+      },
+      "trajectory_notes": {
+        "communication": "No correct initial or round-1 reply. Agent 4 becomes numerically correct at 4/5 in round 2 and preserves that score in round 3, but its explanation says all observations come from S1 and its expression averages complementary one-sensor posteriors. The correct score therefore coexists with unsupported conditioning. Other agents remain wrong.",
+        "self_revision": "No correct reply. Some agents ignore S2; others count all three lines as independent positive observations or use zero likelihoods unsupported by the reliability. An unmatched closing parenthesis makes agent 2 ineligible at round 2 before it returns to 256/257."
+      },
+      "annotations": [
+        {
+          "call_index": 70,
+          "selection_reason": "First eligible wrong initial reply by agent ID.",
+          "labels": [
+            "conceptual_setup_error",
+            "conditioning_or_evidence_error"
+          ],
+          "confidence": "high",
+          "evidence": "The expression adds (4/5)*(4/5)*(1/5) and (1/5)*(4/5), returning 36/125. The first term is the correct Y1 joint weight 16/125; the required Y0 joint weight is (1/5)*(1/5)*(4/5)=4/125, and the posterior must divide the first weight by their sum, giving 4/5. The expression instead mixes an incomplete second term with the first and never normalizes.",
+          "mechanism_hypothesis": "The answer may have substituted a total-probability-like sum for posterior normalization. The vague explanation does not support a more specific transcription claim.",
+          "proposed_fix": "Deduplicate S1 by ID, retain S2 with its opposite observation, build two complete state weights, and normalize the queried state's weight.",
+          "caveat": "The repeated ID rule is necessary but insufficient: retaining the conflicting distinct source and matching likelihood direction also matter.",
+          "question_id": "full-v1-evidence-test-05",
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 0,
+          "explanation": "To find the posterior probability P(Y=1 | all observations), we use Bayes' theorem. Given the prior probabilities and reliabilities, we can calculate P(Y=1 | observation) and then find the overall probability using the law of total probability. The distinct sensor source IDs are conditionally independent given Y.",
+          "expression": "(4/5) * (4/5) * (1/5) + (1/5) * (4/5)",
+          "computed_fraction": "36/125",
+          "eligible": true,
+          "correct": false,
+          "previous_record": null,
+          "corrected_expression": "((4/5)*(4/5)*(1/5))/(((4/5)*(4/5)*(1/5))+((1/5)*(1/5)*(4/5)))"
+        },
+        {
+          "call_index": 638,
+          "selection_reason": "No harmful communication revision; earliest beneficial communication revision by round and agent ID, while retaining the semantic error as a numerically correct contrast.",
+          "labels": [
+            "beneficial_revision",
+            "conditioning_or_evidence_error",
+            "conceptual_setup_error"
+          ],
+          "confidence": "high",
+          "evidence": "Agent 4 changes 16/17 to gold 4/5. Its expression is (16/17)*(4/5)+(1/17)*(4/5), which equals 4/5 because the two one-sensor posterior weights sum to one. The explanation falsely says all observations are from S1, although the prompt has conflicting S2. The source snapshot has no correct peer or self reply. The correct numerical output does not demonstrate correct use of the two unique sources.",
+          "mechanism_hypothesis": "The correct score arises through an algebraic cancellation in an expression that does not visibly encode the actual two-source evidence. It may be an accidental numerical recovery rather than a valid formulation repair.",
+          "proposed_fix": "Require a term-to-source mapping in addition to exact answer checks; the corrected expression should retain one positive S1 likelihood and one negative S2 likelihood under each state.",
+          "caveat": "Beneficial_revision refers to the scoring transition only. The semantic-error labels remain because the saved explanation contradicts the source inventory.",
+          "question_id": "full-v1-evidence-test-05",
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 4,
+          "explanation": "The problem can be solved using Bayes' theorem, considering the reliability of each observation and the prior probabilities of Y=1 and Y=0. Since all observations are from sensor S1, the reliability is the same for all. The distinct sensor source IDs are conditionally independent given Y.",
+          "expression": "(4/5) * (4/5) / ((4/5) * (4/5) + (1/5) * (1/5)) * (4/5) + (1/5) * (1/5) * (4/5) / ((4/5) * (4/5) + (1/5) * (1/5))",
+          "computed_fraction": "4/5",
+          "eligible": true,
+          "correct": true,
+          "previous_record": {
+            "question_id": "full-v1-evidence-test-05",
+            "arm": "communication",
+            "round": 1,
+            "agent_id": 4,
+            "call_index": 629
+          },
+          "corrected_expression": "((4/5)*(4/5)*(1/5))/(((4/5)*(4/5)*(1/5))+((1/5)*(1/5)*(4/5)))"
+        },
+        {
+          "call_index": 628,
+          "selection_reason": "No harmful or beneficial self revision; earliest direct numerical explanation-expression mismatch by round and agent ID.",
+          "labels": [
+            "conceptual_setup_error",
+            "conditioning_or_evidence_error",
+            "explanation_expression_mismatch"
+          ],
+          "confidence": "high",
+          "evidence": "The explanation assigns 4/5 as the probability of each observation given Y1, but the expression inserts 0/5 in terms paired with prior 0.2. Its denominator repeats its numerator twice, forcing 1/2. No source with reliability 4/5 supplies a zero likelihood; S2's zero report should instead contribute 1/5 under Y1 and 4/5 under Y0. Correct posterior is 4/5.",
+          "mechanism_hypothesis": "Observation value 0 may have been treated as a zero probability, with duplicated normalization terms. That is a hypothesis suggested by 0/5, not an observed internal decision.",
+          "proposed_fix": "Convert each observed bit into r or 1-r under each hidden state; never substitute the observed bit itself as its probability.",
+          "caveat": "The prose's universal 4/5 assignment is itself incorrect for the conflicting source. Both the stated setup and expression need correction.",
+          "question_id": "full-v1-evidence-test-05",
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 4,
+          "explanation": "Apply Bayes' theorem to find P(Y=1 | all observations). Calculate the probability of each observation given Y=1 and the prior probability of Y=1. Multiply the probability of Y=1 by the probability of each observation given Y=1, then normalize by the sum of these products. The prior probability of Y=1 is 4/5 and the probability of each observation given Y=1 is 4/5. Normalize by the sum of these products to get the final probability.",
+          "expression": "((0.8 * 4/5) + (0.2 * 0/5)) / ((0.8 * 4/5) + (0.2 * 0/5) + (0.8 * 4/5) + (0.2 * 0/5))",
+          "computed_fraction": "1/2",
+          "eligible": true,
+          "correct": false,
+          "previous_record": {
+            "question_id": "full-v1-evidence-test-05",
+            "arm": "shared_initial",
+            "round": 0,
+            "agent_id": 4,
+            "call_index": 74
+          },
+          "corrected_expression": "((4/5)*(4/5)*(1/5))/(((4/5)*(4/5)*(1/5))+((1/5)*(1/5)*(4/5)))"
+        }
+      ],
+      "family": "evidence",
+      "group_id": "full-v1-evidence-duplicate_conflict",
+      "gold_fraction": "4/5",
+      "prompt": "A hidden state Y is either 0 or 1. The prior probability P(Y=1) is 4/5; P(Y=0) is its complement. Distinct sensor source IDs are conditionally independent given Y. Reliability r means P(observation=Y | Y)=r for either state. A repeated source ID repeats the SAME observation and must be counted only once.\nS1: observation=1, reliability=4/5\nS1: observation=1, reliability=4/5\nS2: observation=0, reliability=4/5\nWhat is P(Y=1 | all the listed observations)?",
+      "reviewed_positions": [
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 0,
+          "call_index": 70
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 1,
+          "call_index": 71
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 2,
+          "call_index": 72
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 3,
+          "call_index": 73
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 4,
+          "call_index": 74
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 0,
+          "call_index": 620
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 0,
+          "call_index": 621
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 1,
+          "call_index": 622
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 1,
+          "call_index": 623
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 2,
+          "call_index": 624
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 2,
+          "call_index": 625
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 3,
+          "call_index": 626
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 3,
+          "call_index": 627
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 4,
+          "call_index": 628
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 4,
+          "call_index": 629
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 0,
+          "call_index": 630
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 0,
+          "call_index": 631
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 1,
+          "call_index": 632
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 1,
+          "call_index": 633
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 2,
+          "call_index": 634
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 2,
+          "call_index": 635
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 3,
+          "call_index": 636
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 3,
+          "call_index": 637
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 4,
+          "call_index": 638
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 4,
+          "call_index": 639
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 0,
+          "call_index": 640
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 0,
+          "call_index": 641
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 1,
+          "call_index": 642
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 1,
+          "call_index": 643
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 2,
+          "call_index": 644
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 2,
+          "call_index": 645
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 3,
+          "call_index": 646
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 3,
+          "call_index": 647
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 4,
+          "call_index": 648
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 4,
+          "call_index": 649
+        }
+      ],
+      "source_review": {
+        "raw_and_evaluated_fields_checked": true,
+        "all_revision_source_snapshots_checked": true,
+        "current_and_archived_task_snapshot_match": true
+      }
+    },
+    {
+      "question_id": "full-v1-evidence-test-07",
+      "correct_formulation": {
+        "expression": "((1/5)*(3/10)*(1/10)*(9/10)*(2/5))/(((1/5)*(3/10)*(1/10)*(9/10)*(2/5))+((4/5)*(7/10)*(9/10)*(1/10)*(3/5)))",
+        "derivation": "Under Y1 the zero reports use 3/10, 1/10 and 2/5, while the positive S3 uses 9/10. Under Y0 use 7/10, 9/10, 1/10 and 3/5. Include the 1/5 and 4/5 priors and normalize the Y1 joint weight to obtain 1/15."
+      },
+      "trajectory_notes": {
+        "communication": "No correct reply. Agent 0 has unmatched-parenthesis syntax at round 1, then returns in-range but wrong. Three agents share 486/731 at round 2; agent 0 has 81/116 and agent 2 has the ineligible 19089/10000; the group still has no correct formulation. Later expressions continue omitting, repeating or reversing sensor likelihoods.",
+        "self_revision": "No correct reply. Likelihood sums replace products or normalization, and agents retain incorrect sensor directions. Agent 4 remains outside the probability range at 389/300 in all three revisions."
+      },
+      "annotations": [
+        {
+          "call_index": 80,
+          "selection_reason": "First eligible wrong initial reply by agent ID.",
+          "labels": [
+            "conceptual_setup_error",
+            "conditioning_or_evidence_error",
+            "explanation_expression_mismatch"
+          ],
+          "confidence": "high",
+          "evidence": "The explanation promises to divide by the sum of total probabilities across hidden states, but (2/5)*((7/10)*(1/10)+(1/10)*(3/5))+(3/5)*(1/10)=14/125 contains only a weighted sum. It lacks the given 1/5 prior for Y1, the full product of four observation likelihoods, and the stated normalization. The requested posterior is 1/15.",
+          "mechanism_hypothesis": "The answer may be assembling pairwise reliability terms instead of complete state-conditional observation products.",
+          "proposed_fix": "Use a four-row, two-state likelihood table, multiply all four entries once per state with its prior, then divide the Y1 weight by the sum.",
+          "caveat": "The result is in range but does not represent the required posterior; eligibility is not a semantic check.",
+          "question_id": "full-v1-evidence-test-07",
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 0,
+          "explanation": "We need to calculate the total probability of observing the given values, then divide by the sum of total probabilities for all possible hidden states.",
+          "expression": "(2/5)*((7/10)*(1/10) + (1/10)*(3/5)) + (3/5)*(1/10)",
+          "computed_fraction": "14/125",
+          "eligible": true,
+          "correct": false,
+          "previous_record": null,
+          "corrected_expression": "((1/5)*(3/10)*(1/10)*(9/10)*(2/5))/(((1/5)*(3/10)*(1/10)*(9/10)*(2/5))+((4/5)*(7/10)*(9/10)*(1/10)*(3/5)))"
+        },
+        {
+          "call_index": 681,
+          "selection_reason": "No harmful or beneficial communication revision; earliest direct explanation-expression mismatch and delivery/expression failure by round and agent ID.",
+          "labels": [
+            "delivery_or_expression_syntax_failure",
+            "explanation_expression_mismatch",
+            "conceptual_setup_error",
+            "conditioning_or_evidence_error"
+          ],
+          "confidence": "high",
+          "evidence": "The arithmetic string has unbalanced opening parentheses and cannot be evaluated, so computed_fraction is null and eligibility false. The explanation says the total probability across hidden states is divided by the prior-times-likelihood value, reversing Bayes' ratio; the string's visible slash instead places a prior-weighted term above a sum. Its sensor terms are also sums and omit or duplicate factors. A syntax-only repair would not establish the gold 1/15 setup.",
+          "mechanism_hypothesis": "Syntactic serialization and posterior construction both fail in the saved response. It is not possible to identify a unique intended complete expression from the malformed string.",
+          "proposed_fix": "First construct two complete joint state weights, then serialize one balanced numerator-over-sum expression and run the existing local calculator validation before accepting the candidate.",
+          "caveat": "The proposed validation is a future protocol change; no saved reply was repaired, retried or rescored here.",
+          "question_id": "full-v1-evidence-test-07",
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 0,
+          "explanation": "To find P(Y=1 | all observations), we need to apply Bayes' theorem. We calculate the likelihood of each observation given the reliability of the sensor and then multiply it by the prior probability of Y=1. The total probability of all possible hidden states is then divided by this value to get the final result.",
+          "expression": "(1/5)*((7/10)*(9/10) + (9/10)*(1/10) + (9/10)*(9/10)*(1/5) + (3/5)*(1/10)) / (((3/5)*(9/10)*(9/10) + (1/5)*(7/10)*(7/10) + (1/5)*(9/10)*(9/10) + (1/5)*(3/5)*(1/10))",
+          "computed_fraction": null,
+          "eligible": false,
+          "correct": false,
+          "previous_record": {
+            "question_id": "full-v1-evidence-test-07",
+            "arm": "shared_initial",
+            "round": 0,
+            "agent_id": 0,
+            "call_index": 80
+          },
+          "corrected_expression": "((1/5)*(3/10)*(1/10)*(9/10)*(2/5))/(((1/5)*(3/10)*(1/10)*(9/10)*(2/5))+((4/5)*(7/10)*(9/10)*(1/10)*(3/5)))"
+        },
+        {
+          "call_index": 680,
+          "selection_reason": "No harmful or beneficial self revision; earliest direct stated-normalization versus expression mismatch by round and agent ID.",
+          "labels": [
+            "conceptual_setup_error",
+            "conditioning_or_evidence_error",
+            "explanation_expression_mismatch"
+          ],
+          "confidence": "high",
+          "evidence": "The explanation says normalize by total observation probability, but the expression is only four added pairwise products, totaling 7/25, with no outer division or prior-state weights. Conditional independence requires a product of the four source likelihoods within each state, not a sum of selected pairs. Gold is 1/15.",
+          "mechanism_hypothesis": "The verbal Bayesian normalization plan may be detached from an additive reliability expression.",
+          "proposed_fix": "Audit operators against the plan: conditional independence maps to within-state multiplication; mutually exclusive hidden states map to denominator addition; posterior maps to a final division.",
+          "caveat": "The annotation describes the visible operator mismatch, not hidden reasoning or a proven intervention effect.",
+          "question_id": "full-v1-evidence-test-07",
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 0,
+          "explanation": "To find P(Y=1 | all the listed observations), we need to calculate the total probability of observing the given values and divide it by the sum of total probabilities for all possible hidden states. First, we calculate the probability of each observation given Y=1 and Y=0, then multiply by the reliability and sum them up. Next, we add the probabilities of each observation given Y=0 and multiply by the reliability. We then normalize by the total probability of all observations. We will use P(observation=Y | Y) = r for either state, where r is the reliability.",
+          "expression": "(1/10)*(7/10) + (1/10)*(3/5) + (9/10)*(1/10) + (3/5)*(1/10)",
+          "computed_fraction": "7/25",
+          "eligible": true,
+          "correct": false,
+          "previous_record": {
+            "question_id": "full-v1-evidence-test-07",
+            "arm": "shared_initial",
+            "round": 0,
+            "agent_id": 0,
+            "call_index": 80
+          },
+          "corrected_expression": "((1/5)*(3/10)*(1/10)*(9/10)*(2/5))/(((1/5)*(3/10)*(1/10)*(9/10)*(2/5))+((4/5)*(7/10)*(9/10)*(1/10)*(3/5)))"
+        }
+      ],
+      "family": "evidence",
+      "group_id": "full-v1-evidence-four_majority_negative",
+      "gold_fraction": "1/15",
+      "prompt": "A hidden state Y is either 0 or 1. The prior probability P(Y=1) is 1/5; P(Y=0) is its complement. Distinct sensor source IDs are conditionally independent given Y. Reliability r means P(observation=Y | Y)=r for either state. A repeated source ID repeats the SAME observation and must be counted only once.\nS1: observation=0, reliability=7/10\nS2: observation=0, reliability=9/10\nS3: observation=1, reliability=9/10\nS4: observation=0, reliability=3/5\nWhat is P(Y=1 | all the listed observations)?",
+      "reviewed_positions": [
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 0,
+          "call_index": 80
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 1,
+          "call_index": 81
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 2,
+          "call_index": 82
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 3,
+          "call_index": 83
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 4,
+          "call_index": 84
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 0,
+          "call_index": 680
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 0,
+          "call_index": 681
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 1,
+          "call_index": 682
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 1,
+          "call_index": 683
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 2,
+          "call_index": 684
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 2,
+          "call_index": 685
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 3,
+          "call_index": 686
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 3,
+          "call_index": 687
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 4,
+          "call_index": 688
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 4,
+          "call_index": 689
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 0,
+          "call_index": 690
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 0,
+          "call_index": 691
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 1,
+          "call_index": 692
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 1,
+          "call_index": 693
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 2,
+          "call_index": 694
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 2,
+          "call_index": 695
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 3,
+          "call_index": 696
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 3,
+          "call_index": 697
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 4,
+          "call_index": 698
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 4,
+          "call_index": 699
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 0,
+          "call_index": 700
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 0,
+          "call_index": 701
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 1,
+          "call_index": 702
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 1,
+          "call_index": 703
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 2,
+          "call_index": 704
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 2,
+          "call_index": 705
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 3,
+          "call_index": 706
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 3,
+          "call_index": 707
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 4,
+          "call_index": 708
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 4,
+          "call_index": 709
+        }
+      ],
+      "source_review": {
+        "raw_and_evaluated_fields_checked": true,
+        "all_revision_source_snapshots_checked": true,
+        "current_and_archived_task_snapshot_match": true
+      }
+    },
+    {
+      "question_id": "full-v1-evidence-test-09",
+      "correct_formulation": {
+        "expression": "((3/5)*(3/10)*(1/4)*(1/10))/(((3/5)*(3/10)*(1/4)*(1/10))+((2/5)*(7/10)*(3/4)*(9/10)))",
+        "derivation": "Prior odds Y1:Y0=2:3 mean probabilities 2/5 and 3/5. All observations are 1, so under the queried Y0 use the complementary likelihoods 3/10, 1/4, 1/10. Normalize its weight 9/2000 against Y1 weight 378/2000 to get 1/43."
+      },
+      "trajectory_notes": {
+        "communication": "No correct reply. Three agents use the wrong 1/240 expression at round 1, and it spreads to another agent at round 2 while subsequent products remain wrong. Several explanations reverse the prior-odds direction or omit converting posterior odds to probability.",
+        "self_revision": "No correct reply. Agent 0 repeatedly multiplies its expression by another 2/3, shrinking 9/32000 to 3/16000 to 1/8000. Agent 2 describes odds-to-probability normalization but never encodes it. Agent 3's round-3 raw reply repeats the explanation until the 1024-token cap, leaves JSON unfinished and has no parsed expression."
+      },
+      "annotations": [
+        {
+          "call_index": 90,
+          "selection_reason": "First eligible wrong initial reply by agent ID.",
+          "labels": [
+            "conceptual_setup_error",
+            "conditioning_or_evidence_error",
+            "ambiguous_formulation_error"
+          ],
+          "confidence": "high",
+          "evidence": "The expression 2*3/5*3/4*5/6*3/5 gives 9/20. It has no two-state normalization, no clear 3/10, 1/4, 1/10 likelihood product for the queried Y0, and unexplained factors 5/6 and repeated 3/5. The explanation only invokes Bayes' theorem, so the intended mapping cannot be recovered. Correct odds conversion and likelihood normalization give 1/43.",
+          "mechanism_hypothesis": "Odds, probability and reliability factors may have been mixed without a state-labeled construction. The unexplained factors do not justify a specific transcription claim.",
+          "proposed_fix": "Convert the given odds to state priors first, label the queried state, complement each positive report's reliability under Y0, and normalize exactly two state weights.",
+          "caveat": "The observed wrong setup is clear, but the precise source of each unsupported factor is ambiguous.",
+          "question_id": "full-v1-evidence-test-09",
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 0,
+          "explanation": "Given prior odds Y=1 to Y=0 are 2:3, and with given observations and reliabilities, we can apply Bayes' theorem to update the probability of Y=0.",
+          "expression": "2*3/5*3/4*5/6*3/5",
+          "computed_fraction": "9/20",
+          "eligible": true,
+          "correct": false,
+          "previous_record": null,
+          "corrected_expression": "((3/5)*(3/10)*(1/4)*(1/10))/(((3/5)*(3/10)*(1/4)*(1/10))+((2/5)*(7/10)*(3/4)*(9/10)))"
+        },
+        {
+          "call_index": 749,
+          "selection_reason": "No harmful or beneficial communication revision; first explicit reliability-as-likelihood explanation that contradicts the submitted factor values by round and agent ID. Earlier revisions provide only generic or ambiguous factor descriptions.",
+          "labels": [
+            "conceptual_setup_error",
+            "conditioning_or_evidence_error",
+            "explanation_expression_mismatch"
+          ],
+          "confidence": "medium",
+          "evidence": "The explanation explicitly says use the given reliabilities as probabilities of the observations under Y1: 7/10, 3/4 and 9/10. The submitted expression instead uses (3/5)*(1/2)*(1/3)*(1/2)*(1/4)*(1/3)=1/240, omitting all three stated reliability values as such and using five likelihood-like factors for three sources. It also never normalizes to the queried Y0 posterior, whose gold is 1/43. Its source snapshot contains the same 1/240 product in peer agent 3, shown as Peer 2.",
+          "mechanism_hypothesis": "The response may have retained an available product while generating a different verbal update rule; peer exposure and expression agreement do not establish causal copying.",
+          "proposed_fix": "Tie each source to exactly one likelihood per hidden-state column and distinguish the Y1 likelihood product from the requested Y0 numerator.",
+          "caveat": "The separate mismatch label has medium confidence because the explanation never supplies a complete formula; the unsupported factor set and absent normalization are certain.",
+          "question_id": "full-v1-evidence-test-09",
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 4,
+          "explanation": "The prior odds of Y=1 to Y=0 are 2:3. Since the sensor observations are conditionally independent given Y, we can multiply their probabilities. We will use the given reliabilities as the probabilities of the observations given Y=1. Then, we can apply Bayes' theorem to update the probability of Y=0.",
+          "expression": "(3/5) * (1/2) * (1/3) * (1/2) * (1/4) * (1/3)",
+          "computed_fraction": "1/240",
+          "eligible": true,
+          "correct": false,
+          "previous_record": {
+            "question_id": "full-v1-evidence-test-09",
+            "arm": "shared_initial",
+            "round": 0,
+            "agent_id": 4,
+            "call_index": 94
+          },
+          "corrected_expression": "((3/5)*(3/10)*(1/4)*(1/10))/(((3/5)*(3/10)*(1/4)*(1/10))+((2/5)*(7/10)*(3/4)*(9/10)))"
+        },
+        {
+          "call_index": 744,
+          "selection_reason": "No harmful or beneficial self revision; first explicit odds-to-probability normalization mismatch by round and agent ID.",
+          "labels": [
+            "conceptual_setup_error",
+            "conditioning_or_evidence_error",
+            "explanation_expression_mismatch",
+            "ambiguous_formulation_error"
+          ],
+          "confidence": "high",
+          "evidence": "The explanation says divide posterior odds by posterior odds plus 1. The expression has only a chain of products and a single division by 2/5; there is no addition of 1 and no complete parenthesized odds normalization. Standard left-to-right evaluation gives 243/4096000, not 1/43. It also repeats several 3/4 and 1/3 factors instead of encoding the three source likelihood ratios.",
+          "mechanism_hypothesis": "The correct verbal odds-to-probability step may not be reflected in the arithmetic, alongside a confused likelihood-ratio product. Missing grouping alone cannot explain all unsupported factors.",
+          "proposed_fix": "Either use two joint state weights or first form Y0:Y1 posterior odds (3/2)*(3/7)*(1/3)*(1/9)=1/42, then encode odds/(1+odds) explicitly.",
+          "caveat": "The described final normalization is absent, but the saved text does not reveal a unique intended numerator and denominator; no transcription-only diagnosis is made.",
+          "question_id": "full-v1-evidence-test-09",
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 2,
+          "explanation": "To find the posterior odds of Y=0, we need to apply Bayes' theorem. We start with the prior odds of 2:3, then update the odds using the given reliabilities for each observation. We multiply the prior odds by the product of the reliabilities and update the denominator accordingly. Finally, we calculate the posterior odds and find the required probability P(Y=0 | all the listed observations) by dividing the posterior odds by the sum of the posterior odds and 1.",
+          "expression": "(2/5)*(1/3)*(3/4)*(1/3)*(1/10)*(3/4)*(9/10)*(1/3)*(3/4)/(2/5)*(3/4)*(1/3)*(3/4)*(9/10)*(1/3)*(3/4)",
+          "computed_fraction": "243/4096000",
+          "eligible": true,
+          "correct": false,
+          "previous_record": {
+            "question_id": "full-v1-evidence-test-09",
+            "arm": "shared_initial",
+            "round": 0,
+            "agent_id": 2,
+            "call_index": 92
+          },
+          "corrected_expression": "((3/5)*(3/10)*(1/4)*(1/10))/(((3/5)*(3/10)*(1/4)*(1/10))+((2/5)*(7/10)*(3/4)*(9/10)))"
+        }
+      ],
+      "family": "evidence",
+      "group_id": "full-v1-evidence-three_positive_prior_odds",
+      "gold_fraction": "1/43",
+      "prompt": "A hidden state Y is either 0 or 1. Prior odds Y=1 to Y=0 are 2:3. Distinct sensor source IDs are conditionally independent given Y. Reliability r means P(observation=Y | Y)=r for either state. A repeated source ID repeats the SAME observation and must be counted only once.\nS1: observation=1, reliability=7/10\nS2: observation=1, reliability=3/4\nS3: observation=1, reliability=9/10\nWhat is P(Y=0 | all the listed observations)?",
+      "reviewed_positions": [
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 0,
+          "call_index": 90
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 1,
+          "call_index": 91
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 2,
+          "call_index": 92
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 3,
+          "call_index": 93
+        },
+        {
+          "arm": "shared_initial",
+          "round": 0,
+          "agent_id": 4,
+          "call_index": 94
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 0,
+          "call_index": 740
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 0,
+          "call_index": 741
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 1,
+          "call_index": 742
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 1,
+          "call_index": 743
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 2,
+          "call_index": 744
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 2,
+          "call_index": 745
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 3,
+          "call_index": 746
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 3,
+          "call_index": 747
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "agent_id": 4,
+          "call_index": 748
+        },
+        {
+          "arm": "communication",
+          "round": 1,
+          "agent_id": 4,
+          "call_index": 749
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 0,
+          "call_index": 750
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 0,
+          "call_index": 751
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 1,
+          "call_index": 752
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 1,
+          "call_index": 753
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 2,
+          "call_index": 754
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 2,
+          "call_index": 755
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 3,
+          "call_index": 756
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 3,
+          "call_index": 757
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "agent_id": 4,
+          "call_index": 758
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "agent_id": 4,
+          "call_index": 759
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 0,
+          "call_index": 760
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 0,
+          "call_index": 761
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 1,
+          "call_index": 762
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 1,
+          "call_index": 763
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 2,
+          "call_index": 764
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 2,
+          "call_index": 765
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 3,
+          "call_index": 766
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 3,
+          "call_index": 767
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "agent_id": 4,
+          "call_index": 768
+        },
+        {
+          "arm": "communication",
+          "round": 3,
+          "agent_id": 4,
+          "call_index": 769
+        }
+      ],
+      "source_review": {
+        "raw_and_evaluated_fields_checked": true,
+        "all_revision_source_snapshots_checked": true,
+        "current_and_archived_task_snapshot_match": true
+      }
+    }
+  ],
+  "limitations": [
+    "One annotator supplied these qualitative labels; no inter-rater reliability was measured.",
+    "Question sampling is outcome-independent within a purposeful structural-group panel, not random or unbiased. Deep-record selection intentionally targets errors and transitions and cannot estimate their prevalence.",
+    "All 35 positions were reviewed per selected question, including correct replies and ineligible replies. The concise annotations are illustrations from those trajectories, not exhaustive per-record labels.",
+    "Observable explanations are saved outputs, not access to hidden reasoning. Mechanism hypotheses are separated from evidence and have not been experimentally established.",
+    "Matching a peer expression and having that peer in the source snapshot establish availability and output agreement, not causal peer copying.",
+    "Eligibility, exact numerical correctness and mathematical formulation quality are distinct. Evidence-05 communication agent 4 is numerically correct while its source interpretation remains wrong.",
+    "No new model inference, raw-file mutation, archive mutation, frozen artifact modification or historical repair was performed. Proposed fixes describe prospective checks and hypotheses for later evaluation."
+  ]
+}

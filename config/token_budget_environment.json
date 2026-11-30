@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "environment_id": "matched-token-budget-windows26300-v1",
+  "model": "llama3.2:3b",
+  "model_digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+  "ollama_version": "0.40.16",
+  "hardware_snapshot": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "architecture": "AMD64",
+    "cpu_count": 16,
+    "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "memory_bytes": 33514393600,
+    "hostname_sha256": "05923234c2ba44a773036d74cefb6f4b01c6daa0186e82d6d0403796207c232d",
+    "nvidia_gpu_and_driver": "NVIDIA GeForce RTX 4070 SUPER, 12282 MiB, 621.24"
+  },
+  "scope": "prospectively pinned single environment for all arms of a new development pilot; not a hardware exemption for existing runs",
+  "reference": "config/fault_os_continuation.json records the already tested build26300 machine; selected model, runtime, sampling and exact scoring remain fixed",
+  "previous_evidence": "archive/2026-11-21-expression-pilot-results-v1/results/fault-identification-pilot/windows-os26300-v2/environment-continuation.json"
+}

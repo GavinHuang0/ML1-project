@@ -1,0 +1,85 @@
+question_id,family,round,agent_id,call_index,event,matching_previous_peer_ids,matches_previous_peer_value,current_answer
+full-v1-reasoning-test-02,reasoning,1,2,234,incorrect_to_correct,[],False,37/42
+full-v1-reasoning-test-02,reasoning,2,3,246,incorrect_to_correct,[2],True,37/42
+full-v1-reasoning-test-06,reasoning,1,0,350,incorrect_to_correct,[3],True,3/13
+full-v1-reasoning-test-06,reasoning,1,1,353,incorrect_to_correct,[3],True,3/13
+full-v1-reasoning-test-06,reasoning,1,2,354,incorrect_to_correct,[3],True,3/13
+full-v1-reasoning-test-06,reasoning,1,4,358,incorrect_to_correct,[3],True,3/13
+full-v1-evidence-test-01,evidence,1,0,501,correct_to_incorrect,[4],True,7/27
+full-v1-evidence-test-01,evidence,1,1,502,incorrect_to_correct,[0],True,7/15
+full-v1-evidence-test-01,evidence,1,4,509,incorrect_to_correct,[0],True,7/15
+full-v1-evidence-test-01,evidence,2,2,514,incorrect_to_correct,"[4, 1]",True,7/15
+full-v1-evidence-test-02,evidence,1,2,534,incorrect_to_correct,"[1, 3]",True,8/9
+full-v1-evidence-test-02,evidence,2,0,541,incorrect_to_correct,"[3, 1, 2]",True,8/9
+full-v1-evidence-test-02,evidence,3,4,558,incorrect_to_correct,"[3, 0, 2, 1]",True,8/9
+full-v1-evidence-test-05,evidence,2,4,638,incorrect_to_correct,[],False,4/5
+full-v1-evidence-test-06,evidence,1,1,653,correct_to_incorrect,[],False,14/25
+full-v1-evidence-test-06,evidence,2,1,662,incorrect_to_correct,[],False,7/10
+full-v1-algebra-test-01,algebra,1,0,801,incorrect_to_correct,"[1, 4, 2, 3]",True,4
+full-v1-algebra-test-01,algebra,1,4,809,correct_to_incorrect,[0],True,-12
+full-v1-algebra-test-01,algebra,2,0,810,correct_to_incorrect,[],False,-24
+full-v1-algebra-test-01,algebra,2,2,814,correct_to_incorrect,[],False,-24
+full-v1-algebra-test-01,algebra,2,3,817,correct_to_incorrect,[],False,4/7
+full-v1-algebra-test-01,algebra,2,4,818,incorrect_to_correct,"[2, 0, 1, 3]",True,4
+full-v1-algebra-test-01,algebra,3,1,822,correct_to_incorrect,[],False,4/49
+full-v1-algebra-test-01,algebra,3,2,825,incorrect_to_correct,"[4, 1]",True,4
+full-v1-algebra-test-01,algebra,3,4,829,correct_to_incorrect,[3],True,4/7
+full-v1-algebra-test-02,algebra,1,1,833,correct_to_incorrect,[2],True,7
+full-v1-algebra-test-02,algebra,1,2,834,incorrect_to_correct,"[3, 4, 1, 0]",True,-2/3
+full-v1-algebra-test-02,algebra,2,1,842,incorrect_to_correct,"[4, 2, 0, 3]",True,-2/3
+full-v1-algebra-test-03,algebra,1,0,861,correct_to_incorrect,[3],True,51
+full-v1-algebra-test-03,algebra,1,2,865,incorrect_to_correct,"[4, 0]",True,17/2
+full-v1-algebra-test-03,algebra,2,1,873,incorrect_to_correct,"[2, 4]",True,17/2
+full-v1-algebra-test-03,algebra,2,2,874,correct_to_incorrect,[],False,17/6
+full-v1-algebra-test-03,algebra,2,3,877,incorrect_to_correct,"[4, 2]",True,17/2
+full-v1-algebra-test-03,algebra,2,4,878,correct_to_incorrect,[],False,408
+full-v1-algebra-test-03,algebra,3,0,881,incorrect_to_correct,"[1, 3]",True,17/2
+full-v1-algebra-test-03,algebra,3,3,886,correct_to_incorrect,[2],True,17/6
+full-v1-algebra-test-06,algebra,2,3,966,incorrect_to_correct,[],False,4
+full-v1-algebra-test-06,algebra,3,0,970,incorrect_to_correct,[3],True,4
+full-v1-algebra-test-06,algebra,3,2,974,incorrect_to_correct,[3],True,4
+full-v1-algebra-test-06,algebra,3,3,977,correct_to_incorrect,"[2, 4]",True,36
+full-v1-algebra-test-09,algebra,2,3,1057,incorrect_to_correct,[],False,5
+full-v1-algebra-test-09,algebra,2,4,1058,incorrect_to_correct,[],False,5
+full-v1-algebra-test-09,algebra,3,4,1069,correct_to_incorrect,[],False,11/2
+full-v1-algebra-test-10,algebra,1,2,1074,incorrect_to_correct,"[4, 0]",True,37/7
+full-v1-algebra-test-10,algebra,2,0,1081,correct_to_incorrect,[],False,
+full-v1-algebra-test-10,algebra,2,2,1085,correct_to_incorrect,[],False,4850
+full-v1-algebra-test-10,algebra,2,4,1089,correct_to_incorrect,[],False,
+full-v1-algebra-test-10,algebra,3,1,1093,incorrect_to_correct,[],False,37/7
+full-v1-units-test-02,units,1,1,1133,incorrect_to_correct,"[2, 3, 4, 0]",True,8023/10000
+full-v1-units-test-02,units,2,0,1141,correct_to_incorrect,[],False,8023
+full-v1-units-test-02,units,3,2,1154,correct_to_incorrect,[0],True,8023
+full-v1-units-test-03,units,1,3,1166,incorrect_to_correct,"[2, 0, 4, 1]",True,250/9
+full-v1-units-test-04,units,2,2,1205,incorrect_to_correct,"[4, 0, 3]",True,161/4
+full-v1-units-test-04,units,3,0,1210,correct_to_incorrect,[],False,5759/124
+full-v1-units-test-04,units,3,1,1213,incorrect_to_correct,"[2, 4, 0, 3]",True,161/4
+full-v1-units-test-05,units,1,1,1222,correct_to_incorrect,[],False,294/5
+full-v1-units-test-05,units,1,2,1225,incorrect_to_correct,"[4, 1]",True,210
+full-v1-units-test-05,units,1,4,1229,correct_to_incorrect,[],False,12600
+full-v1-units-test-05,units,2,0,1230,incorrect_to_correct,[2],True,210
+full-v1-units-test-05,units,3,0,1241,correct_to_incorrect,[],False,126/5
+full-v1-units-test-05,units,3,1,1242,incorrect_to_correct,"[0, 2]",True,210
+full-v1-units-test-05,units,3,3,1246,incorrect_to_correct,"[0, 2]",True,210
+full-v1-units-test-06,units,1,4,1258,correct_to_incorrect,[0],True,2560
+full-v1-units-test-06,units,2,2,1265,correct_to_incorrect,[],False,160
+full-v1-units-test-06,units,2,3,1266,correct_to_incorrect,[0],True,15360
+full-v1-units-test-06,units,2,4,1269,incorrect_to_correct,"[2, 3]",True,640
+full-v1-units-test-06,units,3,0,1270,incorrect_to_correct,[4],True,640
+full-v1-units-test-06,units,3,1,1273,incorrect_to_correct,[4],True,640
+full-v1-units-test-06,units,3,2,1274,incorrect_to_correct,[4],True,640
+full-v1-units-test-07,units,1,0,1281,incorrect_to_correct,[4],True,589/12000
+full-v1-units-test-07,units,1,1,1282,incorrect_to_correct,[4],True,589/12000
+full-v1-units-test-07,units,1,4,1289,correct_to_incorrect,[],False,589/120000
+full-v1-units-test-07,units,2,3,1297,incorrect_to_correct,"[0, 1]",True,589/12000
+full-v1-units-test-07,units,2,4,1298,incorrect_to_correct,"[0, 1]",True,589/12000
+full-v1-units-test-07,units,3,0,1301,correct_to_incorrect,[2],True,589/200000
+full-v1-units-test-08,units,1,2,1314,incorrect_to_correct,[4],True,81/500
+full-v1-units-test-08,units,1,4,1318,correct_to_incorrect,"[0, 3]",True,243/25
+full-v1-units-test-08,units,2,2,1325,correct_to_incorrect,"[0, 4]",True,243/25
+full-v1-units-test-09,units,1,2,1345,incorrect_to_correct,[],False,225
+full-v1-units-test-09,units,2,0,1350,incorrect_to_correct,[2],True,225
+full-v1-units-test-09,units,2,1,1353,incorrect_to_correct,[2],True,225
+full-v1-units-test-09,units,2,4,1358,incorrect_to_correct,[2],True,225
+full-v1-units-test-09,units,3,3,1366,incorrect_to_correct,"[0, 4, 1, 2]",True,225
+full-v1-units-test-09,units,3,4,1369,correct_to_incorrect,[3],True,1665

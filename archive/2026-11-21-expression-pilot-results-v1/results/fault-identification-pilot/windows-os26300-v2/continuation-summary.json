@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "continuation_id": "fault-identification-os26300-continuation-v1",
+  "status": "complete",
+  "mixed_environment": true,
+  "legacy_hardware_snapshot_role": "immutable_parent_reference_only",
+  "original_run": "results/fault-identification-pilot/windows-v1",
+  "imported_calls": 900,
+  "new_generations_saved": 400,
+  "calls_completed": 1300,
+  "planned_total_calls": 1300,
+  "remaining_calls": 0,
+  "environment_segments": [
+    {
+      "range": [
+        0,
+        899
+      ],
+      "hardware": {
+        "platform": "Windows-11-10.0.26200-SP0",
+        "architecture": "AMD64",
+        "cpu_count": 16,
+        "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+        "memory_bytes": 33514393600,
+        "hostname_sha256": "05923234c2ba44a773036d74cefb6f4b01c6daa0186e82d6d0403796207c232d",
+        "nvidia_gpu_and_driver": "NVIDIA GeForce RTX 4070 SUPER, 12282 MiB, 621.24"
+      },
+      "generation_cost": {
+        "calls": 900,
+        "input_tokens": 728506,
+        "output_tokens": 203278,
+        "total_tokens": 931784,
+        "request_seconds": 3010.911016200087,
+        "loading_seconds": 1691.5397149
+      }
+    },
+    {
+      "range": [
+        900,
+        1299
+      ],
+      "hardware": {
+        "platform": "Windows-11-10.0.26300-SP0",
+        "architecture": "AMD64",
+        "cpu_count": 16,
+        "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+        "memory_bytes": 33514393600,
+        "hostname_sha256": "05923234c2ba44a773036d74cefb6f4b01c6daa0186e82d6d0403796207c232d",
+        "nvidia_gpu_and_driver": "NVIDIA GeForce RTX 4070 SUPER, 12282 MiB, 621.24"
+      },
+      "generation_cost": {
+        "calls": 400,
+        "input_tokens": 295834,
+        "output_tokens": 68540,
+        "total_tokens": 364374,
+        "request_seconds": 1317.1572039000166,
+        "loading_seconds": 860.8739563
+      }
+    }
+  ],
+  "legacy_pooled_report_sha256": {
+    "summary.json": "1b518a2354501e41a149f8b838833ae18ac716f47309bd09c3fd19109dd2d7d6",
+    "comparisons.csv": "2e7b79a9855af4dba4a528d7edb719903b444c550a2178dc76642d6635072f8d",
+    "per_question.csv": "8c4cbb069797d8e9d2ab1c4412b797992e01771f29dce59ac9a1e2c68a57cb67"
+  },
+  "uncertain_request_history": [],
+  "notes": [
+    "Model, prompts, sampling, seeds, routes, calculator and numerical scoring are unchanged.",
+    "The original 900 raw and evaluated replies are imported byte-for-byte, not regenerated.",
+    "The frozen legacy hardware field is the parent reference; suffix hardware is explicitly amended.",
+    "Legacy reports retain the unchanged numeric-rule summaries; pooled timings describe mixed OS builds.",
+    "The OS boundary is confounded with task family and revision depth; no homogeneous-environment timing claim is valid.",
+    "Remaining 400 calls comprise 100 algebra and 300 units, balanced at 100 per condition/arm.",
+    "All saved generations count once; copying the parent does not create another 900 physical calls.",
+    "Unreturned requests may consume unknown work; reported request costs cover durable returned replies."
+  ]
+}

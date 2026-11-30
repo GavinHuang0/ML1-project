@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "analysis_id": "full-study-supplement-study-v2-v1",
+  "delta_grid": [
+    "0",
+    "0.01",
+    "0.02",
+    "0.05",
+    "0.1"
+  ],
+  "omega_grid": [
+    "0",
+    "0.5",
+    "1"
+  ],
+  "objective": "E_r + delta * (omega * normalized_revision_tokens_r + (1-omega) * normalized_revision_request_time_r)",
+  "selection_phase": "validation",
+  "selection_arm": "communication",
+  "calibration": "frozen development R1 communication references",
+  "tie_rule": "fewer_rounds",
+  "test_evaluation": "posthoc_supplementary_apply_validation_selected_round_to_both_test_arms",
+  "numeric_method": "exact rational arithmetic from decimal spellings of saved measurements",
+  "pareto_metrics": [
+    "family_balanced_error",
+    "family_balanced_revision_tokens_per_question",
+    "family_balanced_revision_request_seconds_per_question"
+  ],
+  "pareto_domain": "within each phase: each arm separately and pooled arm-round alternatives",
+  "break_even_domain": "all real pairwise ties; global optimality only for delta >= 0",
+  "analysis_model_calls": 0
+}

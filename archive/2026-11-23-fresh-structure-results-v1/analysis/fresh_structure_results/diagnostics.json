@@ -1,0 +1,300 @@
+{
+  "additional_reply_quality": {
+    "communication": {
+      "calls": 947,
+      "correct": 181
+    },
+    "independent": {
+      "calls": 3001,
+      "correct": 385
+    },
+    "self_revision": {
+      "calls": 1842,
+      "correct": 279
+    }
+  },
+  "analysis_role": "exploratory_saved_evidence_diagnostics",
+  "collective_initial_to_pool": {
+    "communication": {
+      "gained_correct": 9,
+      "lost_correct": 3,
+      "remained_incorrect": 123,
+      "retained_correct": 25
+    },
+    "independent": {
+      "gained_correct": 15,
+      "lost_correct": 4,
+      "remained_incorrect": 117,
+      "retained_correct": 24
+    },
+    "self_revision": {
+      "gained_correct": 15,
+      "lost_correct": 4,
+      "remained_incorrect": 117,
+      "retained_correct": 24
+    }
+  },
+  "frozen_results_modified": false,
+  "illustrative_pool_votes": [
+    {
+      "abstention_reason": null,
+      "answer": "135",
+      "arm": "communication",
+      "correct": false,
+      "correct_outputs": 1,
+      "gold_fraction": "15",
+      "panel_id": "panel-01",
+      "question_id": "fresh-v1-units-07-02",
+      "votes": {
+        "135": 8,
+        "15": 1,
+        "15000": 3
+      }
+    },
+    {
+      "abstention_reason": "tied_plurality",
+      "answer": null,
+      "arm": "self_revision",
+      "correct": false,
+      "correct_outputs": 7,
+      "gold_fraction": "15",
+      "panel_id": "panel-01",
+      "question_id": "fresh-v1-units-07-02",
+      "votes": {
+        "1/600": 1,
+        "135": 1,
+        "15": 7,
+        "15000": 7,
+        "15000000": 1,
+        "60": 1
+      }
+    },
+    {
+      "abstention_reason": null,
+      "answer": "15000",
+      "arm": "independent",
+      "correct": false,
+      "correct_outputs": 4,
+      "gold_fraction": "15",
+      "panel_id": "panel-01",
+      "question_id": "fresh-v1-units-07-02",
+      "votes": {
+        "1250000/27": 1,
+        "135": 1,
+        "15": 4,
+        "15000": 12,
+        "15000000": 2,
+        "240": 3,
+        "270": 1,
+        "500": 1
+      }
+    },
+    {
+      "abstention_reason": null,
+      "answer": "16/27",
+      "arm": "communication",
+      "correct": false,
+      "correct_outputs": 4,
+      "gold_fraction": "20/27",
+      "panel_id": "panel-02",
+      "question_id": "fresh-v1-evidence-08-01",
+      "votes": {
+        "16/27": 6,
+        "20/27": 4,
+        "527/675": 1
+      }
+    },
+    {
+      "abstention_reason": "tied_plurality",
+      "answer": null,
+      "arm": "communication",
+      "correct": false,
+      "correct_outputs": 2,
+      "gold_fraction": "15",
+      "panel_id": "panel-02",
+      "question_id": "fresh-v1-units-07-02",
+      "votes": {
+        "15": 2,
+        "15000000": 4,
+        "240": 4,
+        "3/200": 1
+      }
+    },
+    {
+      "abstention_reason": null,
+      "answer": "16/27",
+      "arm": "self_revision",
+      "correct": false,
+      "correct_outputs": 3,
+      "gold_fraction": "20/27",
+      "panel_id": "panel-02",
+      "question_id": "fresh-v1-evidence-08-01",
+      "votes": {
+        "16/27": 5,
+        "17/25": 2,
+        "20/27": 3,
+        "527/675": 2,
+        "86/225": 1
+      }
+    },
+    {
+      "abstention_reason": null,
+      "answer": "15000000",
+      "arm": "self_revision",
+      "correct": false,
+      "correct_outputs": 2,
+      "gold_fraction": "15",
+      "panel_id": "panel-02",
+      "question_id": "fresh-v1-units-07-02",
+      "votes": {
+        "1215": 1,
+        "15": 2,
+        "15/4": 1,
+        "15000": 1,
+        "15000000": 5,
+        "240": 4,
+        "2500000/3": 1,
+        "80/3": 2
+      }
+    },
+    {
+      "abstention_reason": null,
+      "answer": "20/27",
+      "arm": "independent",
+      "correct": true,
+      "correct_outputs": 9,
+      "gold_fraction": "20/27",
+      "panel_id": "panel-02",
+      "question_id": "fresh-v1-evidence-08-01",
+      "votes": {
+        "10/27": 1,
+        "14/25": 1,
+        "16/225": 1,
+        "16/27": 3,
+        "20/27": 9,
+        "33/100": 1,
+        "49/250": 1,
+        "527/675": 1,
+        "57/100": 1,
+        "57/1000": 1,
+        "581/675": 1
+      }
+    },
+    {
+      "abstention_reason": null,
+      "answer": "15000",
+      "arm": "independent",
+      "correct": false,
+      "correct_outputs": 6,
+      "gold_fraction": "15",
+      "panel_id": "panel-02",
+      "question_id": "fresh-v1-units-07-02",
+      "votes": {
+        "1/2": 1,
+        "15": 6,
+        "15000": 9,
+        "15000000": 4,
+        "240": 2,
+        "500": 1,
+        "75/2": 1
+      }
+    }
+  ],
+  "illustrative_saved_responses": [
+    {
+      "agent_id": 1,
+      "arm": "communication",
+      "call_index": 3031,
+      "gold_fraction": "15",
+      "panel_id": "panel-02",
+      "question_id": "fresh-v1-units-07-02",
+      "response": {
+        "calculator_attempted": true,
+        "calculator_error": null,
+        "calculator_success": true,
+        "computed_fraction": "3/200",
+        "eligible": true,
+        "explanation": "First, convert the substrate weight from grams to kilograms: 30000 g / 1000 g/kg = 30 kg. Then, calculate the daily dose of additive: 30 kg * 18 mg/kg = 540 mg. Next, calculate the volume of stock needed for one application: 540 mg / 9 mg/ml = 60 ml. Finally, divide by 4 to find the volume needed for one application: 60 ml / 4 = 15 ml.",
+        "explanation_words": 69,
+        "expression": "(18*30000/1000)/4/(9*1000)",
+        "json_valid": true,
+        "parse_error": null,
+        "probability_in_range": null,
+        "required_fields_valid": true,
+        "status": "eligible",
+        "within_explanation_bound": false
+      },
+      "round": 1
+    },
+    {
+      "agent_id": 1,
+      "arm": "self_revision",
+      "call_index": 3032,
+      "gold_fraction": "15",
+      "panel_id": "panel-02",
+      "question_id": "fresh-v1-units-07-02",
+      "response": {
+        "calculator_attempted": true,
+        "calculator_error": null,
+        "calculator_success": true,
+        "computed_fraction": "80/3",
+        "eligible": true,
+        "explanation": "First, convert the substrate mass to kilograms: 30000 grams / 1000 = 30 kilograms. Then, calculate the total amount of additive needed for the coating protocol: 18 milligrams/kg * 30 kg = 540 milligrams. Since the additive is split into 4 applications, divide the total amount by 4: 540 milligrams / 4 = 135 milligrams. Finally, divide the volume of additive needed by the concentration of the stock to find the required volume: 135 milligrams / 9 milligrams/millilitre = 15 millilitres.",
+        "explanation_words": 81,
+        "expression": "(18*30)/9*4/9",
+        "json_valid": true,
+        "parse_error": null,
+        "probability_in_range": null,
+        "required_fields_valid": true,
+        "status": "eligible",
+        "within_explanation_bound": false
+      },
+      "round": 1
+    }
+  ],
+  "input_sha256": {
+    "analysis/fresh_structure_results/diagnostics.py": "cdd647e5e0aaf33b605edee58e734d113d6e9588c20c51ca59697cddbe10d023",
+    "results/fresh-structure-study/windows-unicode-v2/panel-01/answers.jsonl": "266082e2cbd5b3d857d1d052697d815d69667889237d0c2ec17602621f4fd56c",
+    "results/fresh-structure-study/windows-unicode-v2/panel-02/answers.jsonl": "25b9be0fd183b184d2f6a8a86e75f6b954aea71fb054c22ebcd82bef483bac46",
+    "results/fresh-structure-study/windows-unicode-v2/study-manifest.json": "e3d3f69dc2a602fae5fda5daed7040d1b6a03f817b6c9dfe1303e67d55b76240",
+    "results/fresh-structure-study/windows-unicode-v2/study-summary.json": "34fd4a1af480638b35d327531d4c13e6e5700e99873dd73b1cbed8dde0fe850e"
+  },
+  "invalid_json_stopped_at_output_cap": 14,
+  "limitations": [
+    "Any-correct diagnostics consult private references and are not an executable selector.",
+    "Eligible wrong expressions do not distinguish internal reasoning from expression fidelity.",
+    "Examples are posthoc illustrations, not a representative blinded annotation sample.",
+    "No candidate, question or primary endpoint is dropped or changed."
+  ],
+  "model_calls": 0,
+  "physical_reply_diagnostics": {
+    "calculator_failure": 308,
+    "eligible_correct": 943,
+    "eligible_wrong": 5188,
+    "invalid_fields": 0,
+    "invalid_json": 14,
+    "other_ineligible": 0,
+    "probability_out_of_range": 137
+  },
+  "pool_selection": {
+    "communication": {
+      "any_correct_candidate": 68,
+      "correct_present_but_not_selected": 34,
+      "correct_selected": 34,
+      "question_panel_outcomes": 160
+    },
+    "independent": {
+      "any_correct_candidate": 92,
+      "correct_present_but_not_selected": 53,
+      "correct_selected": 39,
+      "question_panel_outcomes": 160
+    },
+    "self_revision": {
+      "any_correct_candidate": 74,
+      "correct_present_but_not_selected": 35,
+      "correct_selected": 39,
+      "question_panel_outcomes": 160
+    }
+  },
+  "schema_version": 1
+}

@@ -1,0 +1,74 @@
+{
+  "study_id": "eight-round-warm-debate-v1",
+  "plan_sha256": "8617023b634a501860acc4fd19a0ff1be5f8d01db4427f7551d710faceb3e6b0",
+  "status": "complete",
+  "started_at": "2026-11-23T17:08:37.965352+00:00",
+  "calls_completed": 20400,
+  "generations_saved": 20400,
+  "request_timeout": 600.0,
+  "segments": [
+    {
+      "started_at": "2026-11-23T17:08:37.965658+00:00",
+      "calls_before": 0,
+      "finished_at": "2026-11-23T20:27:21.429844+00:00",
+      "calls_after": 13505,
+      "status": "paused"
+    },
+    {
+      "started_at": "2026-11-23T21:42:28.801950+00:00",
+      "calls_before": 13505,
+      "finished_at": "2026-11-23T22:51:55.117794+00:00",
+      "calls_after": 18108,
+      "status": "failed"
+    },
+    {
+      "started_at": "2026-11-23T23:11:32.373185+00:00",
+      "calls_before": 18108,
+      "finished_at": "2026-11-23T23:46:44.730490+00:00",
+      "calls_after": 20400,
+      "status": "complete"
+    }
+  ],
+  "last_started_at": "2026-11-23T23:11:32.373194+00:00",
+  "evidence_checkpoint": {
+    "generations.jsonl": {
+      "records": 20400,
+      "bytes": 101144149,
+      "sha256": "335b2ec85454d7864ade955fc7fc1d9c0610e864cc6dc2ea61662c1377a0549c"
+    },
+    "answers.jsonl": {
+      "records": 20400,
+      "bytes": 121024346,
+      "sha256": "2a877e071d85733cf47b796f96f5d50d2d74c7eb80b894b9683205a84844e237"
+    },
+    "warmups.jsonl": {
+      "records": 6,
+      "bytes": 2354,
+      "sha256": "80805ad951bf41c7a892cf5cb772d4a04e495f03ce8024a1b7301fe7772141f8"
+    }
+  },
+  "updated_at": "2026-11-23T23:46:44.730508+00:00",
+  "selection_sha256": "c1ed77e2dd610b3b1f4c7f04e939c4798ad1d37ab45d443b461ee37abe482534",
+  "selection_locked_before_call_index": 6800,
+  "uncertain_request_history": [
+    {
+      "active_call": {
+        "call_index": 18108,
+        "panel_id": "panel-02",
+        "question_id": "long-v1-algebra-07-02",
+        "round": 0,
+        "arm": "shared",
+        "agent_id": 3
+      },
+      "resumed_at": "2026-11-23T23:11:32.116033+00:00",
+      "explicit_resume": true,
+      "cost": "unknown unreturned request may have executed; excluded from durable token/time sums"
+    }
+  ],
+  "finished_at": "2026-11-23T23:46:44.728196+00:00",
+  "output_sha256": {
+    "summary.json": "637b1673deff0c3cd6dfc06f3c52f9187538457e0e3e343b0c655f42b217be80",
+    "comparisons.csv": "4d3fd78e0f1fbde13e4ca05090e3f15841019825659a7369de82d31c5b20cebe",
+    "per_question.csv": "2d82510a63bf1e06a23f3ee5f2f8b0f41c5b3e932254e2f8de59990f7f28518f"
+  }
+}

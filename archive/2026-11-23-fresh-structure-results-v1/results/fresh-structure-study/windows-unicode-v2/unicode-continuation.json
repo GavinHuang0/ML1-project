@@ -1,0 +1,73 @@
+{
+  "continuation_id": "fresh-structure-surrogate-escape-v1",
+  "prepared_at": "2026-11-23T03:34:06.172603+00:00",
+  "amendment": {
+    "schema_version": 1,
+    "continuation_id": "fresh-structure-surrogate-escape-v1",
+    "source_run": "results/fresh-structure-study/windows-v1",
+    "default_output": "results/fresh-structure-study/windows-unicode-v2",
+    "prefix_calls": {
+      "panel-01": 3313,
+      "panel-02": 3175
+    },
+    "escaping_rule": "only_U+D800_through_U+DFFF_to_literal_lowercase_JSON_unicode_escape",
+    "first_pending_call": {
+      "call_index": 3175,
+      "panel_id": "panel-02",
+      "question_id": "fresh-v1-units-09-02",
+      "round": 1,
+      "agent_id": 0,
+      "arm": "communication"
+    },
+    "parent_files": {
+      "panel-01/answers.jsonl": {
+        "bytes": 13551945,
+        "sha256": "266082e2cbd5b3d857d1d052697d815d69667889237d0c2ec17602621f4fd56c"
+      },
+      "panel-01/comparisons.csv": {
+        "bytes": 85638,
+        "sha256": "c017c07e15866d8df28d5eb6e1523c30f8af27b4eea2a0840c730457e0019fbf"
+      },
+      "panel-01/generations.jsonl": {
+        "bytes": 11029993,
+        "sha256": "d4a04aab4d0fa020ff25e1e5b412d8497b251cffa1280ce5876f5d43a239846f"
+      },
+      "panel-01/per_question.csv": {
+        "bytes": 770006,
+        "sha256": "fa4320efdb7319b1df107dda6f5c7661d44186eb111882286fa10bfcbec48cc8"
+      },
+      "panel-01/run-manifest.json": {
+        "bytes": 147350,
+        "sha256": "6e0c6fd0f05b0068363ba049e372343f4fea242457b080249fbc4a7ec6673180"
+      },
+      "panel-01/summary.json": {
+        "bytes": 2011223,
+        "sha256": "437bc54951b08029d978060a5d277d5d878c2e427ed573e1a2526d0f416d949c"
+      },
+      "panel-02/answers.jsonl": {
+        "bytes": 12978934,
+        "sha256": "1f624684342bc4348e47c1dce03d3266bf06418195750cef28a7f471bc288d3d"
+      },
+      "panel-02/generations.jsonl": {
+        "bytes": 10557696,
+        "sha256": "d765c500a9f065e8e2d0e2fee12a72510a2450f00d1564fa2cb83031a24a51ff"
+      },
+      "panel-02/run-manifest.json": {
+        "bytes": 147172,
+        "sha256": "ab0e3c35314ed40e28c93d800e7b0c66b2b4e1a7dc24a507da84e0584aaf8a8b"
+      },
+      "study-manifest.json": {
+        "bytes": 447751,
+        "sha256": "b03e5b68cff366f3f0f6e2867b24a9c8c65cfa005a1cdbfdbc9d8bdd7aa68d6b"
+      }
+    },
+    "reason": "A decoded explanation in panel-02 answer388 contains two U+DEDE code units. Preparing the next revision failed before dispatch. Preserve original evidence and escape only unencodable code units in outgoing JSON; no numerical repair or rescoring."
+  },
+  "recovery_source_sha256": {
+    "experiments/fresh_structure_study/unicode_continuation.py": "08fbdac040bec912183bf7a2f5d86027b7be9489b614b82a5f24de716bba8430",
+    "config/fresh_structure_unicode_continuation.json": "ff7deee9380808963d0e6bd6bf1059d95513237e74e70592e33783c112870cef",
+    "tools/resume_fresh_structure_study.ps1": "d2794be096da44458d71e383396ff8d1b39ece2807984aa731f0b0354d734177"
+  },
+  "new_calls_at_amendment": 0,
+  "declared_before_remaining_inference": true
+}

@@ -1,0 +1,13 @@
+# Matched-token-budget pilot preserved November 21, 2026
+
+This immutable snapshot preserves **21 original files totaling 7,372,583 bytes**: all six completed run/evidence/report files, seven new frozen source/configuration/launcher files, three tests, the procedure and results documents, and three source-linked diagnostic artifacts. Analysis and archiving added **zero model calls**. All **434** earlier archived files and operational frozen inputs/evidence were SHA256-verified unchanged.
+
+The [completed manifest](results/token-budget-pilot/windows-v1/run-manifest.json) records **844 unique physical generations**: **100 shared initial** calls counted once, **126 communication**, **235 self-revision** and **383 fresh independent** requests. Both raw and evaluated journals retain all 844 canonical positions. No initial replies were regenerated or imported from old experiments.
+
+All three arms use the same selected Llama3.2:3b model/settings, original expression format, exact calculator and reference scorer, and accumulated-candidate plurality. The [frozen protocol](experiments/token_budget_pilot/protocol.py) declares the common cost-only target, mandatory first panels, threshold-crossing reply charge and synchronous previous-panel snapshots. [The environment](config/token_budget_environment.json) pins one build-26300 baseline; this is not a mixed-OS continuation.
+
+The saved primary result is self-revision **8/20**, communication **5/20**, independent sampling **5/20** on inspected development questions. Additional token expenditure was 126,444 / 132,200 / 125,585 respectively. The maximum aggregate gap of **5.267%** passes the predeclared 10% diagnostic, but spending is not exactly equal and some per-question gaps are larger. These development outcomes do not retune the frozen full study or establish held-out generalization. Read [the results interpretation](docs/TOKEN_BUDGET_RESULTS_V1.md) for uncertainty, timing, grouping and case evidence.
+
+[The inventory](SHA256_INVENTORY.json) covers every one of the **67 frozen inputs**, using seven new copies and **60 verified earlier archive references**. The [procedure](docs/TOKEN_BUDGET_PILOT.md), [diagnostic script/data](analysis/token_budget_results_v1/) and [tests](tests/) are preserved with their exact source bytes. No answer, calculation or original numerical report was repaired during preservation.
+
+Runtime locks, pause markers and caches are excluded. This README and the generated inventory are excluded from the 21-original-file count. Run `python -m tools.archive_project_history --check` from the workspace root to verify all thirteen snapshots, referenced inputs and the separate local model backup without inference, downloads or writes.

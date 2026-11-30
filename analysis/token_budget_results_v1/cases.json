@@ -1,0 +1,5216 @@
+{
+  "schema_version": 1,
+  "analysis_id": "matched-token-budget-results-v1-source-linked-cases",
+  "review_date": "2026-11-21",
+  "scope": "posthoc_purposive_qualitative_review_no_rescoring_no_new_model_calls",
+  "sampling": "Six deliberately selected diagnostic questions, including all three self-only primary gains, shared failures, and a shared recovery. Not blinded or exhaustive semantic annotation; do not estimate fault prevalence from these examples.",
+  "source_bindings": [
+    {
+      "path": "results/token-budget-pilot/windows-v1/answers.jsonl",
+      "sha256": "863e6d29ef7a81bde4549003063b42718a6c7043508b65253a6f7b9f324daf58",
+      "bytes": 3337978
+    },
+    {
+      "path": "results/token-budget-pilot/windows-v1/generations.jsonl",
+      "sha256": "ac439868bf664e3bb4dac5c266ed185f091a755ad55598b7286eb151f87520f4",
+      "bytes": 2725200
+    },
+    {
+      "path": "results/token-budget-pilot/windows-v1/run-manifest.json",
+      "sha256": "e3539594f877e4e7f3f767dcaf4802bbaaee910c7b3eaef11f4d21e094022c64",
+      "bytes": 48988
+    },
+    {
+      "path": "results/token-budget-pilot/windows-v1/summary.json",
+      "sha256": "0c1fe7646e46301c07ff43575b6298ba069b52e9178fafe7ea78f44dfad55f35",
+      "bytes": 614291
+    },
+    {
+      "path": "config/full_benchmark.json",
+      "sha256": "96933a962d4ea778ddbe22b66dd740a4dd1d46c2a82daa14395adc8c8b3ecb62",
+      "bytes": 116656
+    },
+    {
+      "path": "config/token_budget_pilot.json",
+      "sha256": "3b183626771871c5b641a0da703061cf941e697b6e13b331bdc7bdede9d0b573",
+      "bytes": 7348
+    }
+  ],
+  "answer_journal": "results/token-budget-pilot/windows-v1/answers.jsonl",
+  "call_indices": "zero-based; answer_journal_line is one-based",
+  "oracle_diagnostic_warning": "Gold is used only offline to identify candidate availability for interpretation. This is not a usable selector, a new scored endpoint, or correctness feedback to the model.",
+  "candidate_availability": {
+    "communication": {
+      "questions_with_at_least_one_eligible_gold_candidate": 10,
+      "correctly_selected_questions": 5,
+      "available_but_not_selected_questions": [
+        "full-v1-reasoning-development-05",
+        "full-v1-algebra-development-02",
+        "full-v1-algebra-development-03",
+        "full-v1-algebra-development-04",
+        "full-v1-units-development-02"
+      ],
+      "no_gold_candidate_questions": [
+        "full-v1-reasoning-development-02",
+        "full-v1-reasoning-development-03",
+        "full-v1-reasoning-development-04",
+        "full-v1-evidence-development-02",
+        "full-v1-evidence-development-03",
+        "full-v1-evidence-development-04",
+        "full-v1-evidence-development-05",
+        "full-v1-algebra-development-05",
+        "full-v1-units-development-04",
+        "full-v1-units-development-05"
+      ]
+    },
+    "self_revision": {
+      "questions_with_at_least_one_eligible_gold_candidate": 11,
+      "correctly_selected_questions": 8,
+      "available_but_not_selected_questions": [
+        "full-v1-algebra-development-02",
+        "full-v1-units-development-02",
+        "full-v1-units-development-04"
+      ],
+      "no_gold_candidate_questions": [
+        "full-v1-reasoning-development-02",
+        "full-v1-reasoning-development-03",
+        "full-v1-reasoning-development-04",
+        "full-v1-reasoning-development-05",
+        "full-v1-evidence-development-02",
+        "full-v1-evidence-development-03",
+        "full-v1-evidence-development-04",
+        "full-v1-evidence-development-05",
+        "full-v1-algebra-development-05"
+      ]
+    },
+    "independent": {
+      "questions_with_at_least_one_eligible_gold_candidate": 9,
+      "correctly_selected_questions": 5,
+      "available_but_not_selected_questions": [
+        "full-v1-algebra-development-04",
+        "full-v1-units-development-02",
+        "full-v1-units-development-04",
+        "full-v1-units-development-05"
+      ],
+      "no_gold_candidate_questions": [
+        "full-v1-reasoning-development-02",
+        "full-v1-reasoning-development-03",
+        "full-v1-reasoning-development-04",
+        "full-v1-reasoning-development-05",
+        "full-v1-evidence-development-02",
+        "full-v1-evidence-development-03",
+        "full-v1-evidence-development-04",
+        "full-v1-evidence-development-05",
+        "full-v1-algebra-development-02",
+        "full-v1-algebra-development-03",
+        "full-v1-algebra-development-05"
+      ]
+    }
+  },
+  "initial_collectively_correct_questions": [
+    "full-v1-reasoning-development-01",
+    "full-v1-evidence-development-01",
+    "full-v1-algebra-development-01",
+    "full-v1-units-development-01"
+  ],
+  "initial_collective_correct_to_primary_incorrect": {
+    "communication": [],
+    "self_revision": [],
+    "independent": []
+  },
+  "self_only_primary_gain_questions": [
+    "full-v1-algebra-development-03",
+    "full-v1-algebra-development-04",
+    "full-v1-units-development-05"
+  ],
+  "self_only_primary_gain_structural_groups": [
+    "full-v1-algebra-mixture",
+    "full-v1-algebra-rectangle_perimeter",
+    "full-v1-units-average_with_pause"
+  ],
+  "cases": [
+    {
+      "question_id": "full-v1-algebra-development-03",
+      "family": "algebra",
+      "group_id": "full-v1-algebra-rectangle_perimeter",
+      "original_question": "A rectangle has width x metres and length x+4 metres. Its perimeter is 28 metres. Find x. Return an unevaluated arithmetic expression for x in expression.",
+      "gold_fraction": "5",
+      "purpose": "self_only_primary_gain_rectangle",
+      "qualitative_interpretation": "Self produces four correct votes across agents1/2 in rounds1/2; its final partial third panel changes both to wrong values, but accumulated previous correct votes still win. Communication has two correct candidates but wrong8 wins3. Fresh sampling never emits the gold answer, despite21 new calls. Correct formula is (28-2*4)/4=5.",
+      "shared_initial": {
+        "answer": "8",
+        "votes": {
+          "8": 2,
+          "20": 1,
+          "100": 1
+        },
+        "eligible": 4,
+        "candidate_call_indices": [
+          60,
+          61,
+          62,
+          63,
+          64
+        ],
+        "correct": false
+      },
+      "branches": {
+        "communication": {
+          "budget_pool": {
+            "answer": "8",
+            "votes": {
+              "5": 2,
+              "6": 2,
+              "8": 3,
+              "12": 2,
+              "20": 1,
+              "100": 1
+            },
+            "eligible": 11,
+            "candidate_call_indices": [
+              60,
+              61,
+              62,
+              63,
+              64,
+              529,
+              534,
+              536,
+              538,
+              543,
+              545,
+              547
+            ]
+          },
+          "correct": false,
+          "new_calls": 7,
+          "pool_correct_call_indices": [
+            529,
+            545
+          ],
+          "new_correct_call_indices": [
+            529,
+            545
+          ],
+          "first_panel_correct": false,
+          "latest_complete_panel_correct": false,
+          "panel_trajectories": [
+            {
+              "round": 1,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": "12",
+                "votes": {
+                  "5": 1,
+                  "6": 1,
+                  "8": 1,
+                  "12": 2
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  529,
+                  534,
+                  536,
+                  538,
+                  543
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "8",
+                "votes": {
+                  "5": 1,
+                  "6": 1,
+                  "8": 3,
+                  "12": 2,
+                  "20": 1,
+                  "100": 1
+                },
+                "eligible": 9,
+                "candidate_call_indices": [
+                  60,
+                  61,
+                  62,
+                  63,
+                  64,
+                  529,
+                  534,
+                  536,
+                  538,
+                  543
+                ]
+              },
+              "panel_correct_call_indices": [
+                529
+              ]
+            },
+            {
+              "round": 2,
+              "complete_panel": false,
+              "panel_count": 2,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "5": 1,
+                  "6": 1
+                },
+                "eligible": 2,
+                "candidate_call_indices": [
+                  545,
+                  547
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "8",
+                "votes": {
+                  "5": 2,
+                  "6": 2,
+                  "8": 3,
+                  "12": 2,
+                  "20": 1,
+                  "100": 1
+                },
+                "eligible": 11,
+                "candidate_call_indices": [
+                  60,
+                  61,
+                  62,
+                  63,
+                  64,
+                  529,
+                  534,
+                  536,
+                  538,
+                  543,
+                  545,
+                  547
+                ]
+              },
+              "panel_correct_call_indices": [
+                545
+              ]
+            }
+          ]
+        },
+        "self_revision": {
+          "budget_pool": {
+            "answer": "5",
+            "votes": {
+              "0": 2,
+              "3": 1,
+              "10/3": 2,
+              "5": 4,
+              "8": 2,
+              "20": 1,
+              "72": 1,
+              "100": 1,
+              "156": 1,
+              "184": 1
+            },
+            "eligible": 16,
+            "candidate_call_indices": [
+              60,
+              61,
+              62,
+              63,
+              64,
+              530,
+              532,
+              537,
+              539,
+              541,
+              546,
+              548,
+              550,
+              553,
+              554,
+              556,
+              559,
+              560
+            ]
+          },
+          "correct": true,
+          "new_calls": 13,
+          "pool_correct_call_indices": [
+            532,
+            537,
+            548,
+            550
+          ],
+          "new_correct_call_indices": [
+            532,
+            537,
+            548,
+            550
+          ],
+          "first_panel_correct": true,
+          "latest_complete_panel_correct": true,
+          "panel_trajectories": [
+            {
+              "round": 1,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": "5",
+                "votes": {
+                  "0": 1,
+                  "5": 2,
+                  "184": 1
+                },
+                "eligible": 4,
+                "candidate_call_indices": [
+                  530,
+                  532,
+                  537,
+                  539,
+                  541
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": null,
+                "votes": {
+                  "0": 1,
+                  "5": 2,
+                  "8": 2,
+                  "20": 1,
+                  "100": 1,
+                  "184": 1
+                },
+                "eligible": 8,
+                "candidate_call_indices": [
+                  60,
+                  61,
+                  62,
+                  63,
+                  64,
+                  530,
+                  532,
+                  537,
+                  539,
+                  541
+                ]
+              },
+              "panel_correct_call_indices": [
+                532,
+                537
+              ]
+            },
+            {
+              "round": 2,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": "5",
+                "votes": {
+                  "0": 1,
+                  "10/3": 1,
+                  "5": 2,
+                  "156": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  546,
+                  548,
+                  550,
+                  553,
+                  554
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "5",
+                "votes": {
+                  "0": 2,
+                  "10/3": 1,
+                  "5": 4,
+                  "8": 2,
+                  "20": 1,
+                  "100": 1,
+                  "156": 1,
+                  "184": 1
+                },
+                "eligible": 13,
+                "candidate_call_indices": [
+                  60,
+                  61,
+                  62,
+                  63,
+                  64,
+                  530,
+                  532,
+                  537,
+                  539,
+                  541,
+                  546,
+                  548,
+                  550,
+                  553,
+                  554
+                ]
+              },
+              "panel_correct_call_indices": [
+                548,
+                550
+              ]
+            },
+            {
+              "round": 3,
+              "complete_panel": false,
+              "panel_count": 3,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "3": 1,
+                  "10/3": 1,
+                  "72": 1
+                },
+                "eligible": 3,
+                "candidate_call_indices": [
+                  556,
+                  559,
+                  560
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "5",
+                "votes": {
+                  "0": 2,
+                  "3": 1,
+                  "10/3": 2,
+                  "5": 4,
+                  "8": 2,
+                  "20": 1,
+                  "72": 1,
+                  "100": 1,
+                  "156": 1,
+                  "184": 1
+                },
+                "eligible": 16,
+                "candidate_call_indices": [
+                  60,
+                  61,
+                  62,
+                  63,
+                  64,
+                  530,
+                  532,
+                  537,
+                  539,
+                  541,
+                  546,
+                  548,
+                  550,
+                  553,
+                  554,
+                  556,
+                  559,
+                  560
+                ]
+              },
+              "panel_correct_call_indices": []
+            }
+          ]
+        },
+        "independent": {
+          "budget_pool": {
+            "answer": "8",
+            "votes": {
+              "-36": 1,
+              "-24": 1,
+              "-13": 1,
+              "10/3": 1,
+              "8": 5,
+              "11": 1,
+              "12": 3,
+              "16": 1,
+              "18": 1,
+              "20": 2,
+              "22": 1,
+              "26": 1,
+              "32": 1,
+              "80": 1,
+              "100": 1,
+              "130": 1,
+              "140": 1
+            },
+            "eligible": 24,
+            "candidate_call_indices": [
+              60,
+              61,
+              62,
+              63,
+              64,
+              531,
+              533,
+              535,
+              540,
+              542,
+              544,
+              549,
+              551,
+              552,
+              555,
+              557,
+              558,
+              561,
+              562,
+              563,
+              564,
+              565,
+              566,
+              567,
+              568,
+              569
+            ]
+          },
+          "correct": false,
+          "new_calls": 21,
+          "pool_correct_call_indices": [],
+          "new_correct_call_indices": [],
+          "first_panel_correct": false,
+          "latest_complete_panel_correct": false,
+          "panel_trajectories": [
+            {
+              "round": 1,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "-24": 1,
+                  "8": 1,
+                  "12": 1,
+                  "32": 1,
+                  "130": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  531,
+                  533,
+                  535,
+                  540,
+                  542
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "8",
+                "votes": {
+                  "-24": 1,
+                  "8": 3,
+                  "12": 1,
+                  "20": 1,
+                  "32": 1,
+                  "100": 1,
+                  "130": 1
+                },
+                "eligible": 9,
+                "candidate_call_indices": [
+                  60,
+                  61,
+                  62,
+                  63,
+                  64,
+                  531,
+                  533,
+                  535,
+                  540,
+                  542
+                ]
+              },
+              "panel_correct_call_indices": []
+            },
+            {
+              "round": 2,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "8": 1,
+                  "12": 1,
+                  "16": 1,
+                  "18": 1,
+                  "80": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  544,
+                  549,
+                  551,
+                  552,
+                  555
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "8",
+                "votes": {
+                  "-24": 1,
+                  "8": 4,
+                  "12": 2,
+                  "16": 1,
+                  "18": 1,
+                  "20": 1,
+                  "32": 1,
+                  "80": 1,
+                  "100": 1,
+                  "130": 1
+                },
+                "eligible": 14,
+                "candidate_call_indices": [
+                  60,
+                  61,
+                  62,
+                  63,
+                  64,
+                  531,
+                  533,
+                  535,
+                  540,
+                  542,
+                  544,
+                  549,
+                  551,
+                  552,
+                  555
+                ]
+              },
+              "panel_correct_call_indices": []
+            },
+            {
+              "round": 3,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "-36": 1,
+                  "-13": 1,
+                  "10/3": 1,
+                  "12": 1,
+                  "26": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  557,
+                  558,
+                  561,
+                  562,
+                  563
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "8",
+                "votes": {
+                  "-36": 1,
+                  "-24": 1,
+                  "-13": 1,
+                  "10/3": 1,
+                  "8": 4,
+                  "12": 3,
+                  "16": 1,
+                  "18": 1,
+                  "20": 1,
+                  "26": 1,
+                  "32": 1,
+                  "80": 1,
+                  "100": 1,
+                  "130": 1
+                },
+                "eligible": 19,
+                "candidate_call_indices": [
+                  60,
+                  61,
+                  62,
+                  63,
+                  64,
+                  531,
+                  533,
+                  535,
+                  540,
+                  542,
+                  544,
+                  549,
+                  551,
+                  552,
+                  555,
+                  557,
+                  558,
+                  561,
+                  562,
+                  563
+                ]
+              },
+              "panel_correct_call_indices": []
+            },
+            {
+              "round": 4,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "8": 1,
+                  "11": 1,
+                  "20": 1,
+                  "22": 1
+                },
+                "eligible": 4,
+                "candidate_call_indices": [
+                  564,
+                  565,
+                  566,
+                  567,
+                  568
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "8",
+                "votes": {
+                  "-36": 1,
+                  "-24": 1,
+                  "-13": 1,
+                  "10/3": 1,
+                  "8": 5,
+                  "11": 1,
+                  "12": 3,
+                  "16": 1,
+                  "18": 1,
+                  "20": 2,
+                  "22": 1,
+                  "26": 1,
+                  "32": 1,
+                  "80": 1,
+                  "100": 1,
+                  "130": 1
+                },
+                "eligible": 23,
+                "candidate_call_indices": [
+                  60,
+                  61,
+                  62,
+                  63,
+                  64,
+                  531,
+                  533,
+                  535,
+                  540,
+                  542,
+                  544,
+                  549,
+                  551,
+                  552,
+                  555,
+                  557,
+                  558,
+                  561,
+                  562,
+                  563,
+                  564,
+                  565,
+                  566,
+                  567,
+                  568
+                ]
+              },
+              "panel_correct_call_indices": []
+            },
+            {
+              "round": 5,
+              "complete_panel": false,
+              "panel_count": 1,
+              "panel_vote": {
+                "answer": "140",
+                "votes": {
+                  "140": 1
+                },
+                "eligible": 1,
+                "candidate_call_indices": [
+                  569
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "8",
+                "votes": {
+                  "-36": 1,
+                  "-24": 1,
+                  "-13": 1,
+                  "10/3": 1,
+                  "8": 5,
+                  "11": 1,
+                  "12": 3,
+                  "16": 1,
+                  "18": 1,
+                  "20": 2,
+                  "22": 1,
+                  "26": 1,
+                  "32": 1,
+                  "80": 1,
+                  "100": 1,
+                  "130": 1,
+                  "140": 1
+                },
+                "eligible": 24,
+                "candidate_call_indices": [
+                  60,
+                  61,
+                  62,
+                  63,
+                  64,
+                  531,
+                  533,
+                  535,
+                  540,
+                  542,
+                  544,
+                  549,
+                  551,
+                  552,
+                  555,
+                  557,
+                  558,
+                  561,
+                  562,
+                  563,
+                  564,
+                  565,
+                  566,
+                  567,
+                  568,
+                  569
+                ]
+              },
+              "panel_correct_call_indices": []
+            }
+          ]
+        }
+      },
+      "source_excerpts": [
+        {
+          "call_index": 60,
+          "question_id": "full-v1-algebra-development-03",
+          "round": 0,
+          "agent_id": 0,
+          "arm": "shared",
+          "answer_journal_line": 61,
+          "expression": "2*(100+4)/2-4",
+          "computed_fraction": "100",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The perimeter of a rectangle is given by P = 2w + 2l, where w is the width and l is the length. We can set up an equation using the given perimeter and solve for x.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 61,
+          "question_id": "full-v1-algebra-development-03",
+          "round": 0,
+          "agent_id": 1,
+          "arm": "shared",
+          "answer_journal_line": 62,
+          "expression": "2*1*4",
+          "computed_fraction": "8",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The perimeter of a rectangle is given by P = 2(width + length). We are given P = 28 and length = width + 4. We can set up an equation: 28 = 2(x + (x+4))",
+          "calculator_error": null
+        },
+        {
+          "call_index": 64,
+          "question_id": "full-v1-algebra-development-03",
+          "round": 0,
+          "agent_id": 4,
+          "arm": "shared",
+          "answer_journal_line": 65,
+          "expression": "2*0 + 2*(0+4)",
+          "computed_fraction": "8",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The perimeter of a rectangle is calculated by adding all its sides. Since the width and length are both x and x+4, the perimeter is 2x + 2(x+4). We are given that the perimeter is 28, so we can set up the equation 2x + 2(x+4) = 28 and solve for x.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 529,
+          "question_id": "full-v1-algebra-development-03",
+          "round": 1,
+          "agent_id": 0,
+          "arm": "communication",
+          "answer_journal_line": 530,
+          "expression": "28/4-8/4",
+          "computed_fraction": "5",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "To find x, we can set up the equation using the given perimeter and solve for x. The perimeter of a rectangle is given by P = 2w + 2l, where w is the width and l is the length. We can substitute the given values: 28 = 2x + 2(x+4). Simplifying, we get 28 = 2x + 2x + 8, which further simplifies to 28 = 4x + 8. Subtracting 8 from both sides, we get 20 = 4x. Dividing both sides by 4, we get x = 5.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 532,
+          "question_id": "full-v1-algebra-development-03",
+          "round": 1,
+          "agent_id": 1,
+          "arm": "self_revision",
+          "answer_journal_line": 533,
+          "expression": "20/4",
+          "computed_fraction": "5",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "We can substitute length = width + 4 into the perimeter equation and solve for x: 28 = 2(x + (x+4)). This simplifies to 28 = 2(2x + 4), which further simplifies to 28 = 4x + 8. Subtracting 8 from both sides gives 20 = 4x, and dividing both sides by 4 yields x = 5. We will represent this solution as an unevaluated arithmetic expression using the variable x.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 537,
+          "question_id": "full-v1-algebra-development-03",
+          "round": 1,
+          "agent_id": 2,
+          "arm": "self_revision",
+          "answer_journal_line": 538,
+          "expression": "20/4",
+          "computed_fraction": "5",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "We have the equation 2x + 2(x+4) = 28. Simplify the equation to get 2x + 2x + 8 = 28, which becomes 4x + 8 = 28. Subtract 8 from both sides to get 4x = 20. Finally, divide both sides by 4 to solve for x: x = 20/4.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 545,
+          "question_id": "full-v1-algebra-development-03",
+          "round": 2,
+          "agent_id": 0,
+          "arm": "communication",
+          "answer_journal_line": 546,
+          "expression": "28/4-8/4",
+          "computed_fraction": "5",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "We can set up an equation using the given perimeter and solve for x. The equation is 2x + 2(x+4) = 28. To solve for x, we can start by distributing the 2 to the terms inside the parentheses: 2x + 2x + 8. Then, we can combine like terms: 4x + 8. Now, we can set up an equation: 4x + 8 = 28. Subtracting 8 from both sides gives 4x = 20. Finally, dividing both sides by 4 gives x = 5.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 548,
+          "question_id": "full-v1-algebra-development-03",
+          "round": 2,
+          "agent_id": 1,
+          "arm": "self_revision",
+          "answer_journal_line": 549,
+          "expression": "20/4",
+          "computed_fraction": "5",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The perimeter of a rectangle is given by 2(width + length). We can substitute length = width + 4 into the perimeter equation and solve for x: 28 = 2(x + (x+4)). This simplifies to 28 = 2(2x + 4), which further simplifies to 28 = 4x + 8. Subtracting 8 from both sides gives 20 = 4x, and dividing both sides by 4 yields x = 5. The expression for x is the result of dividing 20 by 4.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 550,
+          "question_id": "full-v1-algebra-development-03",
+          "round": 2,
+          "agent_id": 2,
+          "arm": "self_revision",
+          "answer_journal_line": 551,
+          "expression": "20/4",
+          "computed_fraction": "5",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The equation is 4x = 20, so we need to divide both sides by 4 to solve for x: x = 20/4.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 559,
+          "question_id": "full-v1-algebra-development-03",
+          "round": 3,
+          "agent_id": 1,
+          "arm": "self_revision",
+          "answer_journal_line": 560,
+          "expression": "(20-8)/4",
+          "computed_fraction": "3",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "We will use the perimeter equation 28 = 2(x + (x+4)) and solve for x. This simplifies to 28 = 4x + 8. Subtracting 8 from both sides gives 20 = 4x, and dividing both sides by 4 yields x = 5. The expression for x is the result of dividing 20 by 4.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 560,
+          "question_id": "full-v1-algebra-development-03",
+          "round": 3,
+          "agent_id": 2,
+          "arm": "self_revision",
+          "answer_journal_line": 561,
+          "expression": "20/6",
+          "computed_fraction": "10/3",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The perimeter of the rectangle is 4x + 2(x+4) = 28. Simplify and solve for x: 6x + 8 = 28, 6x = 20, x = 20/6 = 10/3.",
+          "calculator_error": null
+        }
+      ]
+    },
+    {
+      "question_id": "full-v1-algebra-development-04",
+      "family": "algebra",
+      "group_id": "full-v1-algebra-mixture",
+      "original_question": "Mix 4 litres of solution containing 2 grams/litre with x litres containing 8 grams/litre. Volumes add and the final concentration is 6 grams/litre. Find x. Return an unevaluated arithmetic expression for x in expression.",
+      "gold_fraction": "8",
+      "purpose": "self_only_primary_gain_mixture",
+      "qualitative_interpretation": "Initial agent2 already has the correct numeric value8; self agent2 retains that value inR1/R2, yielding3 correlated correct votes in the pool, against maximum wrong support2. Communication has2 correct votes but repeats899/50 three times. Fresh sampling adds no correct response; its sole correct pool response is sharedR0. The initial expression yielding8 is not a general faithful algebraic solution; numerical scoring remains unchanged, and correct value does not prove expression fidelity. Selfcall577 derives16/2 from a coherent equation.",
+      "shared_initial": {
+        "answer": null,
+        "votes": {
+          "8": 1,
+          "32/3": 1,
+          "40/3": 1,
+          "899/50": 1,
+          "296/7": 1
+        },
+        "eligible": 5,
+        "candidate_call_indices": [
+          65,
+          66,
+          67,
+          68,
+          69
+        ],
+        "correct": false
+      },
+      "branches": {
+        "communication": {
+          "budget_pool": {
+            "answer": "899/50",
+            "votes": {
+              "-20": 1,
+              "10/3": 1,
+              "8": 2,
+              "32/3": 1,
+              "40/3": 1,
+              "44/3": 1,
+              "899/50": 3,
+              "296/7": 1
+            },
+            "eligible": 11,
+            "candidate_call_indices": [
+              65,
+              66,
+              67,
+              68,
+              69,
+              572,
+              574,
+              576,
+              581,
+              583,
+              585
+            ]
+          },
+          "correct": false,
+          "new_calls": 6,
+          "pool_correct_call_indices": [
+            67,
+            576
+          ],
+          "new_correct_call_indices": [
+            576
+          ],
+          "first_panel_correct": false,
+          "latest_complete_panel_correct": false,
+          "panel_trajectories": [
+            {
+              "round": 1,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "-20": 1,
+                  "10/3": 1,
+                  "8": 1,
+                  "44/3": 1,
+                  "899/50": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  572,
+                  574,
+                  576,
+                  581,
+                  583
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": null,
+                "votes": {
+                  "-20": 1,
+                  "10/3": 1,
+                  "8": 2,
+                  "32/3": 1,
+                  "40/3": 1,
+                  "44/3": 1,
+                  "899/50": 2,
+                  "296/7": 1
+                },
+                "eligible": 10,
+                "candidate_call_indices": [
+                  65,
+                  66,
+                  67,
+                  68,
+                  69,
+                  572,
+                  574,
+                  576,
+                  581,
+                  583
+                ]
+              },
+              "panel_correct_call_indices": [
+                576
+              ]
+            },
+            {
+              "round": 2,
+              "complete_panel": false,
+              "panel_count": 1,
+              "panel_vote": {
+                "answer": "899/50",
+                "votes": {
+                  "899/50": 1
+                },
+                "eligible": 1,
+                "candidate_call_indices": [
+                  585
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "899/50",
+                "votes": {
+                  "-20": 1,
+                  "10/3": 1,
+                  "8": 2,
+                  "32/3": 1,
+                  "40/3": 1,
+                  "44/3": 1,
+                  "899/50": 3,
+                  "296/7": 1
+                },
+                "eligible": 11,
+                "candidate_call_indices": [
+                  65,
+                  66,
+                  67,
+                  68,
+                  69,
+                  572,
+                  574,
+                  576,
+                  581,
+                  583,
+                  585
+                ]
+              },
+              "panel_correct_call_indices": []
+            }
+          ]
+        },
+        "self_revision": {
+          "budget_pool": {
+            "answer": "8",
+            "votes": {
+              "-4": 2,
+              "-25/23": 1,
+              "16/7": 1,
+              "10/3": 1,
+              "6": 2,
+              "8": 3,
+              "32/3": 1,
+              "40/3": 1,
+              "899/50": 2,
+              "104/3": 1,
+              "296/7": 2
+            },
+            "eligible": 17,
+            "candidate_call_indices": [
+              65,
+              66,
+              67,
+              68,
+              69,
+              570,
+              575,
+              577,
+              579,
+              584,
+              586,
+              588,
+              591,
+              592,
+              594,
+              597,
+              598
+            ]
+          },
+          "correct": true,
+          "new_calls": 12,
+          "pool_correct_call_indices": [
+            67,
+            577,
+            591
+          ],
+          "new_correct_call_indices": [
+            577,
+            591
+          ],
+          "first_panel_correct": false,
+          "latest_complete_panel_correct": false,
+          "panel_trajectories": [
+            {
+              "round": 1,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "10/3": 1,
+                  "6": 1,
+                  "8": 1,
+                  "899/50": 1,
+                  "296/7": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  570,
+                  575,
+                  577,
+                  579,
+                  584
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": null,
+                "votes": {
+                  "10/3": 1,
+                  "6": 1,
+                  "8": 2,
+                  "32/3": 1,
+                  "40/3": 1,
+                  "899/50": 2,
+                  "296/7": 2
+                },
+                "eligible": 10,
+                "candidate_call_indices": [
+                  65,
+                  66,
+                  67,
+                  68,
+                  69,
+                  570,
+                  575,
+                  577,
+                  579,
+                  584
+                ]
+              },
+              "panel_correct_call_indices": [
+                577
+              ]
+            },
+            {
+              "round": 2,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": "-4",
+                "votes": {
+                  "-4": 2,
+                  "6": 1,
+                  "8": 1,
+                  "104/3": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  586,
+                  588,
+                  591,
+                  592,
+                  594
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "8",
+                "votes": {
+                  "-4": 2,
+                  "10/3": 1,
+                  "6": 2,
+                  "8": 3,
+                  "32/3": 1,
+                  "40/3": 1,
+                  "899/50": 2,
+                  "104/3": 1,
+                  "296/7": 2
+                },
+                "eligible": 15,
+                "candidate_call_indices": [
+                  65,
+                  66,
+                  67,
+                  68,
+                  69,
+                  570,
+                  575,
+                  577,
+                  579,
+                  584,
+                  586,
+                  588,
+                  591,
+                  592,
+                  594
+                ]
+              },
+              "panel_correct_call_indices": [
+                591
+              ]
+            },
+            {
+              "round": 3,
+              "complete_panel": false,
+              "panel_count": 2,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "-25/23": 1,
+                  "16/7": 1
+                },
+                "eligible": 2,
+                "candidate_call_indices": [
+                  597,
+                  598
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "8",
+                "votes": {
+                  "-4": 2,
+                  "-25/23": 1,
+                  "16/7": 1,
+                  "10/3": 1,
+                  "6": 2,
+                  "8": 3,
+                  "32/3": 1,
+                  "40/3": 1,
+                  "899/50": 2,
+                  "104/3": 1,
+                  "296/7": 2
+                },
+                "eligible": 17,
+                "candidate_call_indices": [
+                  65,
+                  66,
+                  67,
+                  68,
+                  69,
+                  570,
+                  575,
+                  577,
+                  579,
+                  584,
+                  586,
+                  588,
+                  591,
+                  592,
+                  594,
+                  597,
+                  598
+                ]
+              },
+              "panel_correct_call_indices": []
+            }
+          ]
+        },
+        "independent": {
+          "budget_pool": {
+            "answer": "40/3",
+            "votes": {
+              "-29340": 1,
+              "-40": 1,
+              "-3198199/200000": 1,
+              "32/15": 1,
+              "8": 1,
+              "8009/1000": 1,
+              "32/3": 1,
+              "34/3": 1,
+              "40/3": 2,
+              "44/3": 1,
+              "899/50": 1,
+              "24": 1,
+              "88/3": 1,
+              "104/3": 1,
+              "124/3": 1,
+              "296/7": 1,
+              "56": 1,
+              "81992/9": 1,
+              "35074664": 1
+            },
+            "eligible": 20,
+            "candidate_call_indices": [
+              65,
+              66,
+              67,
+              68,
+              69,
+              571,
+              573,
+              578,
+              580,
+              582,
+              587,
+              589,
+              590,
+              593,
+              595,
+              596,
+              599,
+              600,
+              601,
+              602,
+              603,
+              604
+            ]
+          },
+          "correct": false,
+          "new_calls": 17,
+          "pool_correct_call_indices": [
+            67
+          ],
+          "new_correct_call_indices": [],
+          "first_panel_correct": false,
+          "latest_complete_panel_correct": false,
+          "panel_trajectories": [
+            {
+              "round": 1,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "-29340": 1,
+                  "-3198199/200000": 1,
+                  "32/15": 1,
+                  "8009/1000": 1,
+                  "44/3": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  571,
+                  573,
+                  578,
+                  580,
+                  582
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": null,
+                "votes": {
+                  "-29340": 1,
+                  "-3198199/200000": 1,
+                  "32/15": 1,
+                  "8": 1,
+                  "8009/1000": 1,
+                  "32/3": 1,
+                  "40/3": 1,
+                  "44/3": 1,
+                  "899/50": 1,
+                  "296/7": 1
+                },
+                "eligible": 10,
+                "candidate_call_indices": [
+                  65,
+                  66,
+                  67,
+                  68,
+                  69,
+                  571,
+                  573,
+                  578,
+                  580,
+                  582
+                ]
+              },
+              "panel_correct_call_indices": []
+            },
+            {
+              "round": 2,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "-40": 1,
+                  "34/3": 1,
+                  "88/3": 1,
+                  "81992/9": 1,
+                  "35074664": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  587,
+                  589,
+                  590,
+                  593,
+                  595
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": null,
+                "votes": {
+                  "-29340": 1,
+                  "-40": 1,
+                  "-3198199/200000": 1,
+                  "32/15": 1,
+                  "8": 1,
+                  "8009/1000": 1,
+                  "32/3": 1,
+                  "34/3": 1,
+                  "40/3": 1,
+                  "44/3": 1,
+                  "899/50": 1,
+                  "88/3": 1,
+                  "296/7": 1,
+                  "81992/9": 1,
+                  "35074664": 1
+                },
+                "eligible": 15,
+                "candidate_call_indices": [
+                  65,
+                  66,
+                  67,
+                  68,
+                  69,
+                  571,
+                  573,
+                  578,
+                  580,
+                  582,
+                  587,
+                  589,
+                  590,
+                  593,
+                  595
+                ]
+              },
+              "panel_correct_call_indices": []
+            },
+            {
+              "round": 3,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "104/3": 1,
+                  "124/3": 1,
+                  "56": 1
+                },
+                "eligible": 3,
+                "candidate_call_indices": [
+                  596,
+                  599,
+                  600,
+                  601,
+                  602
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": null,
+                "votes": {
+                  "-29340": 1,
+                  "-40": 1,
+                  "-3198199/200000": 1,
+                  "32/15": 1,
+                  "8": 1,
+                  "8009/1000": 1,
+                  "32/3": 1,
+                  "34/3": 1,
+                  "40/3": 1,
+                  "44/3": 1,
+                  "899/50": 1,
+                  "88/3": 1,
+                  "104/3": 1,
+                  "124/3": 1,
+                  "296/7": 1,
+                  "56": 1,
+                  "81992/9": 1,
+                  "35074664": 1
+                },
+                "eligible": 18,
+                "candidate_call_indices": [
+                  65,
+                  66,
+                  67,
+                  68,
+                  69,
+                  571,
+                  573,
+                  578,
+                  580,
+                  582,
+                  587,
+                  589,
+                  590,
+                  593,
+                  595,
+                  596,
+                  599,
+                  600,
+                  601,
+                  602
+                ]
+              },
+              "panel_correct_call_indices": []
+            },
+            {
+              "round": 4,
+              "complete_panel": false,
+              "panel_count": 2,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "40/3": 1,
+                  "24": 1
+                },
+                "eligible": 2,
+                "candidate_call_indices": [
+                  603,
+                  604
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "40/3",
+                "votes": {
+                  "-29340": 1,
+                  "-40": 1,
+                  "-3198199/200000": 1,
+                  "32/15": 1,
+                  "8": 1,
+                  "8009/1000": 1,
+                  "32/3": 1,
+                  "34/3": 1,
+                  "40/3": 2,
+                  "44/3": 1,
+                  "899/50": 1,
+                  "24": 1,
+                  "88/3": 1,
+                  "104/3": 1,
+                  "124/3": 1,
+                  "296/7": 1,
+                  "56": 1,
+                  "81992/9": 1,
+                  "35074664": 1
+                },
+                "eligible": 20,
+                "candidate_call_indices": [
+                  65,
+                  66,
+                  67,
+                  68,
+                  69,
+                  571,
+                  573,
+                  578,
+                  580,
+                  582,
+                  587,
+                  589,
+                  590,
+                  593,
+                  595,
+                  596,
+                  599,
+                  600,
+                  601,
+                  602,
+                  603,
+                  604
+                ]
+              },
+              "panel_correct_call_indices": []
+            }
+          ]
+        }
+      },
+      "source_excerpts": [
+        {
+          "call_index": 67,
+          "question_id": "full-v1-algebra-development-04",
+          "round": 0,
+          "agent_id": 2,
+          "arm": "shared",
+          "answer_journal_line": 68,
+          "expression": "(2 * 4 + 8 * 4 - 6 * 4) / (8 - 6)",
+          "computed_fraction": "8",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "Let's say x litres of 8 grams/litre solution is mixed with 4 litres of 2 grams/litre solution. The total amount of solution after mixing is (4 + x) litres. The total amount of solute after mixing is 2 * 4 + 8 * x grams. The concentration of the final solution is 6 grams/litre. We can set up the equation: 2 * 4 + 8 * x = 6 * (4 + x). Now, we can solve for x.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 68,
+          "question_id": "full-v1-algebra-development-04",
+          "round": 0,
+          "agent_id": 3,
+          "arm": "shared",
+          "answer_journal_line": 69,
+          "expression": "(4*2) + (8 * (4 + 0.99)) - (4 + 0.99) * 6",
+          "computed_fraction": "899/50",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "Let's say we mix 4 litres of solution with x litres of solution. The total amount of solute in the final mixture is 6 grams/litre. We can set up the equation (4)(2) + (x)(8) = (4+x)(6) to represent this situation.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 69,
+          "question_id": "full-v1-algebra-development-04",
+          "round": 0,
+          "agent_id": 4,
+          "arm": "shared",
+          "answer_journal_line": 70,
+          "expression": "(4 * 2) + (8 * 4 * 1) * 1 / 6",
+          "computed_fraction": "40/3",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "Start with the total mass of the final solution, then set it equal to the sum of the masses of the two initial solutions. The total volume of the final solution is the sum of the two initial volumes. The concentration of the final solution is 6 grams/litre, so the total mass is 6 times the total volume. The mass of the first solution is 2 times its volume, and the mass of the second solution is 8 times its volume. Set these equal and solve for x.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 576,
+          "question_id": "full-v1-algebra-development-04",
+          "round": 1,
+          "agent_id": 2,
+          "arm": "communication",
+          "answer_journal_line": 577,
+          "expression": "(2 * 4 + 8 * 4 - 6 * 4) / (8 - 6)",
+          "computed_fraction": "8",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The final concentration is 6 grams/litre. The total amount of solute in the final mixture is the sum of the amounts of solute in the two initial mixtures. The total volume of the final mixture is the sum of the volumes of the two initial mixtures. We can set up the equation: 2 * 4 + 8 * x = 6 * (4 + x). Now, we can solve for x.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 577,
+          "question_id": "full-v1-algebra-development-04",
+          "round": 1,
+          "agent_id": 2,
+          "arm": "self_revision",
+          "answer_journal_line": 578,
+          "expression": "16 / 2",
+          "computed_fraction": "8",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "To solve for x, first simplify the equation: 8 + 8x = 6(4 + x). Distribute the 6: 8 + 8x = 24 + 6x. Subtract 8 from both sides: 8x = 16 + 6x. Subtract 6x from both sides: 2x = 16. Divide by 2: x = 8.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 579,
+          "question_id": "full-v1-algebra-development-04",
+          "round": 1,
+          "agent_id": 3,
+          "arm": "self_revision",
+          "answer_journal_line": 580,
+          "expression": "8 + 8 * (4 + 0.99) - 6 * (4 + 0.99)",
+          "computed_fraction": "899/50",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "Let's say we mix 4 litres of solution with x litres of solution. The total amount of solute in the final mixture is 6 grams/litre. We can set up the equation 8 + 8x = 6(4+x) to represent this situation.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 581,
+          "question_id": "full-v1-algebra-development-04",
+          "round": 1,
+          "agent_id": 3,
+          "arm": "communication",
+          "answer_journal_line": 582,
+          "expression": "(4*2 + 8 * (4 + 0.99)) - (4 + 0.99) * 6",
+          "computed_fraction": "899/50",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "Since the final concentration is 6 grams/litre, we can set up an equation based on the amount of solute in each solution. The total amount of solute in the final mixture is the sum of the amounts of solute in the two initial mixtures. We can set up the equation 4*2 + 8x = 6*(4+x). Now, we can solve for x.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 585,
+          "question_id": "full-v1-algebra-development-04",
+          "round": 2,
+          "agent_id": 0,
+          "arm": "communication",
+          "answer_journal_line": 586,
+          "expression": "(4*2 + 8 * (4 + 0.99)) - (4 + 0.99) * 6",
+          "computed_fraction": "899/50",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The final concentration is 6 grams/litre. The total amount of solute in the final mixture is the sum of the amounts of solute in the two initial mixtures. We can set up the equation: 2 * 4 + 8 * x = 6 * (4 + x). Now, we can solve for x.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 591,
+          "question_id": "full-v1-algebra-development-04",
+          "round": 2,
+          "agent_id": 2,
+          "arm": "self_revision",
+          "answer_journal_line": 592,
+          "expression": "16 / 2",
+          "computed_fraction": "8",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "To solve for x, simplify the equation: 8 + 8x = 6(4 + x). Distribute the 6: 8 + 8x = 24 + 6x. Subtract 8 from both sides: 8x = 16 + 6x. Subtract 6x from both sides: 2x = 16. Divide by 2: x = 8.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 592,
+          "question_id": "full-v1-algebra-development-04",
+          "round": 2,
+          "agent_id": 3,
+          "arm": "self_revision",
+          "answer_journal_line": 593,
+          "expression": "8 / -2",
+          "computed_fraction": "-4",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "To find x, we can simplify the equation 8 + 8x = 6(4+x). First, distribute the 6 to the terms inside the parentheses: 8 + 8x = 24 + 6x. Next, subtract 8x from both sides: 8 = 24 - 2x. Then, subtract 24 from both sides: -16 = -2x. Finally, divide both sides by -2: x = 8.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 598,
+          "question_id": "full-v1-algebra-development-04",
+          "round": 3,
+          "agent_id": 1,
+          "arm": "self_revision",
+          "answer_journal_line": 599,
+          "expression": "(8 + 8 * 4 * 6) / (8 - 8 * 4 * 6)",
+          "computed_fraction": "-25/23",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The setup is to find the amount of solution containing 8 grams/litre, denoted as x, such that the final concentration is 6 grams/litre after mixing. The total solute amount is 8 + 8x and the total volume is 4 + 8x. Set these equal to the final concentration times the total volume, which is 6(4 + 8x). The equation is 8 + 8x = 6(4 + 8x). Solve for x.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 604,
+          "question_id": "full-v1-algebra-development-04",
+          "round": 4,
+          "agent_id": 1,
+          "arm": "independent",
+          "answer_journal_line": 605,
+          "expression": "8 + 8 * 8 / (4 + 8)",
+          "computed_fraction": "40/3",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "Let's say the total volume of the mixture is 4 + x litres. The total mass of the solution is 2(4) + 8x = 8 + 8x grams. The total mass of the solution should be equal to the final concentration times the total volume: (8 + 8x)/ (4+x) = 6. Multiply both sides by (4+x) to get rid of the fraction: 8 + 8x = 6(4+x). Expand and simplify the equation: 8 + 8x = 24 + 6x. Subtract 8 from both sides: 8x = 16 + 6x. Subtract 6x from both sides: 2x = 16. Divide both sides by 2: x = 8.",
+          "calculator_error": null
+        }
+      ]
+    },
+    {
+      "question_id": "full-v1-units-development-05",
+      "family": "units",
+      "group_id": "full-v1-units-average_with_pause",
+      "original_question": "A traveller covers 60 kilometres while moving at 81 kilometres/hour and also pauses for 9 minutes. What is the average speed over the entire elapsed time, including the pause, in kilometres/hour?",
+      "gold_fraction": "32400/481",
+      "purpose": "self_only_primary_gain_average_with_pause",
+      "qualitative_interpretation": "Correct denominator is moving time60/81 plus pause9/60 hours. Self discovers that setup onR1agent0, retains it twice and gains another correct agent inR2, producing4 correct pool votes. Communication has no correct candidate and repeats formulas that replace travel time with distance. Fresh sampling finds2 correct new responses but wrong481/540 wins8 pool votes.",
+      "shared_initial": {
+        "answer": "481/540",
+        "votes": {
+          "481/540": 2,
+          "400/401": 1,
+          "1200/23": 1,
+          "72000/23": 1
+        },
+        "eligible": 5,
+        "candidate_call_indices": [
+          95,
+          96,
+          97,
+          98,
+          99
+        ],
+        "correct": false
+      },
+      "branches": {
+        "communication": {
+          "budget_pool": {
+            "answer": "1200/23",
+            "votes": {
+              "481/540": 3,
+              "400/401": 1,
+              "1200/23": 5,
+              "72000/23": 3
+            },
+            "eligible": 12,
+            "candidate_call_indices": [
+              95,
+              96,
+              97,
+              98,
+              99,
+              808,
+              810,
+              812,
+              817,
+              819,
+              821,
+              826
+            ]
+          },
+          "correct": false,
+          "new_calls": 7,
+          "pool_correct_call_indices": [],
+          "new_correct_call_indices": [],
+          "first_panel_correct": false,
+          "latest_complete_panel_correct": false,
+          "panel_trajectories": [
+            {
+              "round": 1,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": "1200/23",
+                "votes": {
+                  "481/540": 1,
+                  "1200/23": 3,
+                  "72000/23": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  808,
+                  810,
+                  812,
+                  817,
+                  819
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "1200/23",
+                "votes": {
+                  "481/540": 3,
+                  "400/401": 1,
+                  "1200/23": 4,
+                  "72000/23": 2
+                },
+                "eligible": 10,
+                "candidate_call_indices": [
+                  95,
+                  96,
+                  97,
+                  98,
+                  99,
+                  808,
+                  810,
+                  812,
+                  817,
+                  819
+                ]
+              },
+              "panel_correct_call_indices": []
+            },
+            {
+              "round": 2,
+              "complete_panel": false,
+              "panel_count": 2,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "1200/23": 1,
+                  "72000/23": 1
+                },
+                "eligible": 2,
+                "candidate_call_indices": [
+                  821,
+                  826
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "1200/23",
+                "votes": {
+                  "481/540": 3,
+                  "400/401": 1,
+                  "1200/23": 5,
+                  "72000/23": 3
+                },
+                "eligible": 12,
+                "candidate_call_indices": [
+                  95,
+                  96,
+                  97,
+                  98,
+                  99,
+                  808,
+                  810,
+                  812,
+                  817,
+                  819,
+                  821,
+                  826
+                ]
+              },
+              "panel_correct_call_indices": []
+            }
+          ]
+        },
+        "self_revision": {
+          "budget_pool": {
+            "answer": "32400/481",
+            "votes": {
+              "400/541": 2,
+              "8027/10800": 1,
+              "481/540": 2,
+              "400/401": 3,
+              "1200/23": 1,
+              "32400/541": 2,
+              "32400/481": 4,
+              "72000/23": 2
+            },
+            "eligible": 17,
+            "candidate_call_indices": [
+              95,
+              96,
+              97,
+              98,
+              99,
+              806,
+              811,
+              813,
+              815,
+              820,
+              822,
+              824,
+              828,
+              829,
+              831,
+              834,
+              835
+            ]
+          },
+          "correct": true,
+          "new_calls": 12,
+          "pool_correct_call_indices": [
+            806,
+            822,
+            829,
+            834
+          ],
+          "new_correct_call_indices": [
+            806,
+            822,
+            829,
+            834
+          ],
+          "first_panel_correct": false,
+          "latest_complete_panel_correct": true,
+          "panel_trajectories": [
+            {
+              "round": 1,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "400/541": 1,
+                  "8027/10800": 1,
+                  "400/401": 1,
+                  "32400/481": 1,
+                  "72000/23": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  806,
+                  811,
+                  813,
+                  815,
+                  820
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": null,
+                "votes": {
+                  "400/541": 1,
+                  "8027/10800": 1,
+                  "481/540": 2,
+                  "400/401": 2,
+                  "1200/23": 1,
+                  "32400/481": 1,
+                  "72000/23": 2
+                },
+                "eligible": 10,
+                "candidate_call_indices": [
+                  95,
+                  96,
+                  97,
+                  98,
+                  99,
+                  806,
+                  811,
+                  813,
+                  815,
+                  820
+                ]
+              },
+              "panel_correct_call_indices": [
+                806
+              ]
+            },
+            {
+              "round": 2,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": "32400/481",
+                "votes": {
+                  "400/541": 1,
+                  "400/401": 1,
+                  "32400/541": 1,
+                  "32400/481": 2
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  822,
+                  824,
+                  828,
+                  829,
+                  831
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": null,
+                "votes": {
+                  "400/541": 2,
+                  "8027/10800": 1,
+                  "481/540": 2,
+                  "400/401": 3,
+                  "1200/23": 1,
+                  "32400/541": 1,
+                  "32400/481": 3,
+                  "72000/23": 2
+                },
+                "eligible": 15,
+                "candidate_call_indices": [
+                  95,
+                  96,
+                  97,
+                  98,
+                  99,
+                  806,
+                  811,
+                  813,
+                  815,
+                  820,
+                  822,
+                  824,
+                  828,
+                  829,
+                  831
+                ]
+              },
+              "panel_correct_call_indices": [
+                822,
+                829
+              ]
+            },
+            {
+              "round": 3,
+              "complete_panel": false,
+              "panel_count": 2,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "32400/541": 1,
+                  "32400/481": 1
+                },
+                "eligible": 2,
+                "candidate_call_indices": [
+                  834,
+                  835
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "32400/481",
+                "votes": {
+                  "400/541": 2,
+                  "8027/10800": 1,
+                  "481/540": 2,
+                  "400/401": 3,
+                  "1200/23": 1,
+                  "32400/541": 2,
+                  "32400/481": 4,
+                  "72000/23": 2
+                },
+                "eligible": 17,
+                "candidate_call_indices": [
+                  95,
+                  96,
+                  97,
+                  98,
+                  99,
+                  806,
+                  811,
+                  813,
+                  815,
+                  820,
+                  822,
+                  824,
+                  828,
+                  829,
+                  831,
+                  834,
+                  835
+                ]
+              },
+              "panel_correct_call_indices": [
+                834
+              ]
+            }
+          ]
+        },
+        "independent": {
+          "budget_pool": {
+            "answer": "481/540",
+            "votes": {
+              "481/540": 8,
+              "160000/160801": 1,
+              "400/401": 1,
+              "10827/9620": 1,
+              "263/27": 1,
+              "1200/23": 4,
+              "24000/401": 1,
+              "125/2": 1,
+              "32400/481": 2,
+              "6000/89": 1,
+              "81": 1,
+              "72000/23": 2
+            },
+            "eligible": 24,
+            "candidate_call_indices": [
+              95,
+              96,
+              97,
+              98,
+              99,
+              807,
+              809,
+              814,
+              816,
+              818,
+              823,
+              825,
+              827,
+              830,
+              832,
+              833,
+              836,
+              837,
+              838,
+              839,
+              840,
+              841,
+              842,
+              843
+            ]
+          },
+          "correct": false,
+          "new_calls": 19,
+          "pool_correct_call_indices": [
+            809,
+            818
+          ],
+          "new_correct_call_indices": [
+            809,
+            818
+          ],
+          "first_panel_correct": false,
+          "latest_complete_panel_correct": false,
+          "panel_trajectories": [
+            {
+              "round": 1,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "481/540": 2,
+                  "125/2": 1,
+                  "32400/481": 2
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  807,
+                  809,
+                  814,
+                  816,
+                  818
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "481/540",
+                "votes": {
+                  "481/540": 4,
+                  "400/401": 1,
+                  "1200/23": 1,
+                  "125/2": 1,
+                  "32400/481": 2,
+                  "72000/23": 1
+                },
+                "eligible": 10,
+                "candidate_call_indices": [
+                  95,
+                  96,
+                  97,
+                  98,
+                  99,
+                  807,
+                  809,
+                  814,
+                  816,
+                  818
+                ]
+              },
+              "panel_correct_call_indices": [
+                809,
+                818
+              ]
+            },
+            {
+              "round": 2,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": "1200/23",
+                "votes": {
+                  "481/540": 1,
+                  "263/27": 1,
+                  "1200/23": 2,
+                  "81": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  823,
+                  825,
+                  827,
+                  830,
+                  832
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "481/540",
+                "votes": {
+                  "481/540": 5,
+                  "400/401": 1,
+                  "263/27": 1,
+                  "1200/23": 3,
+                  "125/2": 1,
+                  "32400/481": 2,
+                  "81": 1,
+                  "72000/23": 1
+                },
+                "eligible": 15,
+                "candidate_call_indices": [
+                  95,
+                  96,
+                  97,
+                  98,
+                  99,
+                  807,
+                  809,
+                  814,
+                  816,
+                  818,
+                  823,
+                  825,
+                  827,
+                  830,
+                  832
+                ]
+              },
+              "panel_correct_call_indices": []
+            },
+            {
+              "round": 3,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "10827/9620": 1,
+                  "1200/23": 1,
+                  "24000/401": 1,
+                  "6000/89": 1,
+                  "72000/23": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  833,
+                  836,
+                  837,
+                  838,
+                  839
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "481/540",
+                "votes": {
+                  "481/540": 5,
+                  "400/401": 1,
+                  "10827/9620": 1,
+                  "263/27": 1,
+                  "1200/23": 4,
+                  "24000/401": 1,
+                  "125/2": 1,
+                  "32400/481": 2,
+                  "6000/89": 1,
+                  "81": 1,
+                  "72000/23": 2
+                },
+                "eligible": 20,
+                "candidate_call_indices": [
+                  95,
+                  96,
+                  97,
+                  98,
+                  99,
+                  807,
+                  809,
+                  814,
+                  816,
+                  818,
+                  823,
+                  825,
+                  827,
+                  830,
+                  832,
+                  833,
+                  836,
+                  837,
+                  838,
+                  839
+                ]
+              },
+              "panel_correct_call_indices": []
+            },
+            {
+              "round": 4,
+              "complete_panel": false,
+              "panel_count": 4,
+              "panel_vote": {
+                "answer": "481/540",
+                "votes": {
+                  "481/540": 3,
+                  "160000/160801": 1
+                },
+                "eligible": 4,
+                "candidate_call_indices": [
+                  840,
+                  841,
+                  842,
+                  843
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "481/540",
+                "votes": {
+                  "481/540": 8,
+                  "160000/160801": 1,
+                  "400/401": 1,
+                  "10827/9620": 1,
+                  "263/27": 1,
+                  "1200/23": 4,
+                  "24000/401": 1,
+                  "125/2": 1,
+                  "32400/481": 2,
+                  "6000/89": 1,
+                  "81": 1,
+                  "72000/23": 2
+                },
+                "eligible": 24,
+                "candidate_call_indices": [
+                  95,
+                  96,
+                  97,
+                  98,
+                  99,
+                  807,
+                  809,
+                  814,
+                  816,
+                  818,
+                  823,
+                  825,
+                  827,
+                  830,
+                  832,
+                  833,
+                  836,
+                  837,
+                  838,
+                  839,
+                  840,
+                  841,
+                  842,
+                  843
+                ]
+              },
+              "panel_correct_call_indices": []
+            }
+          ]
+        }
+      },
+      "source_excerpts": [
+        {
+          "call_index": 95,
+          "question_id": "full-v1-units-development-05",
+          "round": 0,
+          "agent_id": 0,
+          "arm": "shared",
+          "answer_journal_line": 96,
+          "expression": "(60 / (60 + 9/60))",
+          "computed_fraction": "400/401",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "To find the average speed over the entire elapsed time, including the pause, we need to calculate the total distance traveled and the total time taken. The total distance is 60 km. The total time includes the travel time and the pause time. We first need to convert the pause time from minutes to hours.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 97,
+          "question_id": "full-v1-units-development-05",
+          "round": 0,
+          "agent_id": 2,
+          "arm": "shared",
+          "answer_journal_line": 98,
+          "expression": "(60 / 81) + (9/60)",
+          "computed_fraction": "481/540",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "To find the average speed, first calculate the total time taken, including the pause. Then, use the formula: average speed = total distance / total time. The pause time needs to be converted to hours.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 98,
+          "question_id": "full-v1-units-development-05",
+          "round": 0,
+          "agent_id": 3,
+          "arm": "shared",
+          "answer_journal_line": 99,
+          "expression": "(60 / 81) + (9/60)",
+          "computed_fraction": "481/540",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "To find the average speed for the entire time, including the pause, we need to calculate the total distance covered and the total time taken. The total distance is 60 km. The time taken for the journey is 60 km / 81 km/h, and the pause time is 9 minutes. We need to convert the pause time to hours to get the total time in hours. The average speed is then total distance / total time.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 99,
+          "question_id": "full-v1-units-development-05",
+          "round": 0,
+          "agent_id": 4,
+          "arm": "shared",
+          "answer_journal_line": 100,
+          "expression": "(60 / ((60 + 9) / 60))",
+          "computed_fraction": "1200/23",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "To find the average speed over the entire elapsed time, including the pause, we need to calculate the total distance traveled and the total time taken. We can then divide the total distance by the total time to get the average speed. The time taken for the journey is not given, so we will use the formula: average speed = total distance / total time.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 806,
+          "question_id": "full-v1-units-development-05",
+          "round": 1,
+          "agent_id": 0,
+          "arm": "self_revision",
+          "answer_journal_line": 807,
+          "expression": "(60 / (60/81 + 9/60))",
+          "computed_fraction": "32400/481",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The average speed can be calculated by dividing the total distance by the total time. We have already calculated the total distance as 60 km. Now, we need to convert the pause time from minutes to hours and add it to the travel time. The pause time in hours is 9/60. The travel time in hours is 60/81. So, the total time is 60/81 + 9/60. We can then calculate the average speed by dividing 60 by this total time.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 808,
+          "question_id": "full-v1-units-development-05",
+          "round": 1,
+          "agent_id": 0,
+          "arm": "communication",
+          "answer_journal_line": 809,
+          "expression": "(60 / ((60 + 9)/60))",
+          "computed_fraction": "1200/23",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The correct approach to find the average speed over the entire elapsed time, including the pause, is to calculate the total distance traveled and the total time taken. The total distance is 60 km. The total time includes the travel time and the pause time. We first need to convert the pause time from minutes to hours. Then, we can calculate the average speed by dividing the total distance by the total time.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 809,
+          "question_id": "full-v1-units-development-05",
+          "round": 1,
+          "agent_id": 1,
+          "arm": "independent",
+          "answer_journal_line": 810,
+          "expression": "(60 / ((60/81) + (9/60)))",
+          "computed_fraction": "32400/481",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "To find the average speed, we need to calculate the total distance traveled and the total time taken. The traveller covers 60 km and pauses for 9 minutes. We need to convert the pause time to hours and add it to the travel time to find the total time.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 812,
+          "question_id": "full-v1-units-development-05",
+          "round": 1,
+          "agent_id": 2,
+          "arm": "communication",
+          "answer_journal_line": 813,
+          "expression": "(60 / 81) + (9/60)",
+          "computed_fraction": "481/540",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "To find the average speed, first calculate the total time taken, including the pause. Then, use the formula: average speed = total distance / total time. The pause time needs to be converted to hours. The correct expression is the sum of the time spent moving and the time spent pausing, which is (60 / 81) + (9/60).",
+          "calculator_error": null
+        },
+        {
+          "call_index": 817,
+          "question_id": "full-v1-units-development-05",
+          "round": 1,
+          "agent_id": 3,
+          "arm": "communication",
+          "answer_journal_line": 818,
+          "expression": "(60 / ((60 + 9)/60))",
+          "computed_fraction": "1200/23",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "To find the average speed over the entire elapsed time, including the pause, we need to calculate the total distance covered and the total time taken. The total distance is 60 km. We convert the pause time to hours and add it to the travel time to get the total time. Then, we can calculate the average speed by dividing the total distance by the total time.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 818,
+          "question_id": "full-v1-units-development-05",
+          "round": 1,
+          "agent_id": 4,
+          "arm": "independent",
+          "answer_journal_line": 819,
+          "expression": "(60 / ((60 / 81) + (9 / 60)))",
+          "computed_fraction": "32400/481",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "To find the average speed over the entire elapsed time, including the pause, we need to calculate the total distance covered and the total time taken. The traveller covers 60 km at a speed of 81 km/h, and then pauses for 9 minutes. We need to convert the pause time to hours and add it to the travel time to find the total time taken. The average speed can then be calculated by dividing the total distance by the total time.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 819,
+          "question_id": "full-v1-units-development-05",
+          "round": 1,
+          "agent_id": 4,
+          "arm": "communication",
+          "answer_journal_line": 820,
+          "expression": "(60 / ((60 + 9)/60))",
+          "computed_fraction": "1200/23",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The correct expression to find the average speed over the entire elapsed time, including the pause, is by first calculating the total time taken, which includes the travel time and the pause time. We convert the pause time from minutes to hours and then calculate the average speed using the formula: average speed = total distance / total time.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 822,
+          "question_id": "full-v1-units-development-05",
+          "round": 2,
+          "agent_id": 0,
+          "arm": "self_revision",
+          "answer_journal_line": 823,
+          "expression": "(60 / ((60/81) + (9/60)))",
+          "computed_fraction": "32400/481",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "To find the average speed, we first need to calculate the total time, which includes the travel time and the pause time. The total time is the sum of the travel time (60/81 hours) and the pause time (9/60 hours). Then, we can calculate the average speed by dividing the total distance (60 km) by this total time.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 829,
+          "question_id": "full-v1-units-development-05",
+          "round": 2,
+          "agent_id": 3,
+          "arm": "self_revision",
+          "answer_journal_line": 830,
+          "expression": "(60 / ((60/81) + (9/60)))",
+          "computed_fraction": "32400/481",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The average speed for the entire time, including the pause, can be found by dividing the total distance by the total time. The total distance is 60 km. The time taken for the journey is 60 km / 81 km/h. The pause time needs to be converted to hours and added to the journey time. The average speed is then total distance / total time.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 834,
+          "question_id": "full-v1-units-development-05",
+          "round": 3,
+          "agent_id": 0,
+          "arm": "self_revision",
+          "answer_journal_line": 835,
+          "expression": "(60 / ((60/81) + (9/60)))",
+          "computed_fraction": "32400/481",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "To find the average speed, we need to calculate the total time by adding the travel time and the pause time. The average speed is then the total distance divided by this total time. Since the pause time is given in minutes, we should convert it to hours for consistency. The travel time is calculated as 60 km / 81 km/h, and the pause time is 9 minutes / 60 = 0.15 hours. The total time is the sum of these two, which is (60/81) + 0.15. Finally, we can calculate the average speed by dividing the total distance (60 km) by this total time.",
+          "calculator_error": null
+        }
+      ]
+    },
+    {
+      "question_id": "full-v1-units-development-02",
+      "family": "units",
+      "group_id": "full-v1-units-two_inflows_and_drain",
+      "original_question": "An empty 128-litre tank has two constant inflows of 10 and 7 litres/minute and a simultaneous drain of 2 litres/minute. How many minutes until full?",
+      "gold_fraction": "128/15",
+      "purpose": "correct_candidate_present_but_wrong_consensus_all_arms",
+      "qualitative_interpretation": "Requested units are minutes; 128/(10+7-2)=128/15 is already in minutes. The executable wrong expression128/15*60 gives512. Gold is present in every pool but wrong512 wins9/12/9 votes in communication/self/independent respectively. This is formulation/unit-conversion error plus voting failure, not an arithmetic engine failure. Selfcall696 has a numerically correct expression but its prose describes an inappropriate differential equation; output correctness does not certify explanation quality.",
+      "shared_initial": {
+        "answer": "512",
+        "votes": {
+          "225/32": 1,
+          "128/15": 1,
+          "512": 3
+        },
+        "eligible": 5,
+        "candidate_call_indices": [
+          80,
+          81,
+          82,
+          83,
+          84
+        ],
+        "correct": false
+      },
+      "branches": {
+        "communication": {
+          "budget_pool": {
+            "answer": "512",
+            "votes": {
+              "225/32": 1,
+              "128/15": 1,
+              "7680/17": 1,
+              "512": 9
+            },
+            "eligible": 12,
+            "candidate_call_indices": [
+              80,
+              81,
+              82,
+              83,
+              84,
+              691,
+              693,
+              695,
+              700,
+              702,
+              704,
+              709
+            ]
+          },
+          "correct": false,
+          "new_calls": 7,
+          "pool_correct_call_indices": [
+            82
+          ],
+          "new_correct_call_indices": [],
+          "first_panel_correct": false,
+          "latest_complete_panel_correct": false,
+          "panel_trajectories": [
+            {
+              "round": 1,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": "512",
+                "votes": {
+                  "512": 5
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  691,
+                  693,
+                  695,
+                  700,
+                  702
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "512",
+                "votes": {
+                  "225/32": 1,
+                  "128/15": 1,
+                  "512": 8
+                },
+                "eligible": 10,
+                "candidate_call_indices": [
+                  80,
+                  81,
+                  82,
+                  83,
+                  84,
+                  691,
+                  693,
+                  695,
+                  700,
+                  702
+                ]
+              },
+              "panel_correct_call_indices": []
+            },
+            {
+              "round": 2,
+              "complete_panel": false,
+              "panel_count": 2,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "7680/17": 1,
+                  "512": 1
+                },
+                "eligible": 2,
+                "candidate_call_indices": [
+                  704,
+                  709
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "512",
+                "votes": {
+                  "225/32": 1,
+                  "128/15": 1,
+                  "7680/17": 1,
+                  "512": 9
+                },
+                "eligible": 12,
+                "candidate_call_indices": [
+                  80,
+                  81,
+                  82,
+                  83,
+                  84,
+                  691,
+                  693,
+                  695,
+                  700,
+                  702,
+                  704,
+                  709
+                ]
+              },
+              "panel_correct_call_indices": []
+            }
+          ]
+        },
+        "self_revision": {
+          "budget_pool": {
+            "answer": "512",
+            "votes": {
+              "225/32": 1,
+              "128/15": 3,
+              "128": 1,
+              "512": 12
+            },
+            "eligible": 17,
+            "candidate_call_indices": [
+              80,
+              81,
+              82,
+              83,
+              84,
+              689,
+              694,
+              696,
+              698,
+              703,
+              705,
+              707,
+              711,
+              712,
+              714,
+              717,
+              718
+            ]
+          },
+          "correct": false,
+          "new_calls": 12,
+          "pool_correct_call_indices": [
+            82,
+            696,
+            714
+          ],
+          "new_correct_call_indices": [
+            696,
+            714
+          ],
+          "first_panel_correct": false,
+          "latest_complete_panel_correct": false,
+          "panel_trajectories": [
+            {
+              "round": 1,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": "512",
+                "votes": {
+                  "128/15": 1,
+                  "512": 4
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  689,
+                  694,
+                  696,
+                  698,
+                  703
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "512",
+                "votes": {
+                  "225/32": 1,
+                  "128/15": 2,
+                  "512": 7
+                },
+                "eligible": 10,
+                "candidate_call_indices": [
+                  80,
+                  81,
+                  82,
+                  83,
+                  84,
+                  689,
+                  694,
+                  696,
+                  698,
+                  703
+                ]
+              },
+              "panel_correct_call_indices": [
+                696
+              ]
+            },
+            {
+              "round": 2,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": "512",
+                "votes": {
+                  "128/15": 1,
+                  "128": 1,
+                  "512": 3
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  705,
+                  707,
+                  711,
+                  712,
+                  714
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "512",
+                "votes": {
+                  "225/32": 1,
+                  "128/15": 3,
+                  "128": 1,
+                  "512": 10
+                },
+                "eligible": 15,
+                "candidate_call_indices": [
+                  80,
+                  81,
+                  82,
+                  83,
+                  84,
+                  689,
+                  694,
+                  696,
+                  698,
+                  703,
+                  705,
+                  707,
+                  711,
+                  712,
+                  714
+                ]
+              },
+              "panel_correct_call_indices": [
+                714
+              ]
+            },
+            {
+              "round": 3,
+              "complete_panel": false,
+              "panel_count": 2,
+              "panel_vote": {
+                "answer": "512",
+                "votes": {
+                  "512": 2
+                },
+                "eligible": 2,
+                "candidate_call_indices": [
+                  717,
+                  718
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "512",
+                "votes": {
+                  "225/32": 1,
+                  "128/15": 3,
+                  "128": 1,
+                  "512": 12
+                },
+                "eligible": 17,
+                "candidate_call_indices": [
+                  80,
+                  81,
+                  82,
+                  83,
+                  84,
+                  689,
+                  694,
+                  696,
+                  698,
+                  703,
+                  705,
+                  707,
+                  711,
+                  712,
+                  714,
+                  717,
+                  718
+                ]
+              },
+              "panel_correct_call_indices": []
+            }
+          ]
+        },
+        "independent": {
+          "budget_pool": {
+            "answer": "512",
+            "votes": {
+              "-977/15": 1,
+              "-74/105": 1,
+              "171/80": 1,
+              "7783/3600": 1,
+              "225/32": 2,
+              "130/17": 1,
+              "42/5": 1,
+              "128/15": 6,
+              "128": 1,
+              "512": 9,
+              "772": 1,
+              "68760/13": 1
+            },
+            "eligible": 26,
+            "candidate_call_indices": [
+              80,
+              81,
+              82,
+              83,
+              84,
+              690,
+              692,
+              697,
+              699,
+              701,
+              706,
+              708,
+              710,
+              713,
+              715,
+              716,
+              719,
+              720,
+              721,
+              722,
+              723,
+              724,
+              725,
+              726,
+              727,
+              728
+            ]
+          },
+          "correct": false,
+          "new_calls": 21,
+          "pool_correct_call_indices": [
+            82,
+            713,
+            719,
+            720,
+            724,
+            726
+          ],
+          "new_correct_call_indices": [
+            713,
+            719,
+            720,
+            724,
+            726
+          ],
+          "first_panel_correct": false,
+          "latest_complete_panel_correct": true,
+          "panel_trajectories": [
+            {
+              "round": 1,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "-977/15": 1,
+                  "171/80": 1,
+                  "42/5": 1,
+                  "512": 1,
+                  "68760/13": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  690,
+                  692,
+                  697,
+                  699,
+                  701
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "512",
+                "votes": {
+                  "-977/15": 1,
+                  "171/80": 1,
+                  "225/32": 1,
+                  "42/5": 1,
+                  "128/15": 1,
+                  "512": 4,
+                  "68760/13": 1
+                },
+                "eligible": 10,
+                "candidate_call_indices": [
+                  80,
+                  81,
+                  82,
+                  83,
+                  84,
+                  690,
+                  692,
+                  697,
+                  699,
+                  701
+                ]
+              },
+              "panel_correct_call_indices": []
+            },
+            {
+              "round": 2,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": "512",
+                "votes": {
+                  "128/15": 1,
+                  "512": 3,
+                  "772": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  706,
+                  708,
+                  710,
+                  713,
+                  715
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "512",
+                "votes": {
+                  "-977/15": 1,
+                  "171/80": 1,
+                  "225/32": 1,
+                  "42/5": 1,
+                  "128/15": 2,
+                  "512": 7,
+                  "772": 1,
+                  "68760/13": 1
+                },
+                "eligible": 15,
+                "candidate_call_indices": [
+                  80,
+                  81,
+                  82,
+                  83,
+                  84,
+                  690,
+                  692,
+                  697,
+                  699,
+                  701,
+                  706,
+                  708,
+                  710,
+                  713,
+                  715
+                ]
+              },
+              "panel_correct_call_indices": [
+                713
+              ]
+            },
+            {
+              "round": 3,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "130/17": 1,
+                  "128/15": 2,
+                  "512": 2
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  716,
+                  719,
+                  720,
+                  721,
+                  722
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "512",
+                "votes": {
+                  "-977/15": 1,
+                  "171/80": 1,
+                  "225/32": 1,
+                  "130/17": 1,
+                  "42/5": 1,
+                  "128/15": 4,
+                  "512": 9,
+                  "772": 1,
+                  "68760/13": 1
+                },
+                "eligible": 20,
+                "candidate_call_indices": [
+                  80,
+                  81,
+                  82,
+                  83,
+                  84,
+                  690,
+                  692,
+                  697,
+                  699,
+                  701,
+                  706,
+                  708,
+                  710,
+                  713,
+                  715,
+                  716,
+                  719,
+                  720,
+                  721,
+                  722
+                ]
+              },
+              "panel_correct_call_indices": [
+                719,
+                720
+              ]
+            },
+            {
+              "round": 4,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": "128/15",
+                "votes": {
+                  "7783/3600": 1,
+                  "225/32": 1,
+                  "128/15": 2,
+                  "128": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  723,
+                  724,
+                  725,
+                  726,
+                  727
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "512",
+                "votes": {
+                  "-977/15": 1,
+                  "171/80": 1,
+                  "7783/3600": 1,
+                  "225/32": 2,
+                  "130/17": 1,
+                  "42/5": 1,
+                  "128/15": 6,
+                  "128": 1,
+                  "512": 9,
+                  "772": 1,
+                  "68760/13": 1
+                },
+                "eligible": 25,
+                "candidate_call_indices": [
+                  80,
+                  81,
+                  82,
+                  83,
+                  84,
+                  690,
+                  692,
+                  697,
+                  699,
+                  701,
+                  706,
+                  708,
+                  710,
+                  713,
+                  715,
+                  716,
+                  719,
+                  720,
+                  721,
+                  722,
+                  723,
+                  724,
+                  725,
+                  726,
+                  727
+                ]
+              },
+              "panel_correct_call_indices": [
+                724,
+                726
+              ]
+            },
+            {
+              "round": 5,
+              "complete_panel": false,
+              "panel_count": 1,
+              "panel_vote": {
+                "answer": "-74/105",
+                "votes": {
+                  "-74/105": 1
+                },
+                "eligible": 1,
+                "candidate_call_indices": [
+                  728
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "512",
+                "votes": {
+                  "-977/15": 1,
+                  "-74/105": 1,
+                  "171/80": 1,
+                  "7783/3600": 1,
+                  "225/32": 2,
+                  "130/17": 1,
+                  "42/5": 1,
+                  "128/15": 6,
+                  "128": 1,
+                  "512": 9,
+                  "772": 1,
+                  "68760/13": 1
+                },
+                "eligible": 26,
+                "candidate_call_indices": [
+                  80,
+                  81,
+                  82,
+                  83,
+                  84,
+                  690,
+                  692,
+                  697,
+                  699,
+                  701,
+                  706,
+                  708,
+                  710,
+                  713,
+                  715,
+                  716,
+                  719,
+                  720,
+                  721,
+                  722,
+                  723,
+                  724,
+                  725,
+                  726,
+                  727,
+                  728
+                ]
+              },
+              "panel_correct_call_indices": []
+            }
+          ]
+        }
+      },
+      "source_excerpts": [
+        {
+          "call_index": 80,
+          "question_id": "full-v1-units-development-02",
+          "round": 0,
+          "agent_id": 0,
+          "arm": "shared",
+          "answer_journal_line": 81,
+          "expression": "15/128*60",
+          "computed_fraction": "225/32",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "Let t be the time in minutes until the tank is full. The rate of change of the tank's volume is the difference between the inflow rates and the drain rate. We can model this using the equation: 10 + 7 - 2 = 128*t. Simplifying, we get 15 = 128*t.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 81,
+          "question_id": "full-v1-units-development-02",
+          "round": 0,
+          "agent_id": 1,
+          "arm": "shared",
+          "answer_journal_line": 82,
+          "expression": "(128 / 15) * 60",
+          "computed_fraction": "512",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "Set up an equation representing the rate of change in the tank's volume: 10 + 7 - 2 = 15 litres/minute. Then, divide the tank's capacity (128 litres) by the combined inflow rate (15 litres/minute) to find the time until full.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 82,
+          "question_id": "full-v1-units-development-02",
+          "round": 0,
+          "agent_id": 2,
+          "arm": "shared",
+          "answer_journal_line": 83,
+          "expression": "128 / (10 + 7 - 2)",
+          "computed_fraction": "128/15",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "Set up a differential equation to model the rate of change of the tank's volume. Let V(t) be the volume at time t. The inflows and outflow are modeled by the equation dV/dt = (10 + 7 - 2)V(t). To find when the tank is full, set V(t) = 128 and solve for t.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 83,
+          "question_id": "full-v1-units-development-02",
+          "round": 0,
+          "agent_id": 3,
+          "arm": "shared",
+          "answer_journal_line": 84,
+          "expression": "(128 / 15) * 60",
+          "computed_fraction": "512",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "Inflows and drain rates are given in litres/minute. The tank's capacity is 128 litres. The total inflow rate is 10 + 7 = 17 litres/minute. The drain rate is 2 litres/minute. The net inflow rate is 17 - 2 = 15 litres/minute. Time until full can be calculated by dividing the tank's capacity by the net inflow rate.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 84,
+          "question_id": "full-v1-units-development-02",
+          "round": 0,
+          "agent_id": 4,
+          "arm": "shared",
+          "answer_journal_line": 85,
+          "expression": "128/15*60",
+          "computed_fraction": "512",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The tank's inflow rate is 10 + 7 = 17 litres/minute. The drain rate is 2 litres/minute. The net inflow rate is 17 - 2 = 15 litres/minute. The time to fill the tank can be calculated using the formula time = volume / rate. In this case, time = 128 litres / 15 litres/minute.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 689,
+          "question_id": "full-v1-units-development-02",
+          "round": 1,
+          "agent_id": 0,
+          "arm": "self_revision",
+          "answer_journal_line": 690,
+          "expression": "128/15*60",
+          "computed_fraction": "512",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "To find the time until the tank is full, we can use the equation from the previous round. First, we solve for t: 15 = 128*t. Then, we divide both sides by 128 to get t = 15/128. Since the rates are given in litres/minute, we need to multiply by 60 to convert minutes to litres. However, this would directly give us the total volume, not time. We need to reconsider our approach as we initially used the wrong equation. Let's use the correct equation: (10 + 7 - 2)*t = 128. This simplifies to 15*t = 128. Solving for t, we get t = 128/15. Finally, we convert minutes to litres by multiplying by 60: t = (128/15)*60.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 696,
+          "question_id": "full-v1-units-development-02",
+          "round": 1,
+          "agent_id": 2,
+          "arm": "self_revision",
+          "answer_journal_line": 697,
+          "expression": "128 / (10 + 7 - 2)",
+          "computed_fraction": "128/15",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The setup is a differential equation dV/dt = (10 + 7 - 2)V(t) to model the tank's volume change over time. To find when the tank is full, set V(t) = 128 and solve for t.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 713,
+          "question_id": "full-v1-units-development-02",
+          "round": 2,
+          "agent_id": 3,
+          "arm": "independent",
+          "answer_journal_line": 714,
+          "expression": "128 / (17 - 2)",
+          "computed_fraction": "128/15",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "Tank volume = 128 litres. Inflows = 10 + 7 = 17 litres/minute. Drain = 2 litres/minute. The net inflow rate is 17 - 2 = 15 litres/minute. Time = volume / net inflow rate.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 714,
+          "question_id": "full-v1-units-development-02",
+          "round": 2,
+          "agent_id": 4,
+          "arm": "self_revision",
+          "answer_journal_line": 715,
+          "expression": "128/15*60/60",
+          "computed_fraction": "128/15",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The tank's inflow rate is 10 + 7 = 17 litres/minute. The drain rate is 2 litres/minute. The net inflow rate is 17 - 2 = 15 litres/minute. The time to fill the tank can be calculated using the formula time = volume / rate. In this case, time = 128 litres / 15 litres/minute, which equals 60 minutes.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 719,
+          "question_id": "full-v1-units-development-02",
+          "round": 3,
+          "agent_id": 1,
+          "arm": "independent",
+          "answer_journal_line": 720,
+          "expression": "128/15",
+          "computed_fraction": "128/15",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "Let's denote time in minutes as t. The tank's initial volume is 0 litres. The inflow rates are 10 and 7 litres/minute, and the drain rate is 2 litres/minute. We can set up an equation to represent the situation: 10t + 7t - 2t = 128. Solving for t, we get 15t = 128, t = 128/15.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 724,
+          "question_id": "full-v1-units-development-02",
+          "round": 4,
+          "agent_id": 1,
+          "arm": "independent",
+          "answer_journal_line": 725,
+          "expression": "(128 / (10 + 7 - 2))",
+          "computed_fraction": "128/15",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "To find the time until the tank is full, we need to calculate the net inflow rate and then divide the tank's capacity by this rate. The net inflow rate is the sum of the inflow rates minus the drain rate.",
+          "calculator_error": null
+        }
+      ]
+    },
+    {
+      "question_id": "full-v1-reasoning-development-05",
+      "family": "reasoning",
+      "group_id": "full-v1-reasoning-one_of_each",
+      "original_question": "An urn contains 6 red and 3 blue balls and 2 green balls. Draw 3 balls uniformly in order without replacement. What is the probability that the three drawn balls include exactly one ball of each color?",
+      "gold_fraction": "12/55",
+      "purpose": "prose_expression_mismatch_and_unselected_correct_minority",
+      "qualitative_interpretation": "The one-of-each probability is6*3*2 / C(11,3)=12/55. Communicationcall246 states36/165=12/55 in prose, yet outputs(6*3*2)/(11*10*9), missing3! and evaluating to2/55. Wrong2/55 gains5 pool votes; a correct36/165 response atcall257 remains a minority1. Fresh sampling repeats missing-permutation-factor2/55 seven times; it never delivers gold in this pool.",
+      "shared_initial": {
+        "answer": null,
+        "votes": {
+          "1/27225": 1,
+          "9/13310": 1,
+          "2/55": 1,
+          "3/5": 1
+        },
+        "eligible": 4,
+        "candidate_call_indices": [
+          20,
+          21,
+          22,
+          23,
+          24
+        ],
+        "correct": false
+      },
+      "branches": {
+        "communication": {
+          "budget_pool": {
+            "answer": "2/55",
+            "votes": {
+              "1/27225": 1,
+              "9/13310": 1,
+              "2/55": 5,
+              "12/55": 1,
+              "3/5": 2
+            },
+            "eligible": 10,
+            "candidate_call_indices": [
+              20,
+              21,
+              22,
+              23,
+              24,
+              246,
+              248,
+              250,
+              255,
+              257,
+              259
+            ]
+          },
+          "correct": false,
+          "new_calls": 6,
+          "pool_correct_call_indices": [
+            257
+          ],
+          "new_correct_call_indices": [
+            257
+          ],
+          "first_panel_correct": false,
+          "latest_complete_panel_correct": false,
+          "panel_trajectories": [
+            {
+              "round": 1,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": "2/55",
+                "votes": {
+                  "2/55": 3,
+                  "12/55": 1,
+                  "3/5": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  246,
+                  248,
+                  250,
+                  255,
+                  257
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "2/55",
+                "votes": {
+                  "1/27225": 1,
+                  "9/13310": 1,
+                  "2/55": 4,
+                  "12/55": 1,
+                  "3/5": 2
+                },
+                "eligible": 9,
+                "candidate_call_indices": [
+                  20,
+                  21,
+                  22,
+                  23,
+                  24,
+                  246,
+                  248,
+                  250,
+                  255,
+                  257
+                ]
+              },
+              "panel_correct_call_indices": [
+                257
+              ]
+            },
+            {
+              "round": 2,
+              "complete_panel": false,
+              "panel_count": 1,
+              "panel_vote": {
+                "answer": "2/55",
+                "votes": {
+                  "2/55": 1
+                },
+                "eligible": 1,
+                "candidate_call_indices": [
+                  259
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "2/55",
+                "votes": {
+                  "1/27225": 1,
+                  "9/13310": 1,
+                  "2/55": 5,
+                  "12/55": 1,
+                  "3/5": 2
+                },
+                "eligible": 10,
+                "candidate_call_indices": [
+                  20,
+                  21,
+                  22,
+                  23,
+                  24,
+                  246,
+                  248,
+                  250,
+                  255,
+                  257,
+                  259
+                ]
+              },
+              "panel_correct_call_indices": []
+            }
+          ]
+        },
+        "self_revision": {
+          "budget_pool": {
+            "answer": null,
+            "votes": {
+              "1/27225": 1,
+              "9/13310": 2,
+              "4/3025": 2,
+              "2/55": 2,
+              "3/5": 2,
+              "81/121": 1
+            },
+            "eligible": 10,
+            "candidate_call_indices": [
+              20,
+              21,
+              22,
+              23,
+              24,
+              244,
+              249,
+              251,
+              253,
+              258,
+              260,
+              262,
+              265,
+              266,
+              268
+            ]
+          },
+          "correct": false,
+          "new_calls": 10,
+          "pool_correct_call_indices": [],
+          "new_correct_call_indices": [],
+          "first_panel_correct": false,
+          "latest_complete_panel_correct": false,
+          "panel_trajectories": [
+            {
+              "round": 1,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "4/3025": 1,
+                  "2/55": 1,
+                  "3/5": 1,
+                  "81/121": 1
+                },
+                "eligible": 4,
+                "candidate_call_indices": [
+                  244,
+                  249,
+                  251,
+                  253,
+                  258
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": null,
+                "votes": {
+                  "1/27225": 1,
+                  "9/13310": 1,
+                  "4/3025": 1,
+                  "2/55": 2,
+                  "3/5": 2,
+                  "81/121": 1
+                },
+                "eligible": 8,
+                "candidate_call_indices": [
+                  20,
+                  21,
+                  22,
+                  23,
+                  24,
+                  244,
+                  249,
+                  251,
+                  253,
+                  258
+                ]
+              },
+              "panel_correct_call_indices": []
+            },
+            {
+              "round": 2,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "9/13310": 1,
+                  "4/3025": 1
+                },
+                "eligible": 2,
+                "candidate_call_indices": [
+                  260,
+                  262,
+                  265,
+                  266,
+                  268
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": null,
+                "votes": {
+                  "1/27225": 1,
+                  "9/13310": 2,
+                  "4/3025": 2,
+                  "2/55": 2,
+                  "3/5": 2,
+                  "81/121": 1
+                },
+                "eligible": 10,
+                "candidate_call_indices": [
+                  20,
+                  21,
+                  22,
+                  23,
+                  24,
+                  244,
+                  249,
+                  251,
+                  253,
+                  258,
+                  260,
+                  262,
+                  265,
+                  266,
+                  268
+                ]
+              },
+              "panel_correct_call_indices": []
+            }
+          ]
+        },
+        "independent": {
+          "budget_pool": {
+            "answer": "2/55",
+            "votes": {
+              "1/27225": 1,
+              "3/40898": 1,
+              "9/13310": 1,
+              "1/165": 1,
+              "1/132": 1,
+              "2/165": 1,
+              "3/143": 1,
+              "2/55": 7,
+              "3/5": 1
+            },
+            "eligible": 15,
+            "candidate_call_indices": [
+              20,
+              21,
+              22,
+              23,
+              24,
+              245,
+              247,
+              252,
+              254,
+              256,
+              261,
+              263,
+              264,
+              267,
+              269,
+              270,
+              271,
+              272,
+              273,
+              274,
+              275,
+              276
+            ]
+          },
+          "correct": false,
+          "new_calls": 17,
+          "pool_correct_call_indices": [],
+          "new_correct_call_indices": [],
+          "first_panel_correct": false,
+          "latest_complete_panel_correct": false,
+          "panel_trajectories": [
+            {
+              "round": 1,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": "2/55",
+                "votes": {
+                  "1/165": 1,
+                  "2/165": 1,
+                  "2/55": 2
+                },
+                "eligible": 4,
+                "candidate_call_indices": [
+                  245,
+                  247,
+                  252,
+                  254,
+                  256
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "2/55",
+                "votes": {
+                  "1/27225": 1,
+                  "9/13310": 1,
+                  "1/165": 1,
+                  "2/165": 1,
+                  "2/55": 3,
+                  "3/5": 1
+                },
+                "eligible": 8,
+                "candidate_call_indices": [
+                  20,
+                  21,
+                  22,
+                  23,
+                  24,
+                  245,
+                  247,
+                  252,
+                  254,
+                  256
+                ]
+              },
+              "panel_correct_call_indices": []
+            },
+            {
+              "round": 2,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": "2/55",
+                "votes": {
+                  "3/40898": 1,
+                  "3/143": 1,
+                  "2/55": 2
+                },
+                "eligible": 4,
+                "candidate_call_indices": [
+                  261,
+                  263,
+                  264,
+                  267,
+                  269
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "2/55",
+                "votes": {
+                  "1/27225": 1,
+                  "3/40898": 1,
+                  "9/13310": 1,
+                  "1/165": 1,
+                  "2/165": 1,
+                  "3/143": 1,
+                  "2/55": 5,
+                  "3/5": 1
+                },
+                "eligible": 12,
+                "candidate_call_indices": [
+                  20,
+                  21,
+                  22,
+                  23,
+                  24,
+                  245,
+                  247,
+                  252,
+                  254,
+                  256,
+                  261,
+                  263,
+                  264,
+                  267,
+                  269
+                ]
+              },
+              "panel_correct_call_indices": []
+            },
+            {
+              "round": 3,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "1/132": 1,
+                  "2/55": 1
+                },
+                "eligible": 2,
+                "candidate_call_indices": [
+                  270,
+                  271,
+                  272,
+                  273,
+                  274
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "2/55",
+                "votes": {
+                  "1/27225": 1,
+                  "3/40898": 1,
+                  "9/13310": 1,
+                  "1/165": 1,
+                  "1/132": 1,
+                  "2/165": 1,
+                  "3/143": 1,
+                  "2/55": 6,
+                  "3/5": 1
+                },
+                "eligible": 14,
+                "candidate_call_indices": [
+                  20,
+                  21,
+                  22,
+                  23,
+                  24,
+                  245,
+                  247,
+                  252,
+                  254,
+                  256,
+                  261,
+                  263,
+                  264,
+                  267,
+                  269,
+                  270,
+                  271,
+                  272,
+                  273,
+                  274
+                ]
+              },
+              "panel_correct_call_indices": []
+            },
+            {
+              "round": 4,
+              "complete_panel": false,
+              "panel_count": 2,
+              "panel_vote": {
+                "answer": "2/55",
+                "votes": {
+                  "2/55": 1
+                },
+                "eligible": 1,
+                "candidate_call_indices": [
+                  275,
+                  276
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "2/55",
+                "votes": {
+                  "1/27225": 1,
+                  "3/40898": 1,
+                  "9/13310": 1,
+                  "1/165": 1,
+                  "1/132": 1,
+                  "2/165": 1,
+                  "3/143": 1,
+                  "2/55": 7,
+                  "3/5": 1
+                },
+                "eligible": 15,
+                "candidate_call_indices": [
+                  20,
+                  21,
+                  22,
+                  23,
+                  24,
+                  245,
+                  247,
+                  252,
+                  254,
+                  256,
+                  261,
+                  263,
+                  264,
+                  267,
+                  269,
+                  270,
+                  271,
+                  272,
+                  273,
+                  274,
+                  275,
+                  276
+                ]
+              },
+              "panel_correct_call_indices": []
+            }
+          ]
+        }
+      },
+      "source_excerpts": [
+        {
+          "call_index": 21,
+          "question_id": "full-v1-reasoning-development-05",
+          "round": 0,
+          "agent_id": 1,
+          "arm": "shared",
+          "answer_journal_line": 22,
+          "expression": "(6*3*2)/(11*10*9)",
+          "computed_fraction": "2/55",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "To find the probability, we need to calculate the total number of ways to draw 3 balls from 11 and the number of ways to draw exactly one ball of each color. The total number of ways to draw 3 balls from 11 is 11C3 = 165. The number of ways to draw exactly one ball of each color is 6C1 * 3C1 * 2C1 = 36. Therefore, the probability is 36/165 = 4/17.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 22,
+          "question_id": "full-v1-reasoning-development-05",
+          "round": 0,
+          "agent_id": 2,
+          "arm": "shared",
+          "answer_journal_line": 23,
+          "expression": "(11*10*9)/(6*5*4)*(3*2*1)*(2*1)*(6*5*4)/(6*5*4)",
+          "computed_fraction": "99",
+          "eligible": false,
+          "status": "probability_out_of_range",
+          "explanation": "The setup involves drawing 3 balls out of 11 (6 red, 3 blue, and 2 green) without replacement. We want to find the probability of getting exactly one ball of each color. This can be achieved by calculating the total number of ways to draw 3 balls out of 11 and then finding the number of favorable outcomes where each color is represented.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 245,
+          "question_id": "full-v1-reasoning-development-05",
+          "round": 1,
+          "agent_id": 0,
+          "arm": "independent",
+          "answer_journal_line": 246,
+          "expression": "(6/11) * (3/10) * (2/9)",
+          "computed_fraction": "2/55",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "To find the probability, we need to calculate the total number of ways to draw 3 balls from the urn and the number of favorable outcomes where we have exactly one ball of each color. The total number of ways to draw 3 balls from 11 balls is 11C3. The number of favorable outcomes can be calculated using the formula for combinations: 6C1 * 3C1 * 2C1. Then, we can divide the number of favorable outcomes by the total number of possible outcomes to get the probability.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 246,
+          "question_id": "full-v1-reasoning-development-05",
+          "round": 1,
+          "agent_id": 0,
+          "arm": "communication",
+          "answer_journal_line": 247,
+          "expression": "(6*3*2)/(11*10*9)",
+          "computed_fraction": "2/55",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "To calculate the probability of drawing exactly one ball of each color, we need to find the number of favorable outcomes (3 balls of different colors) and divide it by the total number of possible outcomes (drawing 3 balls from 11). The number of favorable outcomes is the product of the number of ways to choose one red, one blue, and one green ball, which is 6C1 * 3C1 * 2C1 = 36. The total number of possible outcomes is the number of ways to draw 3 balls from 11, which is 11C3 = 165. Therefore, the probability is 36/165 = 12/55.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 248,
+          "question_id": "full-v1-reasoning-development-05",
+          "round": 1,
+          "agent_id": 1,
+          "arm": "communication",
+          "answer_journal_line": 249,
+          "expression": "(6*3*2)/(11*10*9)",
+          "computed_fraction": "2/55",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "We need to find the probability of drawing exactly one ball of each color from an urn containing 6 red, 3 blue, and 2 green balls. The total number of ways to draw 3 balls out of 11 is 11C3. The number of ways to draw exactly one ball of each color is 6C1 * 3C1 * 2C1. We can calculate the probability by dividing the number of favorable outcomes by the total number of possible outcomes.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 251,
+          "question_id": "full-v1-reasoning-development-05",
+          "round": 1,
+          "agent_id": 2,
+          "arm": "self_revision",
+          "answer_journal_line": 252,
+          "expression": "(11*10*9)/(6*5*4)*(3*2*1)*(2*1)*(6*5*4)/(6*5*4)",
+          "computed_fraction": "99",
+          "eligible": false,
+          "status": "probability_out_of_range",
+          "explanation": "To find the probability of drawing exactly one ball of each color, we first calculate the total number of ways to draw 3 balls out of 11 without replacement. Then, we find the number of favorable outcomes where each color is represented. This can be achieved by multiplying the number of ways to choose one red ball, one blue ball, and one green ball: (6*3*2) / (11*10*9). The expression calculates the probability as: (11*10*9)/(6*5*4)*(3*2*1)*(2*1)*(6*5*4)/(6*5*4). After simplification, we get the probability fraction.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 255,
+          "question_id": "full-v1-reasoning-development-05",
+          "round": 1,
+          "agent_id": 3,
+          "arm": "communication",
+          "answer_journal_line": 256,
+          "expression": "(6*3*2)/(11*10*9)",
+          "computed_fraction": "2/55",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The probability of drawing exactly one ball of each color from an urn containing 6 red, 3 blue, and 2 green balls, drawn 3 balls uniformly in order without replacement, can be found by calculating the total number of ways to draw 3 balls out of 11 and the number of ways to choose one ball of each color. We multiply these two numbers together and divide by the total number of ways to draw 3 balls. The correct expression is (6*3*2)/(11*10*9)",
+          "calculator_error": null
+        },
+        {
+          "call_index": 257,
+          "question_id": "full-v1-reasoning-development-05",
+          "round": 1,
+          "agent_id": 4,
+          "arm": "communication",
+          "answer_journal_line": 258,
+          "expression": "36/165",
+          "computed_fraction": "12/55",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The correct setup involves drawing 3 balls out of 11 (6 red, 3 blue, and 2 green) without replacement. The number of ways to draw exactly one ball of each color is 6C1 * 3C1 * 2C1 = 36. The total number of ways to draw 3 balls out of 11 is 11C3 = 165. Therefore, the probability is 36/165.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 259,
+          "question_id": "full-v1-reasoning-development-05",
+          "round": 2,
+          "agent_id": 0,
+          "arm": "communication",
+          "answer_journal_line": 260,
+          "expression": "(6*3*2)/(11*10*9)",
+          "computed_fraction": "2/55",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "To calculate the probability of drawing exactly one ball of each color, we need to find the number of favorable outcomes (3 balls of different colors) and divide it by the total number of possible outcomes (drawing 3 balls from 11). The correct setup involves drawing 3 balls out of 11 (6 red, 3 blue, and 2 green) without replacement.",
+          "calculator_error": null
+        }
+      ]
+    },
+    {
+      "question_id": "full-v1-units-development-03",
+      "family": "units",
+      "group_id": "full-v1-units-two_inflows_and_drain",
+      "original_question": "An empty 293-litre tank has two constant inflows of 10 and 10 litres/minute and a simultaneous drain of 2 litres/minute. How many minutes until full?",
+      "gold_fraction": "293/18",
+      "purpose": "all_arms_recover_a_correct_initial_minority",
+      "qualitative_interpretation": "Initialagent2 has293/(20-2), gold293/18, butR0collectiveabstains. All three arms accumulate enough correct copies to deliver gold:4/5/8 pool votes. This is a positive example of selection/reinforcement of an available correct candidate; it does not show communication-specific superiority.",
+      "shared_initial": {
+        "answer": null,
+        "votes": {
+          "-54300": 1,
+          "-885/2": 1,
+          "271/18": 1,
+          "293/18": 1,
+          "58600": 1
+        },
+        "eligible": 5,
+        "candidate_call_indices": [
+          85,
+          86,
+          87,
+          88,
+          89
+        ],
+        "correct": false
+      },
+      "branches": {
+        "communication": {
+          "budget_pool": {
+            "answer": "293/18",
+            "votes": {
+              "-54300": 2,
+              "-885/2": 1,
+              "271/18": 1,
+              "293/18": 4,
+              "58600": 3
+            },
+            "eligible": 11,
+            "candidate_call_indices": [
+              85,
+              86,
+              87,
+              88,
+              89,
+              730,
+              732,
+              737,
+              739,
+              741,
+              746
+            ]
+          },
+          "correct": true,
+          "new_calls": 6,
+          "pool_correct_call_indices": [
+            87,
+            730,
+            737,
+            746
+          ],
+          "new_correct_call_indices": [
+            730,
+            737,
+            746
+          ],
+          "first_panel_correct": false,
+          "latest_complete_panel_correct": false,
+          "panel_trajectories": [
+            {
+              "round": 1,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "-54300": 1,
+                  "293/18": 2,
+                  "58600": 2
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  730,
+                  732,
+                  737,
+                  739,
+                  741
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": null,
+                "votes": {
+                  "-54300": 2,
+                  "-885/2": 1,
+                  "271/18": 1,
+                  "293/18": 3,
+                  "58600": 3
+                },
+                "eligible": 10,
+                "candidate_call_indices": [
+                  85,
+                  86,
+                  87,
+                  88,
+                  89,
+                  730,
+                  732,
+                  737,
+                  739,
+                  741
+                ]
+              },
+              "panel_correct_call_indices": [
+                730,
+                737
+              ]
+            },
+            {
+              "round": 2,
+              "complete_panel": false,
+              "panel_count": 1,
+              "panel_vote": {
+                "answer": "293/18",
+                "votes": {
+                  "293/18": 1
+                },
+                "eligible": 1,
+                "candidate_call_indices": [
+                  746
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "293/18",
+                "votes": {
+                  "-54300": 2,
+                  "-885/2": 1,
+                  "271/18": 1,
+                  "293/18": 4,
+                  "58600": 3
+                },
+                "eligible": 11,
+                "candidate_call_indices": [
+                  85,
+                  86,
+                  87,
+                  88,
+                  89,
+                  730,
+                  732,
+                  737,
+                  739,
+                  741,
+                  746
+                ]
+              },
+              "panel_correct_call_indices": [
+                746
+              ]
+            }
+          ]
+        },
+        "self_revision": {
+          "budget_pool": {
+            "answer": "293/18",
+            "votes": {
+              "-54300": 1,
+              "-25665": 2,
+              "-885/2": 1,
+              "91/20": 1,
+              "271/18": 1,
+              "293/18": 5,
+              "2930/3": 2,
+              "58600": 4
+            },
+            "eligible": 17,
+            "candidate_call_indices": [
+              85,
+              86,
+              87,
+              88,
+              89,
+              731,
+              733,
+              735,
+              740,
+              742,
+              744,
+              748,
+              749,
+              751,
+              754,
+              755,
+              757
+            ]
+          },
+          "correct": true,
+          "new_calls": 12,
+          "pool_correct_call_indices": [
+            87,
+            735,
+            740,
+            749,
+            751
+          ],
+          "new_correct_call_indices": [
+            735,
+            740,
+            749,
+            751
+          ],
+          "first_panel_correct": true,
+          "latest_complete_panel_correct": true,
+          "panel_trajectories": [
+            {
+              "round": 1,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": "293/18",
+                "votes": {
+                  "-25665": 1,
+                  "293/18": 2,
+                  "2930/3": 1,
+                  "58600": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  731,
+                  733,
+                  735,
+                  740,
+                  742
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "293/18",
+                "votes": {
+                  "-54300": 1,
+                  "-25665": 1,
+                  "-885/2": 1,
+                  "271/18": 1,
+                  "293/18": 3,
+                  "2930/3": 1,
+                  "58600": 2
+                },
+                "eligible": 10,
+                "candidate_call_indices": [
+                  85,
+                  86,
+                  87,
+                  88,
+                  89,
+                  731,
+                  733,
+                  735,
+                  740,
+                  742
+                ]
+              },
+              "panel_correct_call_indices": [
+                735,
+                740
+              ]
+            },
+            {
+              "round": 2,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": "293/18",
+                "votes": {
+                  "-25665": 1,
+                  "293/18": 2,
+                  "2930/3": 1,
+                  "58600": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  744,
+                  748,
+                  749,
+                  751,
+                  754
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "293/18",
+                "votes": {
+                  "-54300": 1,
+                  "-25665": 2,
+                  "-885/2": 1,
+                  "271/18": 1,
+                  "293/18": 5,
+                  "2930/3": 2,
+                  "58600": 3
+                },
+                "eligible": 15,
+                "candidate_call_indices": [
+                  85,
+                  86,
+                  87,
+                  88,
+                  89,
+                  731,
+                  733,
+                  735,
+                  740,
+                  742,
+                  744,
+                  748,
+                  749,
+                  751,
+                  754
+                ]
+              },
+              "panel_correct_call_indices": [
+                749,
+                751
+              ]
+            },
+            {
+              "round": 3,
+              "complete_panel": false,
+              "panel_count": 2,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "91/20": 1,
+                  "58600": 1
+                },
+                "eligible": 2,
+                "candidate_call_indices": [
+                  755,
+                  757
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "293/18",
+                "votes": {
+                  "-54300": 1,
+                  "-25665": 2,
+                  "-885/2": 1,
+                  "91/20": 1,
+                  "271/18": 1,
+                  "293/18": 5,
+                  "2930/3": 2,
+                  "58600": 4
+                },
+                "eligible": 17,
+                "candidate_call_indices": [
+                  85,
+                  86,
+                  87,
+                  88,
+                  89,
+                  731,
+                  733,
+                  735,
+                  740,
+                  742,
+                  744,
+                  748,
+                  749,
+                  751,
+                  754,
+                  755,
+                  757
+                ]
+              },
+              "panel_correct_call_indices": []
+            }
+          ]
+        },
+        "independent": {
+          "budget_pool": {
+            "answer": "293/18",
+            "votes": {
+              "-54300": 1,
+              "-787": 1,
+              "-885/2": 1,
+              "293/1080": 1,
+              "271/18": 1,
+              "410/27": 1,
+              "8790/541": 1,
+              "293/18": 8,
+              "313/18": 1,
+              "2637/50": 1,
+              "1491/10": 1,
+              "216": 1,
+              "2933/10": 1,
+              "3513/10": 1,
+              "2930/3": 3,
+              "52260": 1,
+              "58600": 1
+            },
+            "eligible": 26,
+            "candidate_call_indices": [
+              85,
+              86,
+              87,
+              88,
+              89,
+              729,
+              734,
+              736,
+              738,
+              743,
+              745,
+              747,
+              750,
+              752,
+              753,
+              756,
+              758,
+              759,
+              760,
+              761,
+              762,
+              763,
+              764,
+              765,
+              766,
+              767
+            ]
+          },
+          "correct": true,
+          "new_calls": 21,
+          "pool_correct_call_indices": [
+            87,
+            738,
+            747,
+            752,
+            760,
+            761,
+            764,
+            767
+          ],
+          "new_correct_call_indices": [
+            738,
+            747,
+            752,
+            760,
+            761,
+            764,
+            767
+          ],
+          "first_panel_correct": false,
+          "latest_complete_panel_correct": false,
+          "panel_trajectories": [
+            {
+              "round": 1,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "8790/541": 1,
+                  "293/18": 1,
+                  "313/18": 1,
+                  "2933/10": 1,
+                  "3513/10": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  729,
+                  734,
+                  736,
+                  738,
+                  743
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "293/18",
+                "votes": {
+                  "-54300": 1,
+                  "-885/2": 1,
+                  "271/18": 1,
+                  "8790/541": 1,
+                  "293/18": 2,
+                  "313/18": 1,
+                  "2933/10": 1,
+                  "3513/10": 1,
+                  "58600": 1
+                },
+                "eligible": 10,
+                "candidate_call_indices": [
+                  85,
+                  86,
+                  87,
+                  88,
+                  89,
+                  729,
+                  734,
+                  736,
+                  738,
+                  743
+                ]
+              },
+              "panel_correct_call_indices": [
+                738
+              ]
+            },
+            {
+              "round": 2,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": "293/18",
+                "votes": {
+                  "-787": 1,
+                  "293/18": 2,
+                  "1491/10": 1,
+                  "2930/3": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  745,
+                  747,
+                  750,
+                  752,
+                  753
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "293/18",
+                "votes": {
+                  "-54300": 1,
+                  "-787": 1,
+                  "-885/2": 1,
+                  "271/18": 1,
+                  "8790/541": 1,
+                  "293/18": 4,
+                  "313/18": 1,
+                  "1491/10": 1,
+                  "2933/10": 1,
+                  "3513/10": 1,
+                  "2930/3": 1,
+                  "58600": 1
+                },
+                "eligible": 15,
+                "candidate_call_indices": [
+                  85,
+                  86,
+                  87,
+                  88,
+                  89,
+                  729,
+                  734,
+                  736,
+                  738,
+                  743,
+                  745,
+                  747,
+                  750,
+                  752,
+                  753
+                ]
+              },
+              "panel_correct_call_indices": [
+                747,
+                752
+              ]
+            },
+            {
+              "round": 3,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": "293/18",
+                "votes": {
+                  "410/27": 1,
+                  "293/18": 2,
+                  "2930/3": 1,
+                  "52260": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  756,
+                  758,
+                  759,
+                  760,
+                  761
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "293/18",
+                "votes": {
+                  "-54300": 1,
+                  "-787": 1,
+                  "-885/2": 1,
+                  "271/18": 1,
+                  "410/27": 1,
+                  "8790/541": 1,
+                  "293/18": 6,
+                  "313/18": 1,
+                  "1491/10": 1,
+                  "2933/10": 1,
+                  "3513/10": 1,
+                  "2930/3": 2,
+                  "52260": 1,
+                  "58600": 1
+                },
+                "eligible": 20,
+                "candidate_call_indices": [
+                  85,
+                  86,
+                  87,
+                  88,
+                  89,
+                  729,
+                  734,
+                  736,
+                  738,
+                  743,
+                  745,
+                  747,
+                  750,
+                  752,
+                  753,
+                  756,
+                  758,
+                  759,
+                  760,
+                  761
+                ]
+              },
+              "panel_correct_call_indices": [
+                760,
+                761
+              ]
+            },
+            {
+              "round": 4,
+              "complete_panel": true,
+              "panel_count": 5,
+              "panel_vote": {
+                "answer": null,
+                "votes": {
+                  "293/1080": 1,
+                  "293/18": 1,
+                  "2637/50": 1,
+                  "216": 1,
+                  "2930/3": 1
+                },
+                "eligible": 5,
+                "candidate_call_indices": [
+                  762,
+                  763,
+                  764,
+                  765,
+                  766
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "293/18",
+                "votes": {
+                  "-54300": 1,
+                  "-787": 1,
+                  "-885/2": 1,
+                  "293/1080": 1,
+                  "271/18": 1,
+                  "410/27": 1,
+                  "8790/541": 1,
+                  "293/18": 7,
+                  "313/18": 1,
+                  "2637/50": 1,
+                  "1491/10": 1,
+                  "216": 1,
+                  "2933/10": 1,
+                  "3513/10": 1,
+                  "2930/3": 3,
+                  "52260": 1,
+                  "58600": 1
+                },
+                "eligible": 25,
+                "candidate_call_indices": [
+                  85,
+                  86,
+                  87,
+                  88,
+                  89,
+                  729,
+                  734,
+                  736,
+                  738,
+                  743,
+                  745,
+                  747,
+                  750,
+                  752,
+                  753,
+                  756,
+                  758,
+                  759,
+                  760,
+                  761,
+                  762,
+                  763,
+                  764,
+                  765,
+                  766
+                ]
+              },
+              "panel_correct_call_indices": [
+                764
+              ]
+            },
+            {
+              "round": 5,
+              "complete_panel": false,
+              "panel_count": 1,
+              "panel_vote": {
+                "answer": "293/18",
+                "votes": {
+                  "293/18": 1
+                },
+                "eligible": 1,
+                "candidate_call_indices": [
+                  767
+                ]
+              },
+              "cumulative_pool_vote": {
+                "answer": "293/18",
+                "votes": {
+                  "-54300": 1,
+                  "-787": 1,
+                  "-885/2": 1,
+                  "293/1080": 1,
+                  "271/18": 1,
+                  "410/27": 1,
+                  "8790/541": 1,
+                  "293/18": 8,
+                  "313/18": 1,
+                  "2637/50": 1,
+                  "1491/10": 1,
+                  "216": 1,
+                  "2933/10": 1,
+                  "3513/10": 1,
+                  "2930/3": 3,
+                  "52260": 1,
+                  "58600": 1
+                },
+                "eligible": 26,
+                "candidate_call_indices": [
+                  85,
+                  86,
+                  87,
+                  88,
+                  89,
+                  729,
+                  734,
+                  736,
+                  738,
+                  743,
+                  745,
+                  747,
+                  750,
+                  752,
+                  753,
+                  756,
+                  758,
+                  759,
+                  760,
+                  761,
+                  762,
+                  763,
+                  764,
+                  765,
+                  766,
+                  767
+                ]
+              },
+              "panel_correct_call_indices": [
+                767
+              ]
+            }
+          ]
+        }
+      },
+      "source_excerpts": [
+        {
+          "call_index": 85,
+          "question_id": "full-v1-units-development-03",
+          "round": 0,
+          "agent_id": 0,
+          "arm": "shared",
+          "answer_journal_line": 86,
+          "expression": "(293 - 10*60 - 10*60 + 10 + 10 + 2)*1/2",
+          "computed_fraction": "-885/2",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The tank's volume changes over time due to inflows and outflows. The rate of change of the tank's volume is the difference between the inflow and outflow rates. Once the tank is full, the time it takes to fill can be calculated.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 87,
+          "question_id": "full-v1-units-development-03",
+          "round": 0,
+          "agent_id": 2,
+          "arm": "shared",
+          "answer_journal_line": 88,
+          "expression": "293 / (20 - 2)",
+          "computed_fraction": "293/18",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The tank's inflow rate is 10 + 10 = 20 litres/minute, and the outflow rate is 2 litres/minute. The total effective inflow rate is 20 - 2 = 18 litres/minute. To find the time until full, we can divide the tank's capacity (293 litres) by the effective inflow rate (18 litres/minute).",
+          "calculator_error": null
+        },
+        {
+          "call_index": 730,
+          "question_id": "full-v1-units-development-03",
+          "round": 1,
+          "agent_id": 0,
+          "arm": "communication",
+          "answer_journal_line": 731,
+          "expression": "293 / (20 - 2)",
+          "computed_fraction": "293/18",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The tank's initial volume is 0 litres. The total inflow rate is 20 litres/minute, while the drain rate is 2 litres/minute. The net inflow rate is 20 - 2 = 18 litres/minute. To find the time until full, we can divide the tank's capacity (293 litres) by the net inflow rate (18 litres/minute).",
+          "calculator_error": null
+        },
+        {
+          "call_index": 735,
+          "question_id": "full-v1-units-development-03",
+          "round": 1,
+          "agent_id": 2,
+          "arm": "self_revision",
+          "answer_journal_line": 736,
+          "expression": "293 / 18",
+          "computed_fraction": "293/18",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The tank will be full when the inflow equals the capacity. We need to find the time it takes for the inflow to equal 293 litres. The inflow rate is 18 litres/minute. We can set up the equation 18t = 293 and solve for t, where t is the time in minutes.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 737,
+          "question_id": "full-v1-units-development-03",
+          "round": 1,
+          "agent_id": 2,
+          "arm": "communication",
+          "answer_journal_line": 738,
+          "expression": "293 / 18",
+          "computed_fraction": "293/18",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The tank's inflow rate is 10 + 10 = 20 litres/minute, and the outflow rate is 2 litres/minute. The total effective inflow rate is 20 - 2 = 18 litres/minute. To find the time until full, we can divide the tank's capacity (293 litres) by the effective inflow rate (18 litres/minute).",
+          "calculator_error": null
+        },
+        {
+          "call_index": 738,
+          "question_id": "full-v1-units-development-03",
+          "round": 1,
+          "agent_id": 3,
+          "arm": "independent",
+          "answer_journal_line": 739,
+          "expression": "(293 / 18) * 1",
+          "computed_fraction": "293/18",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The tank's capacity is 293 litres, and water is being added at a rate of 20 litres/minute and drained at a rate of 2 litres/minute. The net inflow rate is 18 litres/minute. To find the time until full, we can divide the tank's capacity by the net inflow rate.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 740,
+          "question_id": "full-v1-units-development-03",
+          "round": 1,
+          "agent_id": 3,
+          "arm": "self_revision",
+          "answer_journal_line": 741,
+          "expression": "293 / (10 + 10 - 2)",
+          "computed_fraction": "293/18",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The tank's volume at any time t can be found by the equation V(t) = V0 + (Inflow1 + Inflow2 - Drain) * t. We need to find when V(t) = 293, so we set up the equation 293 = 0 + (10 + 10 - 2) * t and solve for t.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 746,
+          "question_id": "full-v1-units-development-03",
+          "round": 2,
+          "agent_id": 0,
+          "arm": "communication",
+          "answer_journal_line": 747,
+          "expression": "293 / 18",
+          "computed_fraction": "293/18",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The tank's initial volume is 0 litres. The total inflow rate is 20 litres/minute, while the drain rate is 2 litres/minute. The net inflow rate is 20 - 2 = 18 litres/minute. To find the time until full, we can divide the tank's capacity (293 litres) by the net inflow rate (18 litres/minute).",
+          "calculator_error": null
+        },
+        {
+          "call_index": 747,
+          "question_id": "full-v1-units-development-03",
+          "round": 2,
+          "agent_id": 1,
+          "arm": "independent",
+          "answer_journal_line": 748,
+          "expression": "(293 / (10 + 10 - 2)) * 1",
+          "computed_fraction": "293/18",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "The tank's inflow rate is the sum of its two constant inflows, while the outflow rate is the drain rate. The tank's volume increases over time due to the inflow rate, and its volume decreases due to the outflow rate. The time until the tank is full is found by dividing the tank's volume by the net inflow rate.",
+          "calculator_error": null
+        },
+        {
+          "call_index": 754,
+          "question_id": "full-v1-units-development-03",
+          "round": 2,
+          "agent_id": 4,
+          "arm": "self_revision",
+          "answer_journal_line": 755,
+          "expression": "(293/18)*60",
+          "computed_fraction": "2930/3",
+          "eligible": true,
+          "status": "eligible",
+          "explanation": "We need to find when the tank's volume reaches 293 litres, considering the inflows and drain. The net rate of change of the volume is 18 litres/minute. We can use the formula V(t) = V0 + rt, where V0 is the initial volume (0 litres), and r is the net rate of change of the volume (18 litres/minute). We want to find when the tank's volume reaches 293 litres, so we set up the equation 293 = 0 + 18t. To solve for t, we can multiply both sides by 18 and then divide by 293, then multiply by 60 to convert minutes to hours, but since 293 is not divisible by 18 we get a fraction of t, so we should solve it by dividing 293 by 18 and then multiplying by 60.",
+          "calculator_error": null
+        }
+      ]
+    }
+  ]
+}

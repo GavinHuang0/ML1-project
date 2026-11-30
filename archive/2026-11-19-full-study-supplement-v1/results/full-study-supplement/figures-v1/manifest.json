@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "analysis_model_calls": 0,
+  "input_sha256": {
+    "D:\\ML1-project\\results\\full-study-supplement\\study-v2-v1\\summary.json": "1e7541b1a914e37cbb81b3a1e7199db109706389330187fa484772cd6bd235bf",
+    "D:\\ML1-project\\results\\full-study-supplement\\study-v2-v1\\manifest.json": "ed6b9c87e1de9a28f88c837620af1b222b9ffce97b586158bbd5800724d461ac",
+    "D:\\ML1-project\\experiments\\full_study_supplement\\figures.py": "db79d4aa6cb079ba92354f67be0dd1caef36a373f0dcec7cc273546bf59432aa"
+  },
+  "output_sha256": {
+    "pareto_frontiers.png": "43fb03d78d8f56670e741e9dddb0aa461168bb4c5673b6785fc54f110531d1df",
+    "penalty_sensitivity.png": "75cb03e133dacc9f1a4dbceb224152c3b13ac39eef75d69e2b44d2ac79cf3263",
+    "pareto_frontiers.svg": "998a4d9886f3cc058b8f8c876499ed5c641fb4587456a4136f6d4b4bfe1a155a",
+    "penalty_sensitivity.svg": "32338879ac2142a794a3181ef2447e429255e22cbd1a42db232488d7acff7e02"
+  },
+  "renderer": {
+    "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+    "matplotlib": "3.10.8"
+  },
+  "interpretation": "Posthoc supplementary observed points, original selection unchanged."
+}

@@ -1,0 +1,17 @@
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\small Peer communication and private revision}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14pt}
+\renewcommand{\headrulewidth}{0.2pt}
+\usepackage{placeins}
+\usepackage{etoolbox}
+\pretocmd{\section}{\FloatBarrier}{}{}
+\AtBeginEnvironment{longtable}{\small}
+\setlength{\emergencystretch}{3em}

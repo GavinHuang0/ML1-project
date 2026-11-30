@@ -1,0 +1,32 @@
+{
+  "command": "python -m tools.build_manuscript",
+  "input_sha256": {
+    "docs/assets/manuscript/manifest.json": "7b95bc6407a924a064d4a823409fc2e15dadcd0915968cf2c4f317e265a4eb86",
+    "docs/assets/manuscript/outcome_composition.png": "836c44e6177414d34029a0424c52a328126f22286ec7d748b09dad164d691075",
+    "docs/assets/manuscript/round_trajectories.png": "6f8fba605600cd2a28a1a8035e16b2bea00e06bb7eee0491be36fd3e9afe16d0",
+    "docs/assets/manuscript/token_budget_resources.png": "e370285b0b77083ad24bfe8fb12bf1fa7ee9450f1326e06410571fe337c6078b",
+    "docs/assets/manuscript/warm_accuracy_time.png": "0dfd0bef603fc46a68475174afc3b7330c39ad599ffdfda5c044ce0013d69590",
+    "docs/literature/LITERATURE_REVIEW_ENGLISH.md": "fddbb9db8d877fbb88e767b37f3095683b85b467728eebcba7744c132125b13e",
+    "docs/literature/REFERENCE_VERIFICATION.md": "d3dab77aa75adbaa41f0043b172dae6a860ee418ef01c152435d7e69b133ef92",
+    "docs/literature/additional_references.bib": "7f0a8644b8129d47faa0fcbef8458fd9010fc33f21dba516156f6451d0501d9f",
+    "docs/literature/references.bib": "a760645f35dc59a3abe3b5f2828a59cf62974ddc0814a7cb65b52ac93b2985c7",
+    "docs/manuscript/README.md": "ad04e0d2ca7ac7ebfb99df851cabaed87093e6af40bf2612d6f26902a7aa2b79",
+    "docs/manuscript/header.tex": "a2973774d12f8fdd47549e0f570c4e17edb37aa430831e7e4a85f99dfaa34d25",
+    "docs/manuscript/paper.lua": "6aa0c8bc208c30f61508eb4412059ec881ef6fac41e2069793226537efc6b19d",
+    "docs/manuscript/source.md": "f1bafa81a6b646bf87138df77b729881e5aa6df907b801d2e07df62c0deb93a8",
+    "tools/build_manuscript.py": "d65d884da830d2f108d0af84bdd0ccdb58c3a5c0a701cdab25b6dee532fd4eeb"
+  },
+  "model_calls": 0,
+  "output_sha256": {
+    "docs/MANUSCRIPT.md": "f66238b5b0de37833a93b2ec310ffd86d488ec4acba06ad769014f49773f5837",
+    "output/pdf/peer_communication_manuscript.pdf": "effb57fe9808f03e37f18142f42330b9fa77f5bccb6db5723149d178d265a439"
+  },
+  "purpose": "English manuscript document build; no new experiments or statistical tests",
+  "schema_version": 1,
+  "source_date_epoch": "1795996800",
+  "source_review_sha256": "b2a114664972c9d63368c3469d2c6c999f6fbef6fc3151e68f88679cdcb800ce",
+  "tools": {
+    "pandoc": "pandoc.EXE 3.4",
+    "pdflatex": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2024)"
+  }
+}

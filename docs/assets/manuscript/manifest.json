@@ -1,0 +1,54 @@
+{
+  "command": "python -m analysis.manuscript_figures.render",
+  "environment": {
+    "matplotlib": "3.10.7",
+    "numpy": "2.5.5",
+    "python": "3.12.14"
+  },
+  "figure_dimensions": {
+    "outcome_composition": {
+      "height_inches": 3.25,
+      "width_inches": 6.8
+    },
+    "round_trajectories": {
+      "height_inches": 3.25,
+      "width_inches": 6.8
+    },
+    "token_budget_resources": {
+      "height_inches": 3.0,
+      "width_inches": 6.8
+    },
+    "warm_accuracy_time": {
+      "height_inches": 3.45,
+      "width_inches": 6.8
+    }
+  },
+  "font_points": {
+    "axes_title": 11,
+    "default": 10,
+    "tick_legend_annotation_minimum": 9
+  },
+  "input_sha256": {
+    "analysis/manuscript_figures/README.md": "ba05157adef29752e4334c814fe166103b5076f25ba43597aef721d9d56a3895",
+    "analysis/manuscript_figures/render.py": "0d610f27056fcc8ed49cb8619d4263e19c281a4acd23c50d5807801c0d9e3875",
+    "docs/assets/project_report/figure_data.json": "c5d50d2f83d10d9aa210bb83346b47f143e640cef5937edb615fcd0924f9403b"
+  },
+  "model_calls": 0,
+  "output_sha256": {
+    "figure_data.json": "3a921ded669104c84476d823bd8523167958557d2ced4ba1e3b7063d8a9c1060",
+    "outcome_composition.png": "836c44e6177414d34029a0424c52a328126f22286ec7d748b09dad164d691075",
+    "outcome_composition.svg": "22aa575e6a21561409500e5591d288867927538fac4fe009766bcd065ca10565",
+    "round_trajectories.png": "6f8fba605600cd2a28a1a8035e16b2bea00e06bb7eee0491be36fd3e9afe16d0",
+    "round_trajectories.svg": "a550ada1855ee7c2eeec0456468a5d0352ec2dccdbb3ffc368872108dd87c786",
+    "token_budget_resources.png": "e370285b0b77083ad24bfe8fb12bf1fa7ee9450f1326e06410571fe337c6078b",
+    "token_budget_resources.svg": "70385e4710b981900b389d5a5ab6469fb08ecf7e6c9c89620ff7dba7a20ec3b1",
+    "warm_accuracy_time.png": "0dfd0bef603fc46a68475174afc3b7330c39ad599ffdfda5c044ce0013d69590",
+    "warm_accuracy_time.svg": "3d4529901de302a9396cd23a7c12d1d64a843fa4bea1ec718159b4a25e5e789c"
+  },
+  "png_dpi": 300,
+  "purpose": "Publication-sized descriptive figures from saved source-bound project-report data",
+  "schema_version": 1,
+  "svg_date": null,
+  "svg_hashsalt": "ml1-manuscript-figures-v1",
+  "width_inches": 6.8
+}

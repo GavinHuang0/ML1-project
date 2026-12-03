@@ -1,0 +1,60 @@
+{
+  "checked_at": "2026-12-03T01:39:34.403687+00:00",
+  "scope": "Independent metadata/report completeness cross-check; full canonical replay delegated to parent",
+  "status": "passed",
+  "manifest_status": "complete",
+  "finished_at_utc": "2026-12-02T23:44:56.796191+00:00",
+  "slots_completed": 72000,
+  "delivered_replies": 71999,
+  "terminal_operational_failures": 1,
+  "unknown_failed_attempt_costs": 8,
+  "warmups": 14,
+  "report_sha256": {
+    "plan.json": "cea9bf45fde2bd1f8a0bc50a00e094df129de3f40a64aa9c572be911b6ff65c9",
+    "amendment.json": "258d9e7a25a5c2066f58813cad4b36b69b0fb7d94542e3c9ed531841d588fd67",
+    "summary.json": "32f854b4dd471fa513cabd3d165c786ed20004786f670697af20b7b82b05fe5d",
+    "comparisons.csv": "b63657393f9f9f75554f28b8f1fb31c2098be79ffa0ac9e8374bf7dfd806ca15",
+    "per_question.csv": "abb502aee4c5bdfe8d5bd91c756285f840edac8d41e3813890486eb05b0cb3df"
+  },
+  "questions": 192,
+  "structural_groups": 96,
+  "panels": 3,
+  "arms": 3,
+  "round_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "voters": [
+    "accumulated",
+    "current_round"
+  ],
+  "comparison_rows": 54,
+  "per_question_rows": 31104,
+  "per_question_full_cartesian_coverage": true,
+  "terminal_failure": {
+    "call_index": 62655,
+    "panel_id": "panel-03",
+    "question_id": "three-arm-v1-algebra-11-02",
+    "round": 2,
+    "arm": "independent",
+    "agent_id": 0,
+    "seed": 1330573965,
+    "failure_attempt_ids": [
+      "imported-failure-1",
+      "imported-failure-2"
+    ]
+  },
+  "new_returned_request_start_records": 9344,
+  "new_live_failed_requests_after_amendment": 0,
+  "failure_raw_or_usage_fabricated": false,
+  "cost_accounting_complete": false,
+  "inference_calls_during_crosscheck": 0,
+  "material_mismatches": []
+}

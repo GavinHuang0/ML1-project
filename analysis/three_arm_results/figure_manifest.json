@@ -1,0 +1,25 @@
+{
+  "source": "results/three-arm-study/failure-aware-v3/summary.json",
+  "source_sha256": "32f854b4dd471fa513cabd3d165c786ed20004786f670697af20b7b82b05fe5d",
+  "renderer_sha256": "4508ed4413b678c4056c2c741ffcc44aaf56e5b89a6e41f6c4ff9021e03cd08d",
+  "matplotlib_version": "3.10.8",
+  "model_calls": 0,
+  "figures": [
+    {
+      "path": "analysis/three_arm_results/figures/round_curves.png",
+      "sha256": "69b3b707ba16c8a73a35f8ea605ec7aac8e1133973be5cc3b69c563c8d8c894b"
+    },
+    {
+      "path": "analysis/three_arm_results/figures/round_curves.svg",
+      "sha256": "862daf8af0bd16af959e9d3afb1dfd14baff484861058eaa5d6ca4d3dd864ebf"
+    },
+    {
+      "path": "analysis/three_arm_results/figures/decision_composition.png",
+      "sha256": "ac3b441180583ab16b335d3c2adfea104aa401f3a0cf1b659f332875645b556b"
+    },
+    {
+      "path": "analysis/three_arm_results/figures/decision_composition.svg",
+      "sha256": "0afc964980a90a3bffec65f672b8166428b008c32a74ace6bb32f288173413fc"
+    }
+  ]
+}

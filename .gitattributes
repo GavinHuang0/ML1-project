@@ -60,6 +60,8 @@ analysis/**/*.json -text whitespace=cr-at-eol
 # Keep generated report graphics and their integrity manifest byte-identical.
 docs/assets/project_report/** -text
 docs/assets/manuscript/** -text
+analysis/three_arm_results/saved/** -text
+analysis/three_arm_results/figures/** -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof
 docs/manuscript/build_manifest.json -text
 docs/manuscript/*.lua text eol=lf
 docs/manuscript/*.tex text eol=lf

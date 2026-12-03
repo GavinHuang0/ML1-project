@@ -1,0 +1,1506 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-12-03T01:58:59.040848+00:00",
+  "analysis_id": "three-arm-fixed-response-failure-sensitivity-v1",
+  "source_summary": "results/three-arm-study/failure-aware-v3/summary.json",
+  "source_per_question": "results/three-arm-study/failure-aware-v3/per_question.csv",
+  "scope": "Read-only post-study fixed-saved-response sensitivity. No hypothetical answer is imputed as observed; no model calls.",
+  "failure": {
+    "agent_id": 0,
+    "arm": "independent",
+    "call_index": 62655,
+    "error": "OllamaError: Ollama HTTP 500: {\"error\":\"prediction aborted, token repeat limit reached\"}",
+    "failure_attempt_ids": [
+      "imported-failure-1",
+      "imported-failure-2"
+    ],
+    "panel_id": "panel-03",
+    "question_id": "three-arm-v1-algebra-11-02",
+    "round": 2
+  },
+  "total_terminal_slots": 1,
+  "unreturned_failed_attempts": 8,
+  "all_failed_attempts_arm": "independent",
+  "primary_communication_minus_self_revision_unchanged": true,
+  "current_round_R8_all_arms_unchanged": true,
+  "accumulated_R8_all_arms_unchanged_under_any_single_extra_eligible_vote": true,
+  "R8_endpoint_accuracy_change_bound_pp": 0,
+  "generic_one_question_panel_accuracy_bound_pp": 0.1736111111111111,
+  "affected_accumulated_R8_votes": {
+    "-13": 1,
+    "-13/3": 5,
+    "-133/6": 1,
+    "-18": 1,
+    "-55/28": 1,
+    "-669/4": 1,
+    "-67/81": 2,
+    "0": 1,
+    "1/3": 1,
+    "121": 1,
+    "132": 1,
+    "176": 1,
+    "18": 1,
+    "19/40": 1,
+    "21/2": 1,
+    "228/13": 1,
+    "23/784": 1,
+    "28": 1,
+    "35/9": 1,
+    "41/3": 1,
+    "41/7": 1,
+    "43/2": 1,
+    "67/9": 1,
+    "7/9": 3,
+    "83": 1,
+    "883/14": 1,
+    "9": 1,
+    "95/81": 1,
+    "95/9": 1
+  },
+  "reason": "Correct -13/3 has five eligible accumulated votes; runner-up 7/9 has three. One additional vote cannot erase the unique plurality. The missing R2 candidate is outside current R8, and independent sampling does not feed previous candidates into later prompts. Other arms never receive independent-branch history.",
+  "conditional_qualifier": "All saved other responses are held fixed. This does not recover the unreturned response or claim the original fatal protocol could have completed without an operational amendment.",
+  "round_pool_sensitivity": [
+    {
+      "round": 0,
+      "voter": "current_round",
+      "observed_answer": null,
+      "observed_correct": false,
+      "gold_fraction": "-13/3",
+      "eligible_votes": 4,
+      "votes": {
+        "-55/28": 1,
+        "132": 1,
+        "41/3": 1,
+        "7/9": 1
+      },
+      "operational_failures_in_pool": 0,
+      "possible_correctness_with_one_missing_vote": [
+        false
+      ],
+      "endpoint_invariant": true,
+      "cases": [
+        {
+          "hypothetical_extra_vote": "outside this current pool",
+          "winner": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "round": 0,
+      "voter": "accumulated",
+      "observed_answer": null,
+      "observed_correct": false,
+      "gold_fraction": "-13/3",
+      "eligible_votes": 4,
+      "votes": {
+        "-55/28": 1,
+        "132": 1,
+        "41/3": 1,
+        "7/9": 1
+      },
+      "operational_failures_in_pool": 0,
+      "possible_correctness_with_one_missing_vote": [
+        false
+      ],
+      "endpoint_invariant": true,
+      "cases": [
+        {
+          "hypothetical_extra_vote": "outside this current pool",
+          "winner": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "voter": "current_round",
+      "observed_answer": null,
+      "observed_correct": false,
+      "gold_fraction": "-13/3",
+      "eligible_votes": 4,
+      "votes": {
+        "0": 1,
+        "21/2": 1,
+        "228/13": 1,
+        "7/9": 1
+      },
+      "operational_failures_in_pool": 0,
+      "possible_correctness_with_one_missing_vote": [
+        false
+      ],
+      "endpoint_invariant": true,
+      "cases": [
+        {
+          "hypothetical_extra_vote": "outside this current pool",
+          "winner": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "voter": "accumulated",
+      "observed_answer": "7/9",
+      "observed_correct": false,
+      "gold_fraction": "-13/3",
+      "eligible_votes": 8,
+      "votes": {
+        "-55/28": 1,
+        "0": 1,
+        "132": 1,
+        "21/2": 1,
+        "228/13": 1,
+        "41/3": 1,
+        "7/9": 2
+      },
+      "operational_failures_in_pool": 0,
+      "possible_correctness_with_one_missing_vote": [
+        false
+      ],
+      "endpoint_invariant": true,
+      "cases": [
+        {
+          "hypothetical_extra_vote": "outside this current pool",
+          "winner": "7/9",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "voter": "current_round",
+      "observed_answer": "-13/3",
+      "observed_correct": true,
+      "gold_fraction": "-13/3",
+      "eligible_votes": 4,
+      "votes": {
+        "-13/3": 2,
+        "-133/6": 1,
+        "41/7": 1
+      },
+      "operational_failures_in_pool": 1,
+      "possible_correctness_with_one_missing_vote": [
+        false,
+        true
+      ],
+      "endpoint_invariant": false,
+      "cases": [
+        {
+          "hypothetical_extra_vote": null,
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-13/3",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-133/6",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "41/7",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "<any previously unseen eligible value>",
+          "winner": "-13/3",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "voter": "accumulated",
+      "observed_answer": null,
+      "observed_correct": false,
+      "gold_fraction": "-13/3",
+      "eligible_votes": 12,
+      "votes": {
+        "-13/3": 2,
+        "-133/6": 1,
+        "-55/28": 1,
+        "0": 1,
+        "132": 1,
+        "21/2": 1,
+        "228/13": 1,
+        "41/3": 1,
+        "41/7": 1,
+        "7/9": 2
+      },
+      "operational_failures_in_pool": 1,
+      "possible_correctness_with_one_missing_vote": [
+        false,
+        true
+      ],
+      "endpoint_invariant": false,
+      "cases": [
+        {
+          "hypothetical_extra_vote": null,
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "-13/3",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-133/6",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "-55/28",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "0",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "132",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "21/2",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "228/13",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "41/3",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "41/7",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "7/9",
+          "winner": "7/9",
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "<any previously unseen eligible value>",
+          "winner": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "voter": "current_round",
+      "observed_answer": null,
+      "observed_correct": false,
+      "gold_fraction": "-13/3",
+      "eligible_votes": 4,
+      "votes": {
+        "28": 1,
+        "67/9": 1,
+        "83": 1,
+        "883/14": 1
+      },
+      "operational_failures_in_pool": 0,
+      "possible_correctness_with_one_missing_vote": [
+        false
+      ],
+      "endpoint_invariant": true,
+      "cases": [
+        {
+          "hypothetical_extra_vote": "outside this current pool",
+          "winner": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "voter": "accumulated",
+      "observed_answer": null,
+      "observed_correct": false,
+      "gold_fraction": "-13/3",
+      "eligible_votes": 16,
+      "votes": {
+        "-13/3": 2,
+        "-133/6": 1,
+        "-55/28": 1,
+        "0": 1,
+        "132": 1,
+        "21/2": 1,
+        "228/13": 1,
+        "28": 1,
+        "41/3": 1,
+        "41/7": 1,
+        "67/9": 1,
+        "7/9": 2,
+        "83": 1,
+        "883/14": 1
+      },
+      "operational_failures_in_pool": 1,
+      "possible_correctness_with_one_missing_vote": [
+        false,
+        true
+      ],
+      "endpoint_invariant": false,
+      "cases": [
+        {
+          "hypothetical_extra_vote": null,
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "-13/3",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-133/6",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "-55/28",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "0",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "132",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "21/2",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "228/13",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "28",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "41/3",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "41/7",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "67/9",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "7/9",
+          "winner": "7/9",
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "83",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "883/14",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "<any previously unseen eligible value>",
+          "winner": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "voter": "current_round",
+      "observed_answer": null,
+      "observed_correct": false,
+      "gold_fraction": "-13/3",
+      "eligible_votes": 4,
+      "votes": {
+        "-13/3": 1,
+        "-669/4": 1,
+        "176": 1,
+        "95/9": 1
+      },
+      "operational_failures_in_pool": 0,
+      "possible_correctness_with_one_missing_vote": [
+        false
+      ],
+      "endpoint_invariant": true,
+      "cases": [
+        {
+          "hypothetical_extra_vote": "outside this current pool",
+          "winner": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "voter": "accumulated",
+      "observed_answer": "-13/3",
+      "observed_correct": true,
+      "gold_fraction": "-13/3",
+      "eligible_votes": 20,
+      "votes": {
+        "-13/3": 3,
+        "-133/6": 1,
+        "-55/28": 1,
+        "-669/4": 1,
+        "0": 1,
+        "132": 1,
+        "176": 1,
+        "21/2": 1,
+        "228/13": 1,
+        "28": 1,
+        "41/3": 1,
+        "41/7": 1,
+        "67/9": 1,
+        "7/9": 2,
+        "83": 1,
+        "883/14": 1,
+        "95/9": 1
+      },
+      "operational_failures_in_pool": 1,
+      "possible_correctness_with_one_missing_vote": [
+        false,
+        true
+      ],
+      "endpoint_invariant": false,
+      "cases": [
+        {
+          "hypothetical_extra_vote": null,
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-13/3",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-133/6",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-55/28",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-669/4",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "0",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "132",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "176",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "21/2",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "228/13",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "28",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "41/3",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "41/7",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "67/9",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "7/9",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "83",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "883/14",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "95/9",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "<any previously unseen eligible value>",
+          "winner": "-13/3",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "voter": "current_round",
+      "observed_answer": null,
+      "observed_correct": false,
+      "gold_fraction": "-13/3",
+      "eligible_votes": 4,
+      "votes": {
+        "-13/3": 1,
+        "-18": 1,
+        "121": 1,
+        "7/9": 1
+      },
+      "operational_failures_in_pool": 0,
+      "possible_correctness_with_one_missing_vote": [
+        false
+      ],
+      "endpoint_invariant": true,
+      "cases": [
+        {
+          "hypothetical_extra_vote": "outside this current pool",
+          "winner": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "voter": "accumulated",
+      "observed_answer": "-13/3",
+      "observed_correct": true,
+      "gold_fraction": "-13/3",
+      "eligible_votes": 24,
+      "votes": {
+        "-13/3": 4,
+        "-133/6": 1,
+        "-18": 1,
+        "-55/28": 1,
+        "-669/4": 1,
+        "0": 1,
+        "121": 1,
+        "132": 1,
+        "176": 1,
+        "21/2": 1,
+        "228/13": 1,
+        "28": 1,
+        "41/3": 1,
+        "41/7": 1,
+        "67/9": 1,
+        "7/9": 3,
+        "83": 1,
+        "883/14": 1,
+        "95/9": 1
+      },
+      "operational_failures_in_pool": 1,
+      "possible_correctness_with_one_missing_vote": [
+        false,
+        true
+      ],
+      "endpoint_invariant": false,
+      "cases": [
+        {
+          "hypothetical_extra_vote": null,
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-13/3",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-133/6",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-18",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-55/28",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-669/4",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "0",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "121",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "132",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "176",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "21/2",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "228/13",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "28",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "41/3",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "41/7",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "67/9",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "7/9",
+          "winner": null,
+          "correct": false
+        },
+        {
+          "hypothetical_extra_vote": "83",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "883/14",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "95/9",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "<any previously unseen eligible value>",
+          "winner": "-13/3",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "voter": "current_round",
+      "observed_answer": null,
+      "observed_correct": false,
+      "gold_fraction": "-13/3",
+      "eligible_votes": 3,
+      "votes": {
+        "-13/3": 1,
+        "1/3": 1,
+        "35/9": 1
+      },
+      "operational_failures_in_pool": 0,
+      "possible_correctness_with_one_missing_vote": [
+        false
+      ],
+      "endpoint_invariant": true,
+      "cases": [
+        {
+          "hypothetical_extra_vote": "outside this current pool",
+          "winner": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "voter": "accumulated",
+      "observed_answer": "-13/3",
+      "observed_correct": true,
+      "gold_fraction": "-13/3",
+      "eligible_votes": 27,
+      "votes": {
+        "-13/3": 5,
+        "-133/6": 1,
+        "-18": 1,
+        "-55/28": 1,
+        "-669/4": 1,
+        "0": 1,
+        "1/3": 1,
+        "121": 1,
+        "132": 1,
+        "176": 1,
+        "21/2": 1,
+        "228/13": 1,
+        "28": 1,
+        "35/9": 1,
+        "41/3": 1,
+        "41/7": 1,
+        "67/9": 1,
+        "7/9": 3,
+        "83": 1,
+        "883/14": 1,
+        "95/9": 1
+      },
+      "operational_failures_in_pool": 1,
+      "possible_correctness_with_one_missing_vote": [
+        true
+      ],
+      "endpoint_invariant": true,
+      "cases": [
+        {
+          "hypothetical_extra_vote": null,
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-13/3",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-133/6",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-18",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-55/28",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-669/4",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "0",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "1/3",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "121",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "132",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "176",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "21/2",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "228/13",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "28",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "35/9",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "41/3",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "41/7",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "67/9",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "7/9",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "83",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "883/14",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "95/9",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "<any previously unseen eligible value>",
+          "winner": "-13/3",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "voter": "current_round",
+      "observed_answer": null,
+      "observed_correct": false,
+      "gold_fraction": "-13/3",
+      "eligible_votes": 5,
+      "votes": {
+        "-13": 1,
+        "-67/81": 1,
+        "18": 1,
+        "23/784": 1,
+        "9": 1
+      },
+      "operational_failures_in_pool": 0,
+      "possible_correctness_with_one_missing_vote": [
+        false
+      ],
+      "endpoint_invariant": true,
+      "cases": [
+        {
+          "hypothetical_extra_vote": "outside this current pool",
+          "winner": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "voter": "accumulated",
+      "observed_answer": "-13/3",
+      "observed_correct": true,
+      "gold_fraction": "-13/3",
+      "eligible_votes": 32,
+      "votes": {
+        "-13": 1,
+        "-13/3": 5,
+        "-133/6": 1,
+        "-18": 1,
+        "-55/28": 1,
+        "-669/4": 1,
+        "-67/81": 1,
+        "0": 1,
+        "1/3": 1,
+        "121": 1,
+        "132": 1,
+        "176": 1,
+        "18": 1,
+        "21/2": 1,
+        "228/13": 1,
+        "23/784": 1,
+        "28": 1,
+        "35/9": 1,
+        "41/3": 1,
+        "41/7": 1,
+        "67/9": 1,
+        "7/9": 3,
+        "83": 1,
+        "883/14": 1,
+        "9": 1,
+        "95/9": 1
+      },
+      "operational_failures_in_pool": 1,
+      "possible_correctness_with_one_missing_vote": [
+        true
+      ],
+      "endpoint_invariant": true,
+      "cases": [
+        {
+          "hypothetical_extra_vote": null,
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-13",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-13/3",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-133/6",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-18",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-55/28",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-669/4",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-67/81",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "0",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "1/3",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "121",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "132",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "176",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "18",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "21/2",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "228/13",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "23/784",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "28",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "35/9",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "41/3",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "41/7",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "67/9",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "7/9",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "83",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "883/14",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "9",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "95/9",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "<any previously unseen eligible value>",
+          "winner": "-13/3",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "voter": "current_round",
+      "observed_answer": null,
+      "observed_correct": false,
+      "gold_fraction": "-13/3",
+      "eligible_votes": 4,
+      "votes": {
+        "-67/81": 1,
+        "19/40": 1,
+        "43/2": 1,
+        "95/81": 1
+      },
+      "operational_failures_in_pool": 0,
+      "possible_correctness_with_one_missing_vote": [
+        false
+      ],
+      "endpoint_invariant": true,
+      "cases": [
+        {
+          "hypothetical_extra_vote": "outside this current pool",
+          "winner": null,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "round": 8,
+      "voter": "accumulated",
+      "observed_answer": "-13/3",
+      "observed_correct": true,
+      "gold_fraction": "-13/3",
+      "eligible_votes": 36,
+      "votes": {
+        "-13": 1,
+        "-13/3": 5,
+        "-133/6": 1,
+        "-18": 1,
+        "-55/28": 1,
+        "-669/4": 1,
+        "-67/81": 2,
+        "0": 1,
+        "1/3": 1,
+        "121": 1,
+        "132": 1,
+        "176": 1,
+        "18": 1,
+        "19/40": 1,
+        "21/2": 1,
+        "228/13": 1,
+        "23/784": 1,
+        "28": 1,
+        "35/9": 1,
+        "41/3": 1,
+        "41/7": 1,
+        "43/2": 1,
+        "67/9": 1,
+        "7/9": 3,
+        "83": 1,
+        "883/14": 1,
+        "9": 1,
+        "95/81": 1,
+        "95/9": 1
+      },
+      "operational_failures_in_pool": 1,
+      "possible_correctness_with_one_missing_vote": [
+        true
+      ],
+      "endpoint_invariant": true,
+      "cases": [
+        {
+          "hypothetical_extra_vote": null,
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-13",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-13/3",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-133/6",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-18",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-55/28",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-669/4",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "-67/81",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "0",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "1/3",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "121",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "132",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "176",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "18",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "19/40",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "21/2",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "228/13",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "23/784",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "28",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "35/9",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "41/3",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "41/7",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "43/2",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "67/9",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "7/9",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "83",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "883/14",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "9",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "95/81",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "95/9",
+          "winner": "-13/3",
+          "correct": true
+        },
+        {
+          "hypothetical_extra_vote": "<any previously unseen eligible value>",
+          "winner": "-13/3",
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "novelty_R8_descriptive_subgroups": [
+    {
+      "voter": "current_round",
+      "novelty_class": "distinct_dependency",
+      "structural_groups": 31,
+      "groups_by_family": {
+        "algebra": 13,
+        "units": 11,
+        "evidence": 3,
+        "reasoning": 4
+      },
+      "arms": {
+        "communication": {
+          "correct": 24,
+          "question_panel_outcomes": 186,
+          "accuracy": 0.12903225806451613
+        },
+        "self_revision": {
+          "correct": 30,
+          "question_panel_outcomes": 186,
+          "accuracy": 0.16129032258064516
+        },
+        "independent": {
+          "correct": 14,
+          "question_panel_outcomes": 186,
+          "accuracy": 0.07526881720430108
+        }
+      },
+      "communication_minus_self_revision_pp": -3.225806451612903
+    },
+    {
+      "voter": "current_round",
+      "novelty_class": "close_transfer",
+      "structural_groups": 65,
+      "groups_by_family": {
+        "algebra": 11,
+        "evidence": 21,
+        "units": 13,
+        "reasoning": 20
+      },
+      "arms": {
+        "communication": {
+          "correct": 46,
+          "question_panel_outcomes": 390,
+          "accuracy": 0.11794871794871795
+        },
+        "self_revision": {
+          "correct": 33,
+          "question_panel_outcomes": 390,
+          "accuracy": 0.08461538461538462
+        },
+        "independent": {
+          "correct": 33,
+          "question_panel_outcomes": 390,
+          "accuracy": 0.08461538461538462
+        }
+      },
+      "communication_minus_self_revision_pp": 3.3333333333333326
+    },
+    {
+      "voter": "accumulated",
+      "novelty_class": "distinct_dependency",
+      "structural_groups": 31,
+      "groups_by_family": {
+        "algebra": 13,
+        "units": 11,
+        "evidence": 3,
+        "reasoning": 4
+      },
+      "arms": {
+        "communication": {
+          "correct": 34,
+          "question_panel_outcomes": 186,
+          "accuracy": 0.1827956989247312
+        },
+        "self_revision": {
+          "correct": 51,
+          "question_panel_outcomes": 186,
+          "accuracy": 0.27419354838709675
+        },
+        "independent": {
+          "correct": 30,
+          "question_panel_outcomes": 186,
+          "accuracy": 0.16129032258064516
+        }
+      },
+      "communication_minus_self_revision_pp": -9.139784946236556
+    },
+    {
+      "voter": "accumulated",
+      "novelty_class": "close_transfer",
+      "structural_groups": 65,
+      "groups_by_family": {
+        "algebra": 11,
+        "evidence": 21,
+        "units": 13,
+        "reasoning": 20
+      },
+      "arms": {
+        "communication": {
+          "correct": 56,
+          "question_panel_outcomes": 390,
+          "accuracy": 0.14358974358974358
+        },
+        "self_revision": {
+          "correct": 61,
+          "question_panel_outcomes": 390,
+          "accuracy": 0.1564102564102564
+        },
+        "independent": {
+          "correct": 67,
+          "question_panel_outcomes": 390,
+          "accuracy": 0.1717948717948718
+        }
+      },
+      "communication_minus_self_revision_pp": -1.282051282051283
+    }
+  ],
+  "novelty_caveats": [
+    "Subgroups were declared in the bank, but these post-study outcome summaries are descriptive rather than a new primary hypothesis test.",
+    "Family mix differs substantially across novelty categories: distinct dependency has 13 algebra, 11 units, 4 reasoning and 3 evidence groups. This confounds causal attribution of subgroup contrasts to novelty.",
+    "Repository-relative distinct dependency does not establish pretraining novelty or statistical independence of underlying mathematical primitives."
+  ],
+  "cost_caveat": "All eight unreturned failed attempts occurred in independent sampling. Their missing usage affects its full cost and full-study all-attempt totals. Every scheduled shared/C/S request returned a reply; their measured warm-policy costs are observed within the declared scope, while maintenance/preload scope remains separate."
+}

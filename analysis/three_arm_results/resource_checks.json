@@ -1,0 +1,875 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-12-03T01:58:26.167523+00:00",
+  "source": "results/three-arm-study/failure-aware-v3/summary.json",
+  "scope": "Read-only derived interpretation of saved completed results; no model calls, policy selection or source edits.",
+  "denominator": 576,
+  "cost_definition": "Logical cumulative policy cost through round R, including shared R0 once per policy and selected voter timing; measured returned work only.",
+  "round_0_3_8": [
+    {
+      "arm": "communication",
+      "voter": "current_round",
+      "round": 0,
+      "correct": 41,
+      "outcomes": 576,
+      "accuracy_percent": 7.118055555555555,
+      "mean_returned_tokens_per_question_panel": 1766.1006944444443,
+      "mean_warm_operational_seconds_per_question_panel": 4.092575994258571,
+      "logical_returned_tokens_total": 1017274,
+      "logical_warm_operational_seconds_total": 2357.3237726929365,
+      "shared_R0_included_once": true,
+      "scheduled_candidate_slots_per_question_panel": 5
+    },
+    {
+      "arm": "self_revision",
+      "voter": "current_round",
+      "round": 0,
+      "correct": 41,
+      "outcomes": 576,
+      "accuracy_percent": 7.118055555555555,
+      "mean_returned_tokens_per_question_panel": 1766.1006944444443,
+      "mean_warm_operational_seconds_per_question_panel": 4.092575994258571,
+      "logical_returned_tokens_total": 1017274,
+      "logical_warm_operational_seconds_total": 2357.3237726929365,
+      "shared_R0_included_once": true,
+      "scheduled_candidate_slots_per_question_panel": 5
+    },
+    {
+      "arm": "independent",
+      "voter": "current_round",
+      "round": 0,
+      "correct": 41,
+      "outcomes": 576,
+      "accuracy_percent": 7.118055555555555,
+      "mean_returned_tokens_per_question_panel": 1766.1006944444443,
+      "mean_warm_operational_seconds_per_question_panel": 4.092575994258571,
+      "logical_returned_tokens_total": 1017274,
+      "logical_warm_operational_seconds_total": 2357.3237726929365,
+      "shared_R0_included_once": true,
+      "scheduled_candidate_slots_per_question_panel": 5
+    },
+    {
+      "arm": "communication",
+      "voter": "current_round",
+      "round": 3,
+      "correct": 74,
+      "outcomes": 576,
+      "accuracy_percent": 12.847222222222221,
+      "mean_returned_tokens_per_question_panel": 20317.682291666668,
+      "mean_warm_operational_seconds_per_question_panel": 18.48535145069804,
+      "logical_returned_tokens_total": 11702985,
+      "logical_warm_operational_seconds_total": 10647.56243560207,
+      "shared_R0_included_once": true,
+      "scheduled_candidate_slots_per_question_panel": 20
+    },
+    {
+      "arm": "self_revision",
+      "voter": "current_round",
+      "round": 3,
+      "correct": 59,
+      "outcomes": 576,
+      "accuracy_percent": 10.243055555555555,
+      "mean_returned_tokens_per_question_panel": 10719.916666666666,
+      "mean_warm_operational_seconds_per_question_panel": 17.282838366943906,
+      "logical_returned_tokens_total": 6174672,
+      "logical_warm_operational_seconds_total": 9954.91489935969,
+      "shared_R0_included_once": true,
+      "scheduled_candidate_slots_per_question_panel": 20
+    },
+    {
+      "arm": "independent",
+      "voter": "current_round",
+      "round": 3,
+      "correct": 47,
+      "outcomes": 576,
+      "accuracy_percent": 8.159722222222223,
+      "mean_returned_tokens_per_question_panel": 7103.357638888889,
+      "mean_warm_operational_seconds_per_question_panel": 16.459490643233543,
+      "logical_returned_tokens_total": 4091534,
+      "logical_warm_operational_seconds_total": 9480.666610502522,
+      "shared_R0_included_once": true,
+      "scheduled_candidate_slots_per_question_panel": 20
+    },
+    {
+      "arm": "communication",
+      "voter": "current_round",
+      "round": 8,
+      "correct": 70,
+      "outcomes": 576,
+      "accuracy_percent": 12.152777777777777,
+      "mean_returned_tokens_per_question_panel": 50879.74826388889,
+      "mean_warm_operational_seconds_per_question_panel": 41.37012342886818,
+      "logical_returned_tokens_total": 29306735,
+      "logical_warm_operational_seconds_total": 23829.191095028073,
+      "shared_R0_included_once": true,
+      "scheduled_candidate_slots_per_question_panel": 45
+    },
+    {
+      "arm": "self_revision",
+      "voter": "current_round",
+      "round": 8,
+      "correct": 63,
+      "outcomes": 576,
+      "accuracy_percent": 10.9375,
+      "mean_returned_tokens_per_question_panel": 25322.222222222223,
+      "mean_warm_operational_seconds_per_question_panel": 37.950486943507514,
+      "logical_returned_tokens_total": 14585600,
+      "logical_warm_operational_seconds_total": 21859.480479460326,
+      "shared_R0_included_once": true,
+      "scheduled_candidate_slots_per_question_panel": 45
+    },
+    {
+      "arm": "independent",
+      "voter": "current_round",
+      "round": 8,
+      "correct": 47,
+      "outcomes": 576,
+      "accuracy_percent": 8.159722222222223,
+      "mean_returned_tokens_per_question_panel": 15959.164930555555,
+      "mean_warm_operational_seconds_per_question_panel": 36.871860488410476,
+      "logical_returned_tokens_total": 9192479,
+      "logical_warm_operational_seconds_total": 21238.191641324433,
+      "shared_R0_included_once": true,
+      "scheduled_candidate_slots_per_question_panel": 45
+    },
+    {
+      "arm": "communication",
+      "voter": "accumulated",
+      "round": 0,
+      "correct": 41,
+      "outcomes": 576,
+      "accuracy_percent": 7.118055555555555,
+      "mean_returned_tokens_per_question_panel": 1766.1006944444443,
+      "mean_warm_operational_seconds_per_question_panel": 4.092548211100519,
+      "logical_returned_tokens_total": 1017274,
+      "logical_warm_operational_seconds_total": 2357.307769593899,
+      "shared_R0_included_once": true,
+      "scheduled_candidate_slots_per_question_panel": 5
+    },
+    {
+      "arm": "self_revision",
+      "voter": "accumulated",
+      "round": 0,
+      "correct": 41,
+      "outcomes": 576,
+      "accuracy_percent": 7.118055555555555,
+      "mean_returned_tokens_per_question_panel": 1766.1006944444443,
+      "mean_warm_operational_seconds_per_question_panel": 4.092548211100519,
+      "logical_returned_tokens_total": 1017274,
+      "logical_warm_operational_seconds_total": 2357.307769593899,
+      "shared_R0_included_once": true,
+      "scheduled_candidate_slots_per_question_panel": 5
+    },
+    {
+      "arm": "independent",
+      "voter": "accumulated",
+      "round": 0,
+      "correct": 41,
+      "outcomes": 576,
+      "accuracy_percent": 7.118055555555555,
+      "mean_returned_tokens_per_question_panel": 1766.1006944444443,
+      "mean_warm_operational_seconds_per_question_panel": 4.092548211100519,
+      "logical_returned_tokens_total": 1017274,
+      "logical_warm_operational_seconds_total": 2357.307769593899,
+      "shared_R0_included_once": true,
+      "scheduled_candidate_slots_per_question_panel": 5
+    },
+    {
+      "arm": "communication",
+      "voter": "accumulated",
+      "round": 3,
+      "correct": 80,
+      "outcomes": 576,
+      "accuracy_percent": 13.88888888888889,
+      "mean_returned_tokens_per_question_panel": 20317.682291666668,
+      "mean_warm_operational_seconds_per_question_panel": 18.48565934062592,
+      "logical_returned_tokens_total": 11702985,
+      "logical_warm_operational_seconds_total": 10647.739780200529,
+      "shared_R0_included_once": true,
+      "scheduled_candidate_slots_per_question_panel": 20
+    },
+    {
+      "arm": "self_revision",
+      "voter": "accumulated",
+      "round": 3,
+      "correct": 91,
+      "outcomes": 576,
+      "accuracy_percent": 15.79861111111111,
+      "mean_returned_tokens_per_question_panel": 10719.916666666666,
+      "mean_warm_operational_seconds_per_question_panel": 17.28282838535334,
+      "logical_returned_tokens_total": 6174672,
+      "logical_warm_operational_seconds_total": 9954.909149963525,
+      "shared_R0_included_once": true,
+      "scheduled_candidate_slots_per_question_panel": 20
+    },
+    {
+      "arm": "independent",
+      "voter": "accumulated",
+      "round": 3,
+      "correct": 84,
+      "outcomes": 576,
+      "accuracy_percent": 14.583333333333334,
+      "mean_returned_tokens_per_question_panel": 7103.357638888889,
+      "mean_warm_operational_seconds_per_question_panel": 16.459464548263796,
+      "logical_returned_tokens_total": 4091534,
+      "logical_warm_operational_seconds_total": 9480.651579799945,
+      "shared_R0_included_once": true,
+      "scheduled_candidate_slots_per_question_panel": 20
+    },
+    {
+      "arm": "communication",
+      "voter": "accumulated",
+      "round": 8,
+      "correct": 90,
+      "outcomes": 576,
+      "accuracy_percent": 15.625,
+      "mean_returned_tokens_per_question_panel": 50879.74826388889,
+      "mean_warm_operational_seconds_per_question_panel": 41.370772350890746,
+      "logical_returned_tokens_total": 29306735,
+      "logical_warm_operational_seconds_total": 23829.56487411307,
+      "shared_R0_included_once": true,
+      "scheduled_candidate_slots_per_question_panel": 45
+    },
+    {
+      "arm": "self_revision",
+      "voter": "accumulated",
+      "round": 8,
+      "correct": 112,
+      "outcomes": 576,
+      "accuracy_percent": 19.444444444444446,
+      "mean_returned_tokens_per_question_panel": 25322.222222222223,
+      "mean_warm_operational_seconds_per_question_panel": 37.95079662841878,
+      "logical_returned_tokens_total": 14585600,
+      "logical_warm_operational_seconds_total": 21859.658857969218,
+      "shared_R0_included_once": true,
+      "scheduled_candidate_slots_per_question_panel": 45
+    },
+    {
+      "arm": "independent",
+      "voter": "accumulated",
+      "round": 8,
+      "correct": 97,
+      "outcomes": 576,
+      "accuracy_percent": 16.84027777777778,
+      "mean_returned_tokens_per_question_panel": 15959.164930555555,
+      "mean_warm_operational_seconds_per_question_panel": 36.8721250859554,
+      "logical_returned_tokens_total": 9192479,
+      "logical_warm_operational_seconds_total": 21238.344049510313,
+      "shared_R0_included_once": true,
+      "scheduled_candidate_slots_per_question_panel": 45
+    }
+  ],
+  "R8_ratios": [
+    {
+      "voter": "current_round",
+      "left": "communication",
+      "right": "self_revision",
+      "token_ratio": 2.0092923842694166,
+      "warm_time_ratio": 1.0901078421062447,
+      "accuracy_difference_percentage_points": 1.2152777777777777
+    },
+    {
+      "voter": "current_round",
+      "left": "communication",
+      "right": "independent",
+      "token_ratio": 3.1881209628001326,
+      "warm_time_ratio": 1.121997178359676,
+      "accuracy_difference_percentage_points": 3.9930555555555554
+    },
+    {
+      "voter": "current_round",
+      "left": "self_revision",
+      "right": "independent",
+      "token_ratio": 1.5866884221329198,
+      "warm_time_ratio": 1.0292533775298935,
+      "accuracy_difference_percentage_points": 2.7777777777777777
+    },
+    {
+      "voter": "accumulated",
+      "left": "communication",
+      "right": "self_revision",
+      "token_ratio": 2.0092923842694166,
+      "warm_time_ratio": 1.0901160456777073,
+      "accuracy_difference_percentage_points": -3.8194444444444446
+    },
+    {
+      "voter": "accumulated",
+      "left": "communication",
+      "right": "independent",
+      "token_ratio": 3.1881209628001326,
+      "warm_time_ratio": 1.1220067260687636,
+      "accuracy_difference_percentage_points": -1.215277777777779
+    },
+    {
+      "voter": "accumulated",
+      "left": "self_revision",
+      "right": "independent",
+      "token_ratio": 1.5866884221329198,
+      "warm_time_ratio": 1.0292543904087113,
+      "accuracy_difference_percentage_points": 2.6041666666666656
+    }
+  ],
+  "paired_R8_resource_differences": [
+    {
+      "contrast": "communication_minus_self_revision",
+      "cost_accounting_complete": false,
+      "difference_scope": "difference_of_measured_returned_work_only_not_a_bound_on_full_difference",
+      "inference_scope": "conditional_on_measured_returned_work; missing failure work is not imputed",
+      "metrics": {
+        "operational_seconds_per_question_panel_difference": {
+          "estimate": 3.4196364853606713,
+          "interval_95": [
+            2.1123075678446033,
+            4.871572504638606
+          ]
+        },
+        "total_tokens_per_question_panel_difference": {
+          "estimate": 25557.526041666668,
+          "interval_95": [
+            24457.224479166667,
+            26818.9625
+          ]
+        }
+      },
+      "role": "prespecified_descriptive_retained_work",
+      "round": 8,
+      "scope": "retained_work_only_unknown_failed_request_cost_not_reconstructed",
+      "unknown_request_count": 8,
+      "voter": "current_round"
+    },
+    {
+      "contrast": "communication_minus_independent",
+      "cost_accounting_complete": false,
+      "difference_scope": "difference_of_measured_returned_work_only_not_a_bound_on_full_difference",
+      "inference_scope": "conditional_on_measured_returned_work; missing failure work is not imputed",
+      "metrics": {
+        "operational_seconds_per_question_panel_difference": {
+          "estimate": 4.498262940457709,
+          "interval_95": [
+            2.89114054067583,
+            6.209199420629385
+          ]
+        },
+        "total_tokens_per_question_panel_difference": {
+          "estimate": 34920.583333333336,
+          "interval_95": [
+            33702.9203125,
+            36292.954600694444
+          ]
+        }
+      },
+      "role": "prespecified_descriptive_retained_work",
+      "round": 8,
+      "scope": "retained_work_only_unknown_failed_request_cost_not_reconstructed",
+      "unknown_request_count": 8,
+      "voter": "current_round"
+    },
+    {
+      "contrast": "self_revision_minus_independent",
+      "cost_accounting_complete": false,
+      "difference_scope": "difference_of_measured_returned_work_only_not_a_bound_on_full_difference",
+      "inference_scope": "conditional_on_measured_returned_work; missing failure work is not imputed",
+      "metrics": {
+        "operational_seconds_per_question_panel_difference": {
+          "estimate": 1.0786264550970373,
+          "interval_95": [
+            -0.021104468341213233,
+            2.171614917187894
+          ]
+        },
+        "total_tokens_per_question_panel_difference": {
+          "estimate": 9363.057291666666,
+          "interval_95": [
+            9086.481597222222,
+            9641.208723958332
+          ]
+        }
+      },
+      "role": "prespecified_descriptive_retained_work",
+      "round": 8,
+      "scope": "retained_work_only_unknown_failed_request_cost_not_reconstructed",
+      "unknown_request_count": 8,
+      "voter": "current_round"
+    },
+    {
+      "contrast": "communication_minus_self_revision",
+      "cost_accounting_complete": false,
+      "difference_scope": "difference_of_measured_returned_work_only_not_a_bound_on_full_difference",
+      "inference_scope": "conditional_on_measured_returned_work; missing failure work is not imputed",
+      "metrics": {
+        "operational_seconds_per_question_panel_difference": {
+          "estimate": 3.4199757224719685,
+          "interval_95": [
+            2.112928076158692,
+            4.871591480405569
+          ]
+        },
+        "total_tokens_per_question_panel_difference": {
+          "estimate": 25557.526041666668,
+          "interval_95": [
+            24457.224479166667,
+            26818.9625
+          ]
+        }
+      },
+      "role": "prespecified_descriptive_retained_work",
+      "round": 8,
+      "scope": "retained_work_only_unknown_failed_request_cost_not_reconstructed",
+      "unknown_request_count": 8,
+      "voter": "accumulated"
+    },
+    {
+      "contrast": "communication_minus_independent",
+      "cost_accounting_complete": false,
+      "difference_scope": "difference_of_measured_returned_work_only_not_a_bound_on_full_difference",
+      "inference_scope": "conditional_on_measured_returned_work; missing failure work is not imputed",
+      "metrics": {
+        "operational_seconds_per_question_panel_difference": {
+          "estimate": 4.498647264935345,
+          "interval_95": [
+            2.891542083270421,
+            6.209592959274566
+          ]
+        },
+        "total_tokens_per_question_panel_difference": {
+          "estimate": 34920.583333333336,
+          "interval_95": [
+            33702.9203125,
+            36292.954600694444
+          ]
+        }
+      },
+      "role": "prespecified_descriptive_retained_work",
+      "round": 8,
+      "scope": "retained_work_only_unknown_failed_request_cost_not_reconstructed",
+      "unknown_request_count": 8,
+      "voter": "accumulated"
+    },
+    {
+      "contrast": "self_revision_minus_independent",
+      "cost_accounting_complete": false,
+      "difference_scope": "difference_of_measured_returned_work_only_not_a_bound_on_full_difference",
+      "inference_scope": "conditional_on_measured_returned_work; missing failure work is not imputed",
+      "metrics": {
+        "operational_seconds_per_question_panel_difference": {
+          "estimate": 1.0786715424633764,
+          "interval_95": [
+            -0.021057470758559127,
+            2.1716608283027594
+          ]
+        },
+        "total_tokens_per_question_panel_difference": {
+          "estimate": 9363.057291666666,
+          "interval_95": [
+            9086.481597222222,
+            9641.208723958332
+          ]
+        }
+      },
+      "role": "prespecified_descriptive_retained_work",
+      "round": 8,
+      "scope": "retained_work_only_unknown_failed_request_cost_not_reconstructed",
+      "unknown_request_count": 8,
+      "voter": "accumulated"
+    }
+  ],
+  "additional_arm_cost_excluding_shared_R0": {
+    "communication": {
+      "calls": 23040,
+      "generation_operational_seconds": 21471.641605823534,
+      "input_tokens": 25097860,
+      "loading_seconds": 62.51077599999835,
+      "operational_seconds": 21472.482821030775,
+      "output_tokens": 3191601,
+      "request_seconds": 21460.571669704048,
+      "total_tokens": 28289461,
+      "voting_seconds": 0.8412152072414756
+    },
+    "independent": {
+      "calls": 23039,
+      "generation_operational_seconds": 18880.598069524858,
+      "input_tokens": 5006800,
+      "loading_seconds": 61.4652511999987,
+      "operational_seconds": 18881.306079023052,
+      "output_tokens": 3168405,
+      "request_seconds": 18872.076180316624,
+      "total_tokens": 8175205,
+      "voting_seconds": 0.70800949819386
+    },
+    "self_revision": {
+      "calls": 23040,
+      "generation_operational_seconds": 19501.911977371667,
+      "input_tokens": 10357173,
+      "loading_seconds": 61.728724199998716,
+      "operational_seconds": 19502.59581777104,
+      "output_tokens": 3211153,
+      "request_seconds": 19492.306702978443,
+      "total_tokens": 13568326,
+      "voting_seconds": 0.6838403993751854
+    }
+  },
+  "shared_R0_cost": {
+    "calls": 2880,
+    "generation_operational_seconds": 2357.29738619423,
+    "input_tokens": 625875,
+    "loading_seconds": 7.692253300000008,
+    "operational_seconds": 2357.3341560926056,
+    "output_tokens": 391399,
+    "request_seconds": 2356.220797796268,
+    "total_tokens": 1017274,
+    "voting_seconds": 0.03676989837549627
+  },
+  "physical_generation_cost": {
+    "calls": 71999,
+    "generation_operational_seconds": 62211.44903891429,
+    "input_tokens": 41087708,
+    "loading_seconds": 193.3970046999928,
+    "operational_seconds": 62213.718873917474,
+    "output_tokens": 9962558,
+    "request_seconds": 62181.17535079538,
+    "total_tokens": 51050266,
+    "voting_seconds": 2.2698350031860173
+  },
+  "physical_measured_warm_operational_hours": 17.281588576088186,
+  "point_estimate_break_even_C_vs_S_current_R8": {
+    "utility_definition": "accuracy percentage points - lambda * mean policy cost per question-panel",
+    "accuracy_difference_pp": 1.2152777777777777,
+    "time_difference_seconds": 3.4196364853606696,
+    "tokens_difference_thousands": 25.55752604166667,
+    "lambda_pp_per_second": 0.3553821533313071,
+    "lambda_pp_per_1000_tokens": 0.04755068138428184,
+    "status": "Exploratory arithmetic on uncertain point estimates, not a selected policy or confidence-supported advantage."
+  },
+  "empirical_Pareto_frontiers": {
+    "current_round": {
+      "total_tokens": [
+        {
+          "arm": "communication",
+          "round": 0,
+          "correct": 41,
+          "accuracy_percent": 7.118055555555555,
+          "mean_measured_cost": 1766.1006944444443
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "correct": 74,
+          "accuracy_percent": 12.847222222222221,
+          "mean_measured_cost": 14062.012152777777
+        },
+        {
+          "arm": "communication",
+          "round": 4,
+          "correct": 78,
+          "accuracy_percent": 13.541666666666666,
+          "mean_measured_cost": 26546.065972222223
+        },
+        {
+          "arm": "communication",
+          "round": 5,
+          "correct": 86,
+          "accuracy_percent": 14.930555555555555,
+          "mean_measured_cost": 32690.24826388889
+        },
+        {
+          "arm": "self_revision",
+          "round": 0,
+          "correct": 41,
+          "accuracy_percent": 7.118055555555555,
+          "mean_measured_cost": 1766.1006944444443
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "correct": 68,
+          "accuracy_percent": 11.805555555555555,
+          "mean_measured_cost": 4737.038194444444
+        },
+        {
+          "arm": "independent",
+          "round": 0,
+          "correct": 41,
+          "accuracy_percent": 7.118055555555555,
+          "mean_measured_cost": 1766.1006944444443
+        },
+        {
+          "arm": "independent",
+          "round": 1,
+          "correct": 55,
+          "accuracy_percent": 9.54861111111111,
+          "mean_measured_cost": 3562.875
+        }
+      ],
+      "operational_seconds": [
+        {
+          "arm": "communication",
+          "round": 0,
+          "correct": 41,
+          "accuracy_percent": 7.118055555555555,
+          "mean_measured_cost": 4.092575994258571
+        },
+        {
+          "arm": "communication",
+          "round": 2,
+          "correct": 74,
+          "accuracy_percent": 12.847222222222221,
+          "mean_measured_cost": 13.721900882100776
+        },
+        {
+          "arm": "communication",
+          "round": 4,
+          "correct": 78,
+          "accuracy_percent": 13.541666666666666,
+          "mean_measured_cost": 23.133482433008695
+        },
+        {
+          "arm": "communication",
+          "round": 5,
+          "correct": 86,
+          "accuracy_percent": 14.930555555555555,
+          "mean_measured_cost": 27.753472366865836
+        },
+        {
+          "arm": "self_revision",
+          "round": 0,
+          "correct": 41,
+          "accuracy_percent": 7.118055555555555,
+          "mean_measured_cost": 4.092575994258571
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "correct": 68,
+          "accuracy_percent": 11.805555555555555,
+          "mean_measured_cost": 8.57978874059356
+        },
+        {
+          "arm": "independent",
+          "round": 0,
+          "correct": 41,
+          "accuracy_percent": 7.118055555555555,
+          "mean_measured_cost": 4.092575994258571
+        },
+        {
+          "arm": "independent",
+          "round": 1,
+          "correct": 55,
+          "accuracy_percent": 9.54861111111111,
+          "mean_measured_cost": 8.311832303465053
+        }
+      ]
+    },
+    "accumulated": {
+      "total_tokens": [
+        {
+          "arm": "communication",
+          "round": 0,
+          "correct": 41,
+          "accuracy_percent": 7.118055555555555,
+          "mean_measured_cost": 1766.1006944444443
+        },
+        {
+          "arm": "self_revision",
+          "round": 0,
+          "correct": 41,
+          "accuracy_percent": 7.118055555555555,
+          "mean_measured_cost": 1766.1006944444443
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "correct": 70,
+          "accuracy_percent": 12.152777777777777,
+          "mean_measured_cost": 4737.038194444444
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "correct": 91,
+          "accuracy_percent": 15.79861111111111,
+          "mean_measured_cost": 10719.916666666666
+        },
+        {
+          "arm": "self_revision",
+          "round": 4,
+          "correct": 106,
+          "accuracy_percent": 18.40277777777778,
+          "mean_measured_cost": 13670.522569444445
+        },
+        {
+          "arm": "self_revision",
+          "round": 6,
+          "correct": 107,
+          "accuracy_percent": 18.57638888888889,
+          "mean_measured_cost": 19491.97048611111
+        },
+        {
+          "arm": "self_revision",
+          "round": 7,
+          "correct": 110,
+          "accuracy_percent": 19.09722222222222,
+          "mean_measured_cost": 22407.28125
+        },
+        {
+          "arm": "self_revision",
+          "round": 8,
+          "correct": 112,
+          "accuracy_percent": 19.444444444444446,
+          "mean_measured_cost": 25322.222222222223
+        },
+        {
+          "arm": "independent",
+          "round": 0,
+          "correct": 41,
+          "accuracy_percent": 7.118055555555555,
+          "mean_measured_cost": 1766.1006944444443
+        },
+        {
+          "arm": "independent",
+          "round": 1,
+          "correct": 63,
+          "accuracy_percent": 10.9375,
+          "mean_measured_cost": 3562.875
+        },
+        {
+          "arm": "independent",
+          "round": 2,
+          "correct": 75,
+          "accuracy_percent": 13.020833333333334,
+          "mean_measured_cost": 5328.276041666667
+        },
+        {
+          "arm": "independent",
+          "round": 3,
+          "correct": 84,
+          "accuracy_percent": 14.583333333333334,
+          "mean_measured_cost": 7103.357638888889
+        },
+        {
+          "arm": "independent",
+          "round": 4,
+          "correct": 86,
+          "accuracy_percent": 14.930555555555555,
+          "mean_measured_cost": 8873.666666666666
+        },
+        {
+          "arm": "independent",
+          "round": 5,
+          "correct": 87,
+          "accuracy_percent": 15.104166666666666,
+          "mean_measured_cost": 10648.008680555555
+        },
+        {
+          "arm": "independent",
+          "round": 6,
+          "correct": 96,
+          "accuracy_percent": 16.666666666666664,
+          "mean_measured_cost": 12413.036458333334
+        }
+      ],
+      "operational_seconds": [
+        {
+          "arm": "communication",
+          "round": 0,
+          "correct": 41,
+          "accuracy_percent": 7.118055555555555,
+          "mean_measured_cost": 4.092548211100519
+        },
+        {
+          "arm": "self_revision",
+          "round": 0,
+          "correct": 41,
+          "accuracy_percent": 7.118055555555555,
+          "mean_measured_cost": 4.092548211100519
+        },
+        {
+          "arm": "self_revision",
+          "round": 1,
+          "correct": 70,
+          "accuracy_percent": 12.152777777777777,
+          "mean_measured_cost": 8.579752612129596
+        },
+        {
+          "arm": "self_revision",
+          "round": 2,
+          "correct": 82,
+          "accuracy_percent": 14.23611111111111,
+          "mean_measured_cost": 12.94370667166509
+        },
+        {
+          "arm": "self_revision",
+          "round": 3,
+          "correct": 91,
+          "accuracy_percent": 15.79861111111111,
+          "mean_measured_cost": 17.28282838535334
+        },
+        {
+          "arm": "self_revision",
+          "round": 4,
+          "correct": 106,
+          "accuracy_percent": 18.40277777777778,
+          "mean_measured_cost": 21.451289952026247
+        },
+        {
+          "arm": "self_revision",
+          "round": 6,
+          "correct": 107,
+          "accuracy_percent": 18.57638888888889,
+          "mean_measured_cost": 29.681495566767506
+        },
+        {
+          "arm": "self_revision",
+          "round": 7,
+          "correct": 110,
+          "accuracy_percent": 19.09722222222222,
+          "mean_measured_cost": 33.820587014171096
+        },
+        {
+          "arm": "self_revision",
+          "round": 8,
+          "correct": 112,
+          "accuracy_percent": 19.444444444444446,
+          "mean_measured_cost": 37.95079662841878
+        },
+        {
+          "arm": "independent",
+          "round": 0,
+          "correct": 41,
+          "accuracy_percent": 7.118055555555555,
+          "mean_measured_cost": 4.092548211100519
+        },
+        {
+          "arm": "independent",
+          "round": 1,
+          "correct": 63,
+          "accuracy_percent": 10.9375,
+          "mean_measured_cost": 8.311791513709977
+        },
+        {
+          "arm": "independent",
+          "round": 2,
+          "correct": 75,
+          "accuracy_percent": 13.020833333333334,
+          "mean_measured_cost": 12.359374552960313
+        },
+        {
+          "arm": "independent",
+          "round": 3,
+          "correct": 84,
+          "accuracy_percent": 14.583333333333334,
+          "mean_measured_cost": 16.459464548263796
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "All eight historical unreturned requests occurred in independent sampling; full independent and full-study costs remain unknown.",
+    "No unreturned shared, communication or self-revision request is omitted from the measured C/S warm-policy comparison. Report-wide incompleteness flag is conservative for that contrast.",
+    "Warm operational time is serialized prompt-construction/request/evaluation/selected-voter work. It includes residual loading inside returned requests and excludes empty preloads, source audits, residency checks, journaling, reporting, idle periods and resets.",
+    "The observed time ratio is not a parallel end-user wall-latency ratio.",
+    "Equal scheduled candidate opportunities do not imply equal tokens or equal warm time.",
+    "Both voters reuse identical model replies; their generation tokens are identical and timing differs only by sub-millisecond selected-voter work per question-panel.",
+    "Numeric differences involving independent sampling are differences of measured subsets, not bounds on complete cost differences.",
+    "Empirical Pareto sets and point break-even thresholds are exploratory descriptions; choosing a round or voter after seeing them would not be a prospective primary confirmation."
+  ]
+}

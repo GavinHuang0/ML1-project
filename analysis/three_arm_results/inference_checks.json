@@ -1,0 +1,1061 @@
+{
+  "derived_at_utc": "2026-12-03T01:58:54.379290+00:00",
+  "scope": "Read-only interpretation checks; no model calls, endpoint selection, rescoring or edits to frozen results.",
+  "source_files": {
+    "summary.json": "32f854b4dd471fa513cabd3d165c786ed20004786f670697af20b7b82b05fe5d",
+    "per_question.csv": "abb502aee4c5bdfe8d5bd91c756285f840edac8d41e3813890486eb05b0cb3df"
+  },
+  "denominator": 576,
+  "group_inference_units": 96,
+  "primary": {
+    "contrast": "communication_minus_self_revision",
+    "metric": {
+      "estimate": 0.012152777777777778,
+      "estimate_fraction": "7/576",
+      "interval_95": [
+        -0.017361111111111112,
+        0.03993055555555555
+      ],
+      "interval_95_fractions": [
+        "-5/288",
+        "23/576"
+      ],
+      "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+      "total_bootstrap_draws": 10000,
+      "valid_bootstrap_draws": 10000
+    },
+    "primary": true,
+    "role": "primary",
+    "round": 8,
+    "voter": "current_round"
+  },
+  "r8_secondary_family": [
+    {
+      "contrast": "communication_minus_independent",
+      "metric": {
+        "estimate": 0.03993055555555555,
+        "estimate_fraction": "23/576",
+        "interval_95": [
+          0.003472222222222222,
+          0.0763888888888889
+        ],
+        "interval_95_fractions": [
+          "1/288",
+          "11/144"
+        ],
+        "interval_99_bonferroni_secondary_family": [
+          -0.005208333333333333,
+          0.08681423611111111
+        ],
+        "interval_99_fractions": [
+          "-1/192",
+          "10001/115200"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "multiplicity": "Five separate secondary comparisons use nominal 99% percentile intervals (Bonferroni); primary remains a separate 95% analysis. Bootstrap coverage is approximate, with no project-wide familywise guarantee.",
+        "secondary_family_size": 5,
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "primary": false,
+      "role": "prespecified_secondary_endpoint_family",
+      "round": 8,
+      "voter": "current_round"
+    },
+    {
+      "contrast": "self_revision_minus_independent",
+      "metric": {
+        "estimate": 0.027777777777777776,
+        "estimate_fraction": "1/36",
+        "interval_95": [
+          -0.017361111111111112,
+          0.07118055555555555
+        ],
+        "interval_95_fractions": [
+          "-5/288",
+          "41/576"
+        ],
+        "interval_99_bonferroni_secondary_family": [
+          -0.03125,
+          0.08506944444444445
+        ],
+        "interval_99_fractions": [
+          "-1/32",
+          "49/576"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "multiplicity": "Five separate secondary comparisons use nominal 99% percentile intervals (Bonferroni); primary remains a separate 95% analysis. Bootstrap coverage is approximate, with no project-wide familywise guarantee.",
+        "secondary_family_size": 5,
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "primary": false,
+      "role": "prespecified_secondary_endpoint_family",
+      "round": 8,
+      "voter": "current_round"
+    },
+    {
+      "contrast": "communication_minus_self_revision",
+      "metric": {
+        "estimate": -0.03819444444444445,
+        "estimate_fraction": "-11/288",
+        "interval_95": [
+          -0.06944444444444445,
+          -0.006944444444444444
+        ],
+        "interval_95_fractions": [
+          "-5/72",
+          "-1/144"
+        ],
+        "interval_99_bonferroni_secondary_family": [
+          -0.078125,
+          0.003472222222222222
+        ],
+        "interval_99_fractions": [
+          "-5/64",
+          "1/288"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "multiplicity": "Five separate secondary comparisons use nominal 99% percentile intervals (Bonferroni); primary remains a separate 95% analysis. Bootstrap coverage is approximate, with no project-wide familywise guarantee.",
+        "secondary_family_size": 5,
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "primary": false,
+      "role": "prespecified_secondary_endpoint_family",
+      "round": 8,
+      "voter": "accumulated"
+    },
+    {
+      "contrast": "communication_minus_independent",
+      "metric": {
+        "estimate": -0.012152777777777778,
+        "estimate_fraction": "-7/576",
+        "interval_95": [
+          -0.05381944444444445,
+          0.029513888888888888
+        ],
+        "interval_95_fractions": [
+          "-31/576",
+          "17/576"
+        ],
+        "interval_99_bonferroni_secondary_family": [
+          -0.06597222222222222,
+          0.043402777777777776
+        ],
+        "interval_99_fractions": [
+          "-19/288",
+          "25/576"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "multiplicity": "Five separate secondary comparisons use nominal 99% percentile intervals (Bonferroni); primary remains a separate 95% analysis. Bootstrap coverage is approximate, with no project-wide familywise guarantee.",
+        "secondary_family_size": 5,
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "primary": false,
+      "role": "prespecified_secondary_endpoint_family",
+      "round": 8,
+      "voter": "accumulated"
+    },
+    {
+      "contrast": "self_revision_minus_independent",
+      "metric": {
+        "estimate": 0.026041666666666668,
+        "estimate_fraction": "5/192",
+        "interval_95": [
+          -0.015625,
+          0.06944444444444445
+        ],
+        "interval_95_fractions": [
+          "-1/64",
+          "5/72"
+        ],
+        "interval_99_bonferroni_secondary_family": [
+          -0.029513888888888888,
+          0.08160590277777778
+        ],
+        "interval_99_fractions": [
+          "-17/576",
+          "9401/115200"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "multiplicity": "Five separate secondary comparisons use nominal 99% percentile intervals (Bonferroni); primary remains a separate 95% analysis. Bootstrap coverage is approximate, with no project-wide familywise guarantee.",
+        "secondary_family_size": 5,
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "primary": false,
+      "role": "prespecified_secondary_endpoint_family",
+      "round": 8,
+      "voter": "accumulated"
+    }
+  ],
+  "all_adjusted_secondary_intervals_cross_zero": true,
+  "round_curves": {
+    "current_round": {
+      "communication": [
+        41,
+        68,
+        74,
+        74,
+        78,
+        86,
+        75,
+        72,
+        70
+      ],
+      "self_revision": [
+        41,
+        68,
+        64,
+        59,
+        57,
+        55,
+        60,
+        58,
+        63
+      ],
+      "independent": [
+        41,
+        55,
+        51,
+        47,
+        45,
+        43,
+        51,
+        49,
+        47
+      ]
+    },
+    "accumulated": {
+      "communication": [
+        41,
+        70,
+        79,
+        80,
+        85,
+        91,
+        90,
+        89,
+        90
+      ],
+      "self_revision": [
+        41,
+        70,
+        82,
+        91,
+        106,
+        103,
+        107,
+        110,
+        112
+      ],
+      "independent": [
+        41,
+        63,
+        75,
+        84,
+        86,
+        87,
+        96,
+        94,
+        97
+      ]
+    }
+  },
+  "r8_diagnostics": {
+    "current_round_communication": {
+      "scheduled_outcomes": 576,
+      "answered": 489,
+      "correct_collective": 70,
+      "wrong_delivered": 419,
+      "abstained": 87,
+      "conditional_accuracy_given_answer": 0.14314928425357873,
+      "tied_plurality_abstentions": 26,
+      "no_eligible_abstentions": 61,
+      "candidate_slots": 2880,
+      "eligible_candidate_occurrences": 2480,
+      "correct_candidate_occurrences": 358,
+      "question_panels_with_any_correct_candidate": 93,
+      "unanimous_all_allocated_candidates": 251,
+      "wrong_unanimous_all_allocated_candidates": 198,
+      "mean_winning_support_among_answered": 4.147239263803681
+    },
+    "current_round_self_revision": {
+      "scheduled_outcomes": 576,
+      "answered": 148,
+      "correct_collective": 63,
+      "wrong_delivered": 85,
+      "abstained": 428,
+      "conditional_accuracy_given_answer": 0.42567567567567566,
+      "tied_plurality_abstentions": 413,
+      "no_eligible_abstentions": 15,
+      "candidate_slots": 2880,
+      "eligible_candidate_occurrences": 2420,
+      "correct_candidate_occurrences": 241,
+      "question_panels_with_any_correct_candidate": 145,
+      "unanimous_all_allocated_candidates": 1,
+      "wrong_unanimous_all_allocated_candidates": 0,
+      "mean_winning_support_among_answered": 2.222972972972973
+    },
+    "current_round_independent": {
+      "scheduled_outcomes": 576,
+      "answered": 170,
+      "correct_collective": 47,
+      "wrong_delivered": 123,
+      "abstained": 406,
+      "conditional_accuracy_given_answer": 0.27647058823529413,
+      "tied_plurality_abstentions": 387,
+      "no_eligible_abstentions": 19,
+      "candidate_slots": 2880,
+      "eligible_candidate_occurrences": 2396,
+      "correct_candidate_occurrences": 204,
+      "question_panels_with_any_correct_candidate": 117,
+      "unanimous_all_allocated_candidates": 9,
+      "wrong_unanimous_all_allocated_candidates": 6,
+      "mean_winning_support_among_answered": 2.4176470588235293
+    },
+    "accumulated_communication": {
+      "scheduled_outcomes": 576,
+      "answered": 547,
+      "correct_collective": 90,
+      "wrong_delivered": 457,
+      "abstained": 29,
+      "conditional_accuracy_given_answer": 0.16453382084095064,
+      "tied_plurality_abstentions": 18,
+      "no_eligible_abstentions": 11,
+      "candidate_slots": 25920,
+      "eligible_candidate_occurrences": 22133,
+      "correct_candidate_occurrences": 3005,
+      "question_panels_with_any_correct_candidate": 171,
+      "unanimous_all_allocated_candidates": 2,
+      "wrong_unanimous_all_allocated_candidates": 0,
+      "mean_winning_support_among_answered": 23.92504570383912
+    },
+    "accumulated_self_revision": {
+      "scheduled_outcomes": 576,
+      "answered": 476,
+      "correct_collective": 112,
+      "wrong_delivered": 364,
+      "abstained": 100,
+      "conditional_accuracy_given_answer": 0.23529411764705882,
+      "tied_plurality_abstentions": 94,
+      "no_eligible_abstentions": 6,
+      "candidate_slots": 25920,
+      "eligible_candidate_occurrences": 21820,
+      "correct_candidate_occurrences": 2177,
+      "question_panels_with_any_correct_candidate": 243,
+      "unanimous_all_allocated_candidates": 0,
+      "wrong_unanimous_all_allocated_candidates": 0,
+      "mean_winning_support_among_answered": 10.647058823529411
+    },
+    "accumulated_independent": {
+      "scheduled_outcomes": 576,
+      "answered": 435,
+      "correct_collective": 97,
+      "wrong_delivered": 338,
+      "abstained": 141,
+      "conditional_accuracy_given_answer": 0.22298850574712645,
+      "tied_plurality_abstentions": 132,
+      "no_eligible_abstentions": 9,
+      "candidate_slots": 25920,
+      "eligible_candidate_occurrences": 21561,
+      "correct_candidate_occurrences": 1852,
+      "question_panels_with_any_correct_candidate": 277,
+      "unanimous_all_allocated_candidates": 0,
+      "wrong_unanimous_all_allocated_candidates": 0,
+      "mean_winning_support_among_answered": 9.537931034482758
+    }
+  },
+  "r8_family_counts": {
+    "current_round_communication": {
+      "algebra": {
+        "correct": 25,
+        "outcomes": 144
+      },
+      "evidence": {
+        "correct": 2,
+        "outcomes": 144
+      },
+      "reasoning": {
+        "correct": 11,
+        "outcomes": 144
+      },
+      "units": {
+        "correct": 32,
+        "outcomes": 144
+      }
+    },
+    "current_round_self_revision": {
+      "algebra": {
+        "correct": 34,
+        "outcomes": 144
+      },
+      "evidence": {
+        "correct": 0,
+        "outcomes": 144
+      },
+      "reasoning": {
+        "correct": 4,
+        "outcomes": 144
+      },
+      "units": {
+        "correct": 25,
+        "outcomes": 144
+      }
+    },
+    "current_round_independent": {
+      "algebra": {
+        "correct": 22,
+        "outcomes": 144
+      },
+      "evidence": {
+        "correct": 1,
+        "outcomes": 144
+      },
+      "reasoning": {
+        "correct": 7,
+        "outcomes": 144
+      },
+      "units": {
+        "correct": 17,
+        "outcomes": 144
+      }
+    },
+    "accumulated_communication": {
+      "algebra": {
+        "correct": 38,
+        "outcomes": 144
+      },
+      "evidence": {
+        "correct": 2,
+        "outcomes": 144
+      },
+      "reasoning": {
+        "correct": 11,
+        "outcomes": 144
+      },
+      "units": {
+        "correct": 39,
+        "outcomes": 144
+      }
+    },
+    "accumulated_self_revision": {
+      "algebra": {
+        "correct": 69,
+        "outcomes": 144
+      },
+      "evidence": {
+        "correct": 3,
+        "outcomes": 144
+      },
+      "reasoning": {
+        "correct": 7,
+        "outcomes": 144
+      },
+      "units": {
+        "correct": 33,
+        "outcomes": 144
+      }
+    },
+    "accumulated_independent": {
+      "algebra": {
+        "correct": 49,
+        "outcomes": 144
+      },
+      "evidence": {
+        "correct": 2,
+        "outcomes": 144
+      },
+      "reasoning": {
+        "correct": 15,
+        "outcomes": 144
+      },
+      "units": {
+        "correct": 31,
+        "outcomes": 144
+      }
+    }
+  },
+  "r8_panel_counts": {
+    "current_round_communication": {
+      "panel-01": 30,
+      "panel-02": 17,
+      "panel-03": 23
+    },
+    "current_round_self_revision": {
+      "panel-01": 26,
+      "panel-02": 18,
+      "panel-03": 19
+    },
+    "current_round_independent": {
+      "panel-01": 14,
+      "panel-02": 16,
+      "panel-03": 17
+    },
+    "accumulated_communication": {
+      "panel-01": 36,
+      "panel-02": 23,
+      "panel-03": 31
+    },
+    "accumulated_self_revision": {
+      "panel-01": 37,
+      "panel-02": 40,
+      "panel-03": 35
+    },
+    "accumulated_independent": {
+      "panel-01": 31,
+      "panel-02": 35,
+      "panel-03": 31
+    }
+  },
+  "late_depth_effects": [
+    {
+      "arm": "communication",
+      "contrast": "R8_minus_R3",
+      "metric": {
+        "estimate": -0.006944444444444444,
+        "estimate_fraction": "-1/144",
+        "interval_95": [
+          -0.029557291666666666,
+          0.015625
+        ],
+        "interval_95_fractions": [
+          "-227/7680",
+          "1/64"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "role": "prespecified_descriptive",
+      "voter": "current_round"
+    },
+    {
+      "arm": "communication",
+      "contrast": "R8_minus_R3",
+      "metric": {
+        "estimate": 0.017361111111111112,
+        "estimate_fraction": "5/288",
+        "interval_95": [
+          -0.003472222222222222,
+          0.041666666666666664
+        ],
+        "interval_95_fractions": [
+          "-1/288",
+          "1/24"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "role": "prespecified_descriptive",
+      "voter": "accumulated"
+    },
+    {
+      "arm": "self_revision",
+      "contrast": "R8_minus_R3",
+      "metric": {
+        "estimate": 0.006944444444444444,
+        "estimate_fraction": "1/144",
+        "interval_95": [
+          -0.020833333333333332,
+          0.034722222222222224
+        ],
+        "interval_95_fractions": [
+          "-1/48",
+          "5/144"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "role": "prespecified_descriptive",
+      "voter": "current_round"
+    },
+    {
+      "arm": "self_revision",
+      "contrast": "R8_minus_R3",
+      "metric": {
+        "estimate": 0.036458333333333336,
+        "estimate_fraction": "7/192",
+        "interval_95": [
+          0.010416666666666666,
+          0.0642361111111111
+        ],
+        "interval_95_fractions": [
+          "1/96",
+          "37/576"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "role": "prespecified_descriptive",
+      "voter": "accumulated"
+    },
+    {
+      "arm": "independent",
+      "contrast": "R8_minus_R3",
+      "metric": {
+        "estimate": 0.0,
+        "estimate_fraction": "0",
+        "interval_95": [
+          -0.019097222222222224,
+          0.017361111111111112
+        ],
+        "interval_95_fractions": [
+          "-11/576",
+          "5/288"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "role": "prespecified_descriptive",
+      "voter": "current_round"
+    },
+    {
+      "arm": "independent",
+      "contrast": "R8_minus_R3",
+      "metric": {
+        "estimate": 0.022569444444444444,
+        "estimate_fraction": "13/576",
+        "interval_95": [
+          0.003472222222222222,
+          0.04513888888888889
+        ],
+        "interval_95_fractions": [
+          "1/288",
+          "13/288"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "role": "prespecified_descriptive",
+      "voter": "accumulated"
+    }
+  ],
+  "direct_depth_interactions": [
+    {
+      "contrast": "communication_minus_self_revision_late_depth",
+      "definition": "(left_R8-left_R3)-(right_R8-right_R3)",
+      "metric": {
+        "estimate": -0.013888888888888888,
+        "estimate_fraction": "-1/72",
+        "interval_95": [
+          -0.04513888888888889,
+          0.013888888888888888
+        ],
+        "interval_95_fractions": [
+          "-13/288",
+          "1/72"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "role": "prespecified_descriptive",
+      "voter": "current_round"
+    },
+    {
+      "contrast": "communication_minus_self_revision_late_depth",
+      "definition": "(left_R8-left_R3)-(right_R8-right_R3)",
+      "metric": {
+        "estimate": -0.019097222222222224,
+        "estimate_fraction": "-11/576",
+        "interval_95": [
+          -0.046875,
+          0.010416666666666666
+        ],
+        "interval_95_fractions": [
+          "-3/64",
+          "1/96"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "role": "prespecified_descriptive",
+      "voter": "accumulated"
+    },
+    {
+      "contrast": "communication_minus_independent_late_depth",
+      "definition": "(left_R8-left_R3)-(right_R8-right_R3)",
+      "metric": {
+        "estimate": -0.006944444444444444,
+        "estimate_fraction": "-1/144",
+        "interval_95": [
+          -0.03819444444444445,
+          0.024305555555555556
+        ],
+        "interval_95_fractions": [
+          "-11/288",
+          "7/288"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "role": "prespecified_descriptive",
+      "voter": "current_round"
+    },
+    {
+      "contrast": "communication_minus_independent_late_depth",
+      "definition": "(left_R8-left_R3)-(right_R8-right_R3)",
+      "metric": {
+        "estimate": -0.005208333333333333,
+        "estimate_fraction": "-1/192",
+        "interval_95": [
+          -0.03125,
+          0.022569444444444444
+        ],
+        "interval_95_fractions": [
+          "-1/32",
+          "13/576"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "role": "prespecified_descriptive",
+      "voter": "accumulated"
+    },
+    {
+      "contrast": "self_revision_minus_independent_late_depth",
+      "definition": "(left_R8-left_R3)-(right_R8-right_R3)",
+      "metric": {
+        "estimate": 0.006944444444444444,
+        "estimate_fraction": "1/144",
+        "interval_95": [
+          -0.029513888888888888,
+          0.043402777777777776
+        ],
+        "interval_95_fractions": [
+          "-17/576",
+          "25/576"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "role": "prespecified_descriptive",
+      "voter": "current_round"
+    },
+    {
+      "contrast": "self_revision_minus_independent_late_depth",
+      "definition": "(left_R8-left_R3)-(right_R8-right_R3)",
+      "metric": {
+        "estimate": 0.013888888888888888,
+        "estimate_fraction": "1/72",
+        "interval_95": [
+          -0.020833333333333332,
+          0.04861111111111111
+        ],
+        "interval_95_fractions": [
+          "-1/48",
+          "7/144"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "role": "prespecified_descriptive",
+      "voter": "accumulated"
+    }
+  ],
+  "direct_voter_interactions": [
+    {
+      "contrast": "communication_minus_self_revision_aggregation_interaction",
+      "definition": "(left_accum-right_accum)-(left_current-right_current)",
+      "metric": {
+        "estimate": -0.050347222222222224,
+        "estimate_fraction": "-29/576",
+        "interval_95": [
+          -0.08159722222222222,
+          -0.019097222222222224
+        ],
+        "interval_95_fractions": [
+          "-47/576",
+          "-11/576"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "role": "prespecified_descriptive",
+      "round": 8
+    },
+    {
+      "contrast": "communication_minus_independent_aggregation_interaction",
+      "definition": "(left_accum-right_accum)-(left_current-right_current)",
+      "metric": {
+        "estimate": -0.052083333333333336,
+        "estimate_fraction": "-5/96",
+        "interval_95": [
+          -0.09375,
+          -0.012152777777777778
+        ],
+        "interval_95_fractions": [
+          "-3/32",
+          "-7/576"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "role": "prespecified_descriptive",
+      "round": 8
+    },
+    {
+      "contrast": "self_revision_minus_independent_aggregation_interaction",
+      "definition": "(left_accum-right_accum)-(left_current-right_current)",
+      "metric": {
+        "estimate": -0.001736111111111111,
+        "estimate_fraction": "-1/576",
+        "interval_95": [
+          -0.050347222222222224,
+          0.046875
+        ],
+        "interval_95_fractions": [
+          "-29/576",
+          "3/64"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "role": "prespecified_descriptive",
+      "round": 8
+    }
+  ],
+  "r8_minus_initial": [
+    {
+      "arm": "communication",
+      "minus_initial_R0": {
+        "estimate": 0.050347222222222224,
+        "estimate_fraction": "29/576",
+        "interval_95": [
+          0.012152777777777778,
+          0.08854166666666667
+        ],
+        "interval_95_fractions": [
+          "7/576",
+          "17/192"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "minus_previous_round": {
+        "estimate": -0.003472222222222222,
+        "estimate_fraction": "-1/288",
+        "interval_95": [
+          -0.012152777777777778,
+          0.005208333333333333
+        ],
+        "interval_95_fractions": [
+          "-7/576",
+          "1/192"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "role": "prespecified_descriptive",
+      "round": 8,
+      "voter": "current_round"
+    },
+    {
+      "arm": "communication",
+      "minus_initial_R0": {
+        "estimate": 0.08506944444444445,
+        "estimate_fraction": "49/576",
+        "interval_95": [
+          0.04861111111111111,
+          0.1232638888888889
+        ],
+        "interval_95_fractions": [
+          "7/144",
+          "71/576"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "minus_previous_round": {
+        "estimate": 0.001736111111111111,
+        "estimate_fraction": "1/576",
+        "interval_95": [
+          -0.003472222222222222,
+          0.006944444444444444
+        ],
+        "interval_95_fractions": [
+          "-1/288",
+          "1/144"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "role": "prespecified_descriptive",
+      "round": 8,
+      "voter": "accumulated"
+    },
+    {
+      "arm": "self_revision",
+      "minus_initial_R0": {
+        "estimate": 0.03819444444444445,
+        "estimate_fraction": "11/288",
+        "interval_95": [
+          -0.003472222222222222,
+          0.0763888888888889
+        ],
+        "interval_95_fractions": [
+          "-1/288",
+          "11/144"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "minus_previous_round": {
+        "estimate": 0.008680555555555556,
+        "estimate_fraction": "5/576",
+        "interval_95": [
+          -0.006944444444444444,
+          0.024305555555555556
+        ],
+        "interval_95_fractions": [
+          "-1/144",
+          "7/288"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "role": "prespecified_descriptive",
+      "round": 8,
+      "voter": "current_round"
+    },
+    {
+      "arm": "self_revision",
+      "minus_initial_R0": {
+        "estimate": 0.1232638888888889,
+        "estimate_fraction": "71/576",
+        "interval_95": [
+          0.08506944444444445,
+          0.16319444444444445
+        ],
+        "interval_95_fractions": [
+          "49/576",
+          "47/288"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "minus_previous_round": {
+        "estimate": 0.003472222222222222,
+        "estimate_fraction": "1/288",
+        "interval_95": [
+          -0.005208333333333333,
+          0.012152777777777778
+        ],
+        "interval_95_fractions": [
+          "-1/192",
+          "7/576"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "role": "prespecified_descriptive",
+      "round": 8,
+      "voter": "accumulated"
+    },
+    {
+      "arm": "independent",
+      "minus_initial_R0": {
+        "estimate": 0.010416666666666666,
+        "estimate_fraction": "1/96",
+        "interval_95": [
+          -0.010416666666666666,
+          0.03125
+        ],
+        "interval_95_fractions": [
+          "-1/96",
+          "1/32"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "minus_previous_round": {
+        "estimate": -0.003472222222222222,
+        "estimate_fraction": "-1/288",
+        "interval_95": [
+          -0.020833333333333332,
+          0.013888888888888888
+        ],
+        "interval_95_fractions": [
+          "-1/48",
+          "1/72"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "role": "prespecified_descriptive",
+      "round": 8,
+      "voter": "current_round"
+    },
+    {
+      "arm": "independent",
+      "minus_initial_R0": {
+        "estimate": 0.09722222222222222,
+        "estimate_fraction": "7/72",
+        "interval_95": [
+          0.06076388888888889,
+          0.13541666666666666
+        ],
+        "interval_95_fractions": [
+          "35/576",
+          "13/96"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "minus_previous_round": {
+        "estimate": 0.005208333333333333,
+        "estimate_fraction": "1/192",
+        "interval_95": [
+          -0.005208333333333333,
+          0.015625
+        ],
+        "interval_95_fractions": [
+          "-1/192",
+          "1/64"
+        ],
+        "interval_role": "nominal_paired_whole_group_conditional_on_three_fixed_panels",
+        "total_bootstrap_draws": 10000,
+        "valid_bootstrap_draws": 10000
+      },
+      "role": "prespecified_descriptive",
+      "round": 8,
+      "voter": "accumulated"
+    }
+  ],
+  "interpretive_cautions": [
+    "Only current-round R8 communication-minus-self-revision is primary.",
+    "Five secondary R8 comparisons use separate Bonferroni99 intervals; none excludes zero.",
+    "Other round, aggregation and family/panel diagnostics are descriptive; nominal intervals are not simultaneous.",
+    "Failure to establish superiority is not equivalence.",
+    "Seed panels and numerical variants are not independent structural groups.",
+    "Candidate counts and output agreement do not establish internal reasoning quality.",
+    "Observed communication peak at R5 must not replace the predeclared R8 endpoint."
+  ]
+}

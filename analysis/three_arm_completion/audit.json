@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "checked_at_utc": "2026-12-03T01:40:50.577354+00:00",
+  "command": ".\\tools\\finish_three_arm_study.ps1 -AnalyzeRun results/three-arm-study/failure-aware-v3",
+  "exit_code": 0,
+  "status": "complete",
+  "slots_completed": 72000,
+  "delivered_replies": 71999,
+  "operational_failures": 1,
+  "planned_slots": 72000,
+  "offline_audit": "passed",
+  "aggregate_reproduced": true,
+  "original_prefix": "unchanged",
+  "source_checkpoint": "unchanged",
+  "model_calls_during_audit": 0,
+  "service_contacted": false,
+  "finished_at_utc": "2026-12-02T23:44:56.796191+00:00",
+  "finished_at_america_new_york": "2026-12-02T18:44:56.796191-05:00",
+  "unreturned_request_count": 8,
+  "cost_accounting_complete": false,
+  "scope": "Completed under documented operational-failure amendment; no mathematical scorer changes for returned replies",
+  "output_sha256": {
+    "summary.json": "32f854b4dd471fa513cabd3d165c786ed20004786f670697af20b7b82b05fe5d",
+    "comparisons.csv": "b63657393f9f9f75554f28b8f1fb31c2098be79ffa0ac9e8374bf7dfd806ca15",
+    "per_question.csv": "abb502aee4c5bdfe8d5bd91c756285f840edac8d41e3813890486eb05b0cb3df"
+  },
+  "independent_crosscheck": "analysis/three_arm_completion/audit_crosscheck.json",
+  "questions": 192,
+  "structural_groups": 96,
+  "seed_panels": 3,
+  "update_rounds": 8,
+  "voters": [
+    "current_round",
+    "accumulated"
+  ],
+  "further_inference_required": false
+}

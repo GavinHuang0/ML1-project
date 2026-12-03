@@ -1,29 +1,33 @@
 {
   "command": "python -m tools.build_manuscript",
   "input_sha256": {
+    "analysis/three_arm_completion/audit.json": "a950209482a4b0e65f7ec685ba0b16d3c0f361e1dad878d03b5259601a65a7f5",
+    "analysis/three_arm_results/figure_manifest.json": "4689b8dd78a61462aa58c9cd1115f6d5a6b3b2dfe22045a589eaddd7c4e3b400",
+    "analysis/three_arm_results/figures/decision_composition.png": "ac3b441180583ab16b335d3c2adfea104aa401f3a0cf1b659f332875645b556b",
+    "analysis/three_arm_results/figures/mixed_cost_optima.png": "bab17743d9ec98f2e085fd50700bfa4b47b9f630b520460f7218cab561f83b7c",
+    "analysis/three_arm_results/figures/round_curves.png": "69b3b707ba16c8a73a35f8ea605ec7aac8e1133973be5cc3b69c563c8d8c894b",
+    "analysis/three_arm_results/optimization.json": "cca77403bbea4cfcd914d6997044aa7984bdbdc2d2dae5744b5d32a3e89fde66",
+    "analysis/three_arm_results/saved/summary.json": "32f854b4dd471fa513cabd3d165c786ed20004786f670697af20b7b82b05fe5d",
     "docs/assets/manuscript/manifest.json": "7b95bc6407a924a064d4a823409fc2e15dadcd0915968cf2c4f317e265a4eb86",
-    "docs/assets/manuscript/outcome_composition.png": "836c44e6177414d34029a0424c52a328126f22286ec7d748b09dad164d691075",
-    "docs/assets/manuscript/round_trajectories.png": "6f8fba605600cd2a28a1a8035e16b2bea00e06bb7eee0491be36fd3e9afe16d0",
     "docs/assets/manuscript/token_budget_resources.png": "e370285b0b77083ad24bfe8fb12bf1fa7ee9450f1326e06410571fe337c6078b",
-    "docs/assets/manuscript/warm_accuracy_time.png": "0dfd0bef603fc46a68475174afc3b7330c39ad599ffdfda5c044ce0013d69590",
     "docs/literature/LITERATURE_REVIEW_ENGLISH.md": "fddbb9db8d877fbb88e767b37f3095683b85b467728eebcba7744c132125b13e",
     "docs/literature/REFERENCE_VERIFICATION.md": "d3dab77aa75adbaa41f0043b172dae6a860ee418ef01c152435d7e69b133ef92",
     "docs/literature/additional_references.bib": "7f0a8644b8129d47faa0fcbef8458fd9010fc33f21dba516156f6451d0501d9f",
     "docs/literature/references.bib": "a760645f35dc59a3abe3b5f2828a59cf62974ddc0814a7cb65b52ac93b2985c7",
-    "docs/manuscript/README.md": "ad04e0d2ca7ac7ebfb99df851cabaed87093e6af40bf2612d6f26902a7aa2b79",
+    "docs/manuscript/README.md": "09d4b8f545fc269ebef08696e1b547ef6617929589d98d408e8ffb8af6a04bb4",
     "docs/manuscript/header.tex": "a2973774d12f8fdd47549e0f570c4e17edb37aa430831e7e4a85f99dfaa34d25",
     "docs/manuscript/paper.lua": "6aa0c8bc208c30f61508eb4412059ec881ef6fac41e2069793226537efc6b19d",
-    "docs/manuscript/source.md": "f1bafa81a6b646bf87138df77b729881e5aa6df907b801d2e07df62c0deb93a8",
-    "tools/build_manuscript.py": "d65d884da830d2f108d0af84bdd0ccdb58c3a5c0a701cdab25b6dee532fd4eeb"
+    "docs/manuscript/source.md": "202fcf61e7cd4158beabae543c6eebc550e75459cb3f408c25576b05c0c30760",
+    "tools/build_manuscript.py": "1f41e80e2fce43847b0d0228b9ef8e5c4bbbf24b6544c75061a7ea40d25eb8b1"
   },
   "model_calls": 0,
   "output_sha256": {
-    "docs/MANUSCRIPT.md": "f66238b5b0de37833a93b2ec310ffd86d488ec4acba06ad769014f49773f5837",
-    "output/pdf/peer_communication_manuscript.pdf": "effb57fe9808f03e37f18142f42330b9fa77f5bccb6db5723149d178d265a439"
+    "docs/MANUSCRIPT.md": "38b509105754573ca22438689bbce9c7d7b2f20a28bd33e540a8b09e5a6e17cd",
+    "output/pdf/peer_communication_manuscript.pdf": "799d8843f4b48890b535c5b7894380105ec3402370f5a5d9d18361c856c83727"
   },
   "purpose": "English manuscript document build; no new experiments or statistical tests",
   "schema_version": 1,
-  "source_date_epoch": "1795996800",
+  "source_date_epoch": "1796169600",
   "source_review_sha256": "b2a114664972c9d63368c3469d2c6c999f6fbef6fc3151e68f88679cdcb800ce",
   "tools": {
     "pandoc": "pandoc.EXE 3.4",

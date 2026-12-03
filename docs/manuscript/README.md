@@ -7,13 +7,12 @@
 - [English translation of the supplied review](../literature/LITERATURE_REVIEW_ENGLISH.md).
 - [Primary-source reference verification](../literature/REFERENCE_VERIFICATION.md).
 
-The manuscript is an English research-paper draft, not a claim of peer review or venue acceptance. No author names, affiliations or publication venue have been invented. Its main result is the fixed eight-round communication-versus-private-revision comparison. The separately completed token-budget experiment and the proposed equal-candidate three-arm extension remain distinct.
+The manuscript presents the original validation-selected stopping policy and the completed eight-round comparison of communication, private self-revision, and independent sampling. The joint strategy-and-depth optimization uses saved confirmation outcomes and is exploratory. The separate matched-token study evaluates a common token allowance.
 
 From the repository root, use a working Python 3.10+ interpreter:
 
 ```powershell
-python -m analysis.project_report_figures.render --check
-python -m analysis.manuscript_figures.render --check
+python -m analysis.three_arm_results.optimize --check
 python -m tools.build_manuscript --check
 ```
 
@@ -25,6 +24,6 @@ python -m tools.build_manuscript
 
 The checked outputs were built with Pandoc 3.4 and pdfTeX from TeX Live 2024. The build applies `paper.lua` to use the source title and abstract in a conventional article layout, renders citations from the two verified BibTeX files, and preserves visible figure captions in the GitHub Markdown. It fixes the TeX source date for stable metadata. Font and TeX/Pandoc versions can still affect exact document bytes; the build manifest records source and output SHA-256 values.
 
-Figures have their own [renderer and provenance](../../analysis/manuscript_figures/README.md). They reuse the saved report dataset at a printed width of 6.8 inches with larger lettering, without recomputing uncertainty or changing an endpoint. PNGs are embedded for compatibility; SVG versions are retained for export. Only a document rebuild is required after editing prose; figure edits require their separate regeneration and checks first.
+The three-arm figures use the audited aggregate results. The separate matched-token figure uses the earlier resource ledger. Their provenance is recorded in the [three-arm figure manifest](../../analysis/three_arm_results/figure_manifest.json), [optimization output](../../analysis/three_arm_results/optimization.json), and [matched-token figure manifest](../assets/manuscript/manifest.json). The article embeds PNGs. The repository also holds SVG exports.
 
-The source Chinese PDF is not republished. Its SHA-256 and translation notes identify the supplied input. The English translation preserves its claims, including flagged inconsistencies; manuscript claims instead follow primary-source verification. This manuscript adds no model generations and leaves historical experimental code, archived data and selection locks unchanged.
+The English translation preserves the supplied review’s claims and flags inconsistencies. The manuscript cites the verified primary records. The build works from the portable publication files, including the [audited aggregate results](../../analysis/three_arm_results/saved/summary.json).

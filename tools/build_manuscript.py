@@ -20,6 +20,12 @@ import tempfile
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "docs/manuscript/source.md"
 MANIFEST = ROOT / "docs/manuscript/build_manifest.json"
+FIGURE_INPUTS = (
+    "analysis/three_arm_results/figures/round_curves.png",
+    "analysis/three_arm_results/figures/decision_composition.png",
+    "analysis/three_arm_results/figures/mixed_cost_optima.png",
+    "docs/assets/manuscript/token_budget_resources.png",
+)
 INPUTS = (
     "tools/build_manuscript.py",
     "docs/manuscript/source.md",
@@ -30,10 +36,12 @@ INPUTS = (
     "docs/literature/additional_references.bib",
     "docs/literature/LITERATURE_REVIEW_ENGLISH.md",
     "docs/literature/REFERENCE_VERIFICATION.md",
+    "analysis/three_arm_completion/audit.json",
+    "analysis/three_arm_results/saved/summary.json",
+    "analysis/three_arm_results/optimization.json",
+    "analysis/three_arm_results/figure_manifest.json",
     "docs/assets/manuscript/manifest.json",
-    *(f"docs/assets/manuscript/{name}.png" for name in (
-        "round_trajectories", "outcome_composition", "warm_accuracy_time", "token_budget_resources"
-    )),
+    *FIGURE_INPUTS,
 )
 OUTPUTS = ("docs/MANUSCRIPT.md", "output/pdf/peer_communication_manuscript.pdf")
 
@@ -55,8 +63,11 @@ def source_checks() -> None:
         text = (SOURCE.parent / name).read_text(encoding="utf-8")
         if re.search(r"[\u3400-\u9fff]", text):
             raise ValueError(f"Unexpected untranslated Chinese text: {name}")
-    figures = re.findall(r"!\[[^\]]*\]\(([^)]+)\)", source)
-    if len(figures) != 4 or any(not (ROOT / "docs" / p).is_file() for p in figures):
+    figures = [(ROOT / "docs" / path).resolve()
+               for path in re.findall(r"!\[[^\]]*\]\(([^)]+)\)", source)]
+    expected_figures = {(ROOT / path).resolve() for path in FIGURE_INPUTS}
+    if (len(figures) != len(expected_figures) or set(figures) != expected_figures
+            or any(not path.is_file() for path in figures)):
         raise ValueError("Missing manuscript figure or incorrect figure inventory")
 
 
@@ -108,7 +119,7 @@ def build() -> None:
             "--output", str(tex),
         ])
         env = os.environ.copy()
-        env["SOURCE_DATE_EPOCH"] = str(calendar.timegm((2026, 11, 30, 0, 0, 0)))
+        env["SOURCE_DATE_EPOCH"] = str(calendar.timegm((2026, 12, 2, 0, 0, 0)))
         command = [latex, "-interaction=nonstopmode", "-halt-on-error", "-file-line-error", f"-output-directory={temp}", str(tex)]
         for _ in range(2):
             run(command, cwd=ROOT / "docs", env=env)

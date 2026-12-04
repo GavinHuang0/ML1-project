@@ -7,15 +7,17 @@ lang: en-US
 
 ## Abstract
 
-We study two objectives for calculator-assisted language models. The first is to choose the number of communication rounds under a penalty for tokens and response time. The second is to test whether peer access improves collective numerical accuracy beyond private self-revision and fresh independent sampling. The original validation procedure selected zero communication rounds and solved 12 of 40 held-out questions at that shared endpoint. In the final experiment, five sampled trajectories of a fixed Llama 3.2 3B model shared their initial responses and followed one of three strategies for eight rounds or sampling batches. The study resolved 72,000 scheduled slots across 192 questions and three fixed seed panels. At the prespecified endpoint, the final five communication candidates solved 70/576 outcomes and private revision solved 63/576, a difference of +1.22 percentage points (paired 95% interval [-1.74, +3.99]). Accumulated voting reversed the observed ranking, with 112/576 for private revision, 97/576 for independent sampling, and 90/576 for communication. None of the five adjusted secondary intervals excludes zero. Communication produced 198 unanimously wrong final-round decisions and used twice the tokens and 9% more measured warm time than private revision. A new exploratory optimization of the saved trajectories illustrates how the voter and the valuation of tokens and time determine the preferred strategy and depth.
+We ask whether peer access improves collective numerical accuracy and how many communication rounds justify their cost. The main **Fixed-Depth Strategy Comparison** tests communication, private self-revision and independent sampling on 192 questions across three fixed seed panels, with eight rounds or batches and 72,000 scheduled candidate slots. At the prespecified round-eight endpoint, the final five communication candidates solved 70/576 outcomes and private revision solved 63/576, a difference of +1.22 percentage points (paired 95% interval [-1.74, +3.99]). Accumulated voting favored private revision in the observed data, with 112/576 correct outcomes versus 97/576 for independent sampling and 90/576 for communication. All five adjusted secondary intervals include zero. Communication used twice the tokens and 9% more measured warm time than private revision. Exploratory optimization of these same trajectories shows how the preferred strategy and round depend on the voter and resource penalty. A separate **Held-Out Stopping-Policy Evaluation** assesses a round chosen on validation under a fixed penalty. It selected round zero and solved 12/40 test questions using shared initialization, before any peer exchange.
 
 ## Introduction
 
 Peer debate can improve reasoning and factuality in language models [@du2024debate]. A comparison against one initial answer bundles peer access with more samples, opportunities to revise and a different aggregation policy. Independent sampling with answer aggregation can itself improve reasoning benchmarks [@wang2023consistency]. Broader comparisons find that debate performance depends on protocol configuration [@smit2024mad]. The resources spent on communication could also buy more private or independent attempts.
 
-This study addresses two objectives. **Objective 1** is to determine the communication depth that minimizes numerical error plus a specified resource penalty. The original full study fixed the preference before validation and measured the selected policy on a held-out split. The current analysis extends the objective to choose strategy and depth jointly while varying the token and time weights. **Objective 2** is to test whether peer access adds accuracy beyond matched private revision and independent sampling, and to explain the optimization results using the observed effects of voting, depth, agreement and cost.
+**Objective 1** is to identify which communication depth is worth its cost under a specified penalty. **Objective 2** is to test whether peer access adds collective accuracy beyond private revision and fresh sampling, and to use the observed voting and resource patterns to explain the trade-off.
 
-The final three-arm study fixes candidate opportunities, initialization, model, scorer and voting rules across strategies. The primary endpoint compares communication with private revision after eight updates. Independent sampling isolates how much gain is available from collecting more fresh attempts on the same questions. A separate common-token study tests a complementary resource constraint, under which longer prompts can reduce the number of attempts that fit the allowance.
+The **Fixed-Depth Strategy Comparison** provides the paper's main evidence. It prespecifies the round-eight accuracy contrast, holds candidate opportunities and voting rules constant across strategies, and uses independent sampling to measure what fresh attempts can deliver under the same schedule. An exploratory analysis of these trajectories addresses Objective 1 by varying the voter, the resource penalty and the set of eligible strategies.
+
+The **Held-Out Stopping-Policy Evaluation** supplies complementary evidence for Objective 1. It chooses a communication round on validation under one preset resource preference and measures its accuracy on separate test questions. This procedure can stop at shared initialization, as it did here, so its endpoint measures performance before agents exchange answers. The **Matched-Token Comparison** provides a separate budget check in which the common token allowance buys different numbers of attempts across strategies.
 
 ## Related work
 
@@ -29,6 +31,8 @@ Free-MAD combines prompts intended to reduce conformity with trajectory-based se
 
 ## Methods
 
+The Fixed-Depth Strategy Comparison uses the protocol below. The Held-Out Stopping-Policy Evaluation uses a separate development, validation and test design, described at the end of this section.
+
 ### Model, scorer and information conditions
 
 We use the pinned Llama 3.2 3B artifact at temperature 0.7, with a 1,024-token output cap and a 16,384-token context. The model returns an explanation and an arithmetic expression in a strict JSON schema. A deterministic calculator executes supported operations as exact fractions. Invalid expressions, unsupported syntax and out-of-range probability values are ineligible. An eligible value is correct when it equals the private reference exactly. The mathematical quality of prose and its fidelity to the expression are separate from numerical scoring.
@@ -39,23 +43,21 @@ The calls execute serially, using complete preceding-round snapshots for synchro
 
 ### Cohort, voting and uncertainty
 
-The final bank contains 192 authored questions in 96 groups across urn reasoning, sensor evidence, algebra and units/rates, with 24 groups per family and two numerical variants per group. Three fixed seed panels give 576 question-panel outcomes. Independent reference and calculator-witness checks agreed on all 192 tasks. The bank contains 31 distinct-dependency groups and 65 close-transfer groups relative to the earlier repository banks. The sample-size plan targeted an approximate five-percentage-point interval half-width at a group standard deviation of 0.25, with about 50% power for a true five-point effect under that planning scenario.
+The Fixed-Depth Strategy Comparison uses 192 authored questions in 96 groups across urn reasoning, sensor evidence, algebra and units/rates, with 24 groups per family and two numerical variants per group. Three fixed seed panels give 576 question-panel outcomes. Independent reference and calculator-witness checks agreed on all 192 tasks. The bank contains 31 distinct-dependency groups and 65 close-transfer groups relative to the earlier repository banks. The sample-size plan targeted an approximate five-percentage-point interval half-width at a group standard deviation of 0.25, with about 50% power for a true five-point effect under that planning scenario.
 
 Both voters select the unique most frequent eligible exact value. Ties and empty eligible sets produce abstention, which counts as incorrect. **Current-round voting** uses the current five candidates. **Accumulated voting** includes shared R0 and every branch candidate through the current round, counting each eligible occurrence. Both voters use the same replies. Family-balanced accuracy equals the correct fraction out of 576 on this balanced bank.
 
-The single prespecified primary contrast is C minus S with current voting at R8. The five other R8 contrasts constitute a separate family with Bonferroni-adjusted 99% intervals. Round gains and depth and voter interactions use descriptive nominal 95% intervals. Intervals use 10,000 paired family-stratified bootstrap draws of whole template groups, with both variants and all three fixed panels carried together. They describe uncertainty conditional on those seed panels. The earlier two-arm study and the common-token confirmation keep their original endpoints and separate cohorts.
+The single prespecified primary contrast is C minus S with current voting at R8. The five other R8 contrasts constitute a separate family with Bonferroni-adjusted 99% intervals. Round gains and depth and voter interactions use descriptive nominal 95% intervals. Intervals use 10,000 paired family-stratified bootstrap draws of whole template groups, with both variants and all three fixed panels carried together. They describe uncertainty conditional on those seed panels.
 
 ### Resource measurements and completion
 
-The final study uses Ollama 0.40.19 on a Windows RTX 4070 SUPER system. Empty preloads precede recorded warm sessions, and the model stays resident under a 30-minute setting. Warm operational time sums prompt construction, returned requests including any residual loading, local evaluation and the selected voter's work. Preloads, recovery maintenance, audits, journaling and pauses fall outside this timing scope. Time represents serial service work on the study hardware. Logical costs include the common R0 once per policy. Physical totals count R0 once across the three branches.
+The Fixed-Depth Strategy Comparison uses Ollama 0.40.19 on a Windows RTX 4070 SUPER system. Empty preloads precede recorded warm sessions, and the model stays resident under a 30-minute setting. Warm operational time sums prompt construction, returned requests including any residual loading, local evaluation and the selected voter's work. Preloads, recovery maintenance, audits, journaling and pauses fall outside this timing scope. Time represents serial service work on the study hardware. Logical costs include the common R0 once per policy. Physical totals count R0 once across the three branches.
 
 The offline audit verified 72,000 resolved slots, 71,999 replies and 14 preloads. After a persistent repetition-limit error, an operational amendment allowed an exhausted request to occupy its scheduled slot as an ineligible candidate following one clean same-seed retry. The scorer processed returned replies under the original rules. The only exhausted slot was in I at R2. Holding all other saved replies fixed, any single eligible vote at that slot leaves the affected accumulated R8 winner unchanged (five votes versus three for the runner-up). Current R8 excludes the slot. Eight unreturned historical requests, all in I, lack exact usage and client-time measurements. Cost comparisons involving I use measured returned work.
 
-### Optimization objectives
+### Exploratory strategy and depth optimization
 
-In the original full study, we selected a single communication round $R\in\{0,\ldots,3\}$ by minimizing family-balanced error plus a penalty on cumulative additional revision cost. Development communication R1 supplied the normalization references for tokens and summed request time. The original penalty was $\delta=0.02$ with equal resource weights, and the shorter policy won an exact tie. The selected round was locked on validation and applied to both arms for test.
-
-The new extension uses all completed three-arm trajectories. For each voter separately, we solve
+We use the saved trajectories from the Fixed-Depth Strategy Comparison to evaluate a family of cost preferences. For each voter separately, we solve
 
 $$
 (a^*,R^*)\in\arg\min_{a\in\{C,S,I\},\,R\in\{0,\dots,8\}}
@@ -63,34 +65,19 @@ $$
 +(1-\omega)\widetilde C_{W,a}(R)\right)\right].
 $$
 
-Here $L_a(R)=1-A_a(R)$ for family-balanced accuracy $A_a(R)$. $\delta\geq0$ is the cost penalty in fractional accuracy units and $\omega\in[0,1]$ weights tokens relative to warm operational time. For resource $k\in\{T,W\}$, $\widetilde C_{k,a}(R)=[\overline C_{k,a}(R)-\overline C_k(0)]/\overline C_k(0)$, where each bar denotes a mean per question-panel. Shared R0 therefore has zero incremental penalty. Its reference costs are about 1,766 tokens and 4.093 seconds. The earlier study used development-R1 references and a different timing scope, so a common numerical penalty represents different absolute resource preferences.
+Here $L_a(R)=1-A_a(R)$ for family-balanced accuracy $A_a(R)$. $\delta\geq0$ is the cost penalty in fractional accuracy units and $\omega\in[0,1]$ weights tokens relative to warm operational time. For resource $k\in\{T,W\}$, $\widetilde C_{k,a}(R)=[\overline C_{k,a}(R)-\overline C_k(0)]/\overline C_k(0)$, where each bar denotes a mean per question-panel. Shared R0 therefore has zero incremental penalty. Its reference costs are about 1,766 tokens and 4.093 seconds.
 
 For fixed $\omega$, we find the lower envelope of the objective lines over $\delta$ and retain exact ties. We evaluate five token weights with two choice sets, communication-only depth and joint strategy and depth. This is **exploratory optimization on the observed confirmation trajectories**. The selected policies and switch points remain in-sample, and affected I policies use the available returned-work costs.
 
+### Held-Out Stopping-Policy Evaluation
+
+This evaluation used 20 development, 40 validation and 40 test questions with five agents and current-round plurality. Development communication R1 supplied the normalization references for tokens and summed request time. Validation selected a single communication round $R\in\{0,\ldots,3\}$ by minimizing family-balanced error plus a penalty on cumulative additional revision cost. The penalty was fixed at $\delta=0.02$ with equal resource weights, and exact ties favored fewer rounds. The round was locked before testing and applied to both communication and private revision. This evaluation's development-R1 references and request-time scope give $\delta=0.02$ a different cost interpretation from the same number in the exploratory analysis.
+
 ## Results
 
-### Objective 1 - How many rounds are worth their cost?
+### Fixed-Depth Strategy Comparison (Objective 2)
 
-In the original five-agent study, communication solved 13/40 validation questions at R0 and 14/40 at R3. At the equal-weight preference, the incremental cost penalty outweighed the one-question gain. Validation selected **R0**, which solved **12/40** on the held-out test. Later sensitivity analysis placed the switch from R3 to R0 near $\delta=0.00819$ under the original equal weights and reference scales. The result evaluates a locked stopping policy whose chosen endpoint is shared initialization.
-
-On the final trajectories, the optimum depends on both the voter and the range of eligible strategies. At equal resource weights and $\delta=0.02$, the observed minimum within communication is **C at R1**, and the joint minimum is **S at R1**, under either voter. At $\delta=0.05$, shared R0 is preferred in all four balanced comparisons. Without a cost penalty, the joint point optimum is C at R5 with current voting and S at R8 with accumulated voting.
-
-| Voter and choice set | Sequence of observed optima | Penalties at switches |
-|:---|:---|:---|
-| Current, C only | C5, C2, C1, R0 | 0.00298, 0.00443, 0.02035 |
-| Current, joint | C5, C2, S1, R0 | 0.00298, 0.00319, 0.03374 |
-| Accumulated, C only | C5, C2, C1, R0 | 0.00298, 0.00664, 0.02185 |
-| Accumulated, joint | S8, S4, S1, I1, R0 | 0.00196, 0.01524, 0.03328, 0.03729 |
-
-: Exploratory optima as the penalty increases, at equal token and time weights. Labels combine the strategy with its round or batch. Exact ties are retained in the saved analysis.
-
-![Observed minimizers across resource weights and penalties. Each strip fixes the token weight. The horizontal axis shows the penalty in accuracy percentage points per normalized cost unit. Colors and labels give the minimizing policy. Independent-sampling costs describe measured returned work.](../analysis/three_arm_results/figures/mixed_cost_optima.png){width=100%}
-
-At $\delta=0.02$ with accumulated voting, valuing only time selects S at R1, while valuing only tokens selects I at R2 using the available costs. For every nonzero communication depth under accumulation, some private-revision depth attains equal or higher observed accuracy with strictly lower token and warm-time costs. Thus none of these communication policies minimizes the joint accumulated objective at positive penalties for any resource weight. This comparison uses observed C and S costs and holds even without I in the choice set.
-
-### Objective 2 - What does peer access contribute?
-
-Communication solved 70/576 outcomes at the primary current-round R8 endpoint, compared with 63/576 for private revision. The paired difference is **+1.22 percentage points (95% interval [-1.74, +3.99])**. The interval leaves the direction uncertain. In the earlier two-arm warm study on a separate bank, the equivalent primary contrast was -1.25 points [-6.875, +3.75] out of 160 evaluated outcomes.
+Communication solved 70/576 outcomes at the primary current-round R8 endpoint, compared with 63/576 for private revision. The paired difference is **+1.22 percentage points (95% interval [-1.74, +3.99])**. The interval leaves the direction uncertain. On a separate bank, the two-arm fixed-depth study estimated a corresponding contrast of -1.25 points [-6.875, +3.75] across 160 question-panel outcomes.
 
 | Strategy | Current R8 | Accumulated R8 |
 |:---|---:|---:|
@@ -114,7 +101,7 @@ With current voting, C gives 489 decisions versus 148 for S and 170 for I. It pr
 
 Two selected saved cases illustrate the difference. On a removed-value mean problem, communication starts from a correct shared plurality and converges by R2 on 66, the value of an expression missing parentheses around a subtraction. Private revision and independent sampling both abstain with current R8, while their accumulated pools recover the correct value 10. On a congruence problem, two agents change from the correct answer 53 to the same wrong expression present in three of their peers' previous outputs. These observations document when correct alternatives disappear or persist, with the causal source of a particular revision remaining uncertain.
 
-### Resource trade-offs and the matched-token study
+### Resource costs at equal candidate count
 
 | R8 strategy | Mean measured tokens | Mean warm operational seconds |
 |:---|---:|---:|
@@ -126,23 +113,46 @@ Two selected saved cases illustrate the difference. On a removed-value mean prob
 
 At equal candidate count, C uses 2.01 times S's tokens and 1.09 times its warm time. The paired increases are 25,558 tokens [24,457, 26,819] and 3.42 seconds [2.11, 4.87]. Forwarding peer text accounts for most of the token overhead, while output volumes are similar. Cost preferences based on waiting time assign a smaller relative premium to communication than preferences based on token use.
 
-The separate fresh matched-token study used 80 questions in 40 groups and two fixed panels. After five shared initial responses, each arm generated five additional candidates. The common additional allowance was the maximum of 6,000 tokens and the three observed first-five token totals. Each arm retained and paid for its first complete crossing reply. At that accumulated endpoint, C solved 34/160 and S and I each solved 39/160. The primary S-C contrast was +3.125 points [-1.25, +8.125] and the gated S-I contrast was 0 [-7.5, +7.5]. Earlier development token-budget panels had favored S more strongly. The fresh results leave the relative accuracy uncertain.
+### Exploratory strategy and depth optimization (Objective 1)
+
+On the Fixed-Depth Strategy Comparison trajectories, the optimum depends on both the voter and the range of eligible strategies. At equal resource weights and $\delta=0.02$, the observed minimum within communication is **C at R1**, and the joint minimum is **S at R1**, under either voter. At $\delta=0.05$, shared R0 is preferred in all four balanced comparisons. Without a cost penalty, the joint point optimum is C at R5 with current voting and S at R8 with accumulated voting.
+
+| Voter and choice set | Sequence of observed optima | Penalties at switches |
+|:---|:---|:---|
+| Current, C only | C5, C2, C1, R0 | 0.00298, 0.00443, 0.02035 |
+| Current, joint | C5, C2, S1, R0 | 0.00298, 0.00319, 0.03374 |
+| Accumulated, C only | C5, C2, C1, R0 | 0.00298, 0.00664, 0.02185 |
+| Accumulated, joint | S8, S4, S1, I1, R0 | 0.00196, 0.01524, 0.03328, 0.03729 |
+
+: Exploratory optima as the penalty increases, at equal token and time weights. Labels combine the strategy with its round or batch. Exact ties are retained in the saved analysis.
+
+![Observed minimizers across resource weights and penalties. Each strip fixes the token weight. The horizontal axis shows the penalty in accuracy percentage points per normalized cost unit. Colors and labels give the minimizing policy. Independent-sampling costs describe measured returned work.](../analysis/three_arm_results/figures/mixed_cost_optima.png){width=100%}
+
+At $\delta=0.02$ with accumulated voting, valuing only time selects S at R1, while valuing only tokens selects I at R2 using the available costs. For every nonzero communication depth under accumulation, some private-revision depth attains equal or higher observed accuracy with strictly lower token and warm-time costs. Thus none of these communication policies minimizes the joint accumulated objective at positive penalties for any resource weight. This comparison uses observed C and S costs and holds even without I in the choice set.
+
+### Held-Out Stopping-Policy Evaluation (supporting evidence for Objective 1)
+
+Communication solved 13/40 validation questions at R0 and 14/40 at R3. Under the preset preference, the incremental cost penalty outweighed the 2.5-point accuracy gain. Validation selected **R0**, and the locked policy solved **12/40** on the held-out test. At R0 both arms use exactly the same five initial answers. The score therefore estimates the selected policy's performance before any peer exchange. A sensitivity analysis on the validation data placed the switch from R3 to R0 near $\delta=0.00819$ under this evaluation's equal weights and reference scales.
+
+### Matched-Token Comparison
+
+The Matched-Token Comparison used 80 questions in 40 groups and two fixed panels. After five shared initial responses, each arm generated five additional candidates. The common additional allowance was the maximum of 6,000 tokens and the three observed first-five token totals. Each arm retained and paid for its first complete crossing reply. At that accumulated endpoint, C solved 34/160 and S and I each solved 39/160. The primary S-C contrast was +3.125 points [-1.25, +8.125] and the gated S-I contrast was 0 [-7.5, +7.5]. Earlier development token-budget panels had favored S more strongly. The fresh results leave the relative accuracy uncertain.
 
 ![Resources used by the separate fresh matched-token confirmation, excluding shared R0 equally for each arm. Additional token spending is similar, while the number of additional calls and measured request time differ. The runtime unloaded the model between requests.](assets/manuscript/token_budget_resources.png){width=100%}
 
-The same token allowance purchased 947 additional C requests, 1,842 S requests and 3,001 I requests. Cold request time was lowest for C in that study, where loading made up about two-thirds of measured request time. The final study fixes the candidate count and measures warm service. The two timing results therefore answer different operational questions.
+The token allowance purchased 947 additional C requests, 1,842 S requests and 3,001 I requests. Cold request time was lowest for C in this comparison, where loading made up about two-thirds of measured request time. The Fixed-Depth Strategy Comparison measures the warm service cost of equal scheduled candidate counts.
 
 ## Discussion and limitations
 
-The evidence answers the two objectives at different levels. Validation supports a held-out estimate for the original preference and its selected R0. The saved-trajectory extension gives a map of observed cost and accuracy trade-offs across strategies and depths. Current voting can favor a communication policy when additional cost carries a small penalty. Accumulated voting makes the broader answer coverage of private or independent candidates useful, and an observed private policy can match or exceed each communication depth at lower cost.
+The Fixed-Depth Strategy Comparison provides the common basis for interpreting peer access and the cost of continuing. Its exploratory optimization maps observed trade-offs across strategies and depths. Current voting can favor communication when cost carries a small penalty. Under accumulated voting, a private policy can match or exceed each communication depth at lower observed cost. Evaluating one of these choices out of sample would require locking the policy before seeing a separate test set, as in the Held-Out Stopping-Policy Evaluation.
 
-The fixed full-depth experiment leaves the peer-access accuracy effect uncertain. Strong agreement and narrower correct-answer coverage coexist in communication, giving a behavioral explanation for the ranking shift when retaining earlier candidates. The independent control qualifies claims about self-correction. Additional computation can help through sampling and aggregation alone. Because the final design supplies full preceding snapshots, its treatment includes longer context as well as peer information. A direct test of which peer information helps would need separate manipulations of the inputs.
+The prespecified R8 result leaves the peer-access accuracy effect uncertain. Strong agreement and narrower correct-answer coverage coexist in communication, giving a behavioral explanation for the ranking shift when retaining earlier candidates. The independent control shows that additional computation can help through sampling and aggregation alone. Access to the full preceding peer snapshot also increases context length. Testing which peer information helps would require varying the contents of those messages.
 
 Accuracy is low for this model and interface. The best observed aggregate rate is 19.44%, and sensor-evidence performance is near the floor. Algebra makes the largest contribution to the observed accumulated advantage of private revision. The 96 groups still share mathematical primitives, and the three fixed panels do not characterize all generation seeds. The study did not specify an equivalence margin. The bootstrap provides paired uncertainty under the declared grouping, and the optimization remains exploratory because it uses observed confirmation accuracy with preference-dependent normalization. Warm timing and the missing independent-request costs limit deployment and full resource comparisons.
 
 ## Conclusion
 
-The original locked preference selected zero rounds, while the new joint optimization finds different optima as the voter and resource preferences change. In the controlled three-arm study, the prespecified round-eight accuracy comparison leaves a small peer-access effect uncertain. Communication produces substantially more agreement at higher token cost, and retaining prior candidates yields the best observed collective accuracy for private self-revision. The final results connect the cost of communication to when peer agreement actually helps the voter find a correct answer.
+The Fixed-Depth Strategy Comparison leaves the accuracy effect of peer access uncertain at the prespecified round-eight endpoint. Communication produces substantially more agreement at higher token cost, and retaining prior candidates yields the best observed collective accuracy for private self-revision. The exploratory analysis identifies which strategies and rounds minimize the observed objective for different resource preferences. The Held-Out Stopping-Policy Evaluation establishes the performance of one policy under one fixed preference, which selected zero rounds.
 
 ## Data, code and supplementary material {.unnumbered}
 

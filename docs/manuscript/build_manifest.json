@@ -17,13 +17,13 @@
     "docs/manuscript/README.md": "09d4b8f545fc269ebef08696e1b547ef6617929589d98d408e8ffb8af6a04bb4",
     "docs/manuscript/header.tex": "a2973774d12f8fdd47549e0f570c4e17edb37aa430831e7e4a85f99dfaa34d25",
     "docs/manuscript/paper.lua": "6aa0c8bc208c30f61508eb4412059ec881ef6fac41e2069793226537efc6b19d",
-    "docs/manuscript/source.md": "202fcf61e7cd4158beabae543c6eebc550e75459cb3f408c25576b05c0c30760",
+    "docs/manuscript/source.md": "f9d367acafcadec2c4eda982afcc6e77cf581c917ed8c334b38cfba1e65bd47a",
     "tools/build_manuscript.py": "1f41e80e2fce43847b0d0228b9ef8e5c4bbbf24b6544c75061a7ea40d25eb8b1"
   },
   "model_calls": 0,
   "output_sha256": {
-    "docs/MANUSCRIPT.md": "38b509105754573ca22438689bbce9c7d7b2f20a28bd33e540a8b09e5a6e17cd",
-    "output/pdf/peer_communication_manuscript.pdf": "799d8843f4b48890b535c5b7894380105ec3402370f5a5d9d18361c856c83727"
+    "docs/MANUSCRIPT.md": "e063cccc6a7207b63ba45ffc7924f6943e283d970bc2f09234c098cb5576e897",
+    "output/pdf/peer_communication_manuscript.pdf": "8af1b911b6b8ae651dc7a1d953d25d70642d1eedff108c9e14489d92d364ee21"
   },
   "purpose": "English manuscript document build; no new experiments or statistical tests",
   "schema_version": 1,
